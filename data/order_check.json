@@ -2414,6 +2414,37 @@
   ]
  },
  {
+  "conf": "u13b-4342-40683",
+  "name": "ECNL RL Boys North Atlantic",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 135002,
+    "team": "Philadelphia Ukrainian Nationals",
+    "ours": [
+     11,
+     15
+    ],
+    "ecnl": [
+     10,
+     12
+    ]
+   },
+   {
+    "id": 134955,
+    "team": "Match Fit Surf",
+    "ours": [
+     10,
+     0
+    ],
+    "ecnl": [
+     9,
+     0
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u13b-4343-41489",
   "name": "ECNL RL Boys Mountain",
   "ours": [
