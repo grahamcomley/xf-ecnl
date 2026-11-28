@@ -1,0 +1,712 @@
+<!-- https://www.modular11.com/events/event/iframe/all-schedules/75/22 -->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta name="viewport" content="width=device-width,initial-scale=0.66, maximum-scale=0.66">
+	<meta http-equiv="Content-Type" content="text/html; charset=utf-8"><script type="text/javascript">(window.NREUM||(NREUM={})).init={"ajax":{"deny_list":["bam.nr-data.net"]},"feature_flags":["rum_v2"]};(window.NREUM||(NREUM={})).loader_config={"licenseKey":"NRJS-8ef4a220fec109e6b92","applicationID":"533804133","browserID":"601516737"};;/*! For license information please see nr-loader-rum-1.324.1.min.js.LICENSE.txt */
+(()=>{var e={8122(e,t,r){"use strict";r.d(t,{a:()=>i});var n=r(944);function i(e,t){try{if(!e||"object"!=typeof e)return(0,n.R)(3);if(!t||"object"!=typeof t)return(0,n.R)(4);const r=Object.create(Object.getPrototypeOf(t),Object.getOwnPropertyDescriptors(t)),a=0===Object.keys(r).length?e:r;for(let s in a)if(void 0!==e[s])try{if(null===e[s]){r[s]=null;continue}Array.isArray(e[s])&&Array.isArray(t[s])?r[s]=Array.from(new Set([...e[s],...t[s]])):e[s]instanceof Map||e[s]instanceof Set||e[s]instanceof Date||e[s]instanceof RegExp?r[s]=e[s]:"object"==typeof e[s]&&null!==t[s]&&"object"==typeof t[s]?r[s]=i(e[s],t[s]):r[s]=e[s]}catch(e){r[s]||(0,n.R)(1,e)}return r}catch(e){(0,n.R)(2,e)}}},2555(e,t,r){"use strict";r.d(t,{f:()=>s});var n=r(384),i=r(8122);const a={beacon:n.NT.beacon,errorBeacon:n.NT.errorBeacon,licenseKey:void 0,applicationID:void 0,sa:void 0,queueTime:void 0,applicationTime:void 0,ttGuid:void 0,user:void 0,account:void 0,product:void 0,extra:void 0,jsAttributes:{},userAttributes:void 0,atts:void 0,transactionName:void 0,tNamePlain:void 0};function s(e){try{return!!e.licenseKey&&!!e.errorBeacon&&!!e.applicationID}catch(e){return!1}}r.d(t,["D",0,e=>(0,i.a)(e,a)])},7699(e,t,r){"use strict";var n=r(860);const i=1e6,a={[n.K7.logging]:!0,[n.K7.genericEvents]:!0,[n.K7.jserrors]:!0,[n.K7.ajax]:!0};r.d(t,["It",0,i,"KC",0,a,"qh",0,"SESSION_ERROR","zd",0,5e5])},9324(e,t,r){"use strict";r.d(t,["xv",0,"1.324.1"])},981(e,t,r){"use strict";r.d(t,["R",0,{AJAX:"AjaxRequest",PA:"PageAction",UA:"UserAction",BP:"BrowserPerformance",WS:"WebSocket",SPV:"SecurityPolicyViolation",JSE:"JavaScriptError",LOG:"Log",PVE:"PageView",PVT:"PageViewTiming",SR:"SessionReplay",ST:"SessionTrace",BI:"BrowserInteraction"}])},6154(e,t,r){"use strict";var n=r(1863);const i="undefined"!=typeof window&&!!window.document,a="undefined"!=typeof WorkerGlobalScope&&("undefined"!=typeof self&&self instanceof WorkerGlobalScope&&self.navigator instanceof WorkerNavigator||"undefined"!=typeof globalThis&&globalThis instanceof WorkerGlobalScope&&globalThis.navigator instanceof WorkerNavigator),s=i?window:"undefined"!=typeof WorkerGlobalScope&&("undefined"!=typeof self&&self instanceof WorkerGlobalScope&&self||"undefined"!=typeof globalThis&&globalThis instanceof WorkerGlobalScope&&globalThis),o=Boolean("hidden"===s?.document?.visibilityState),c=""+s?.location,u=/iPad|iPhone|iPod/.test(s.navigator?.userAgent),d=u&&"undefined"==typeof SharedWorker,l=((()=>{const e=s.navigator?.userAgent?.match(/Firefox[/\s](\d+\.\d+)/);Array.isArray(e)&&e.length>=2&&e[1]})(),Date.now()-(0,n.t)());r.d(t,["OF",0,u,"RI",0,i,"WN",0,l,"bv",0,a,"gm",0,s,"m",0,c,"mw",0,o,"sb",0,d,"zk",0,()=>{const e=s?.performance?.getEntriesByType?.("navigation")?.[0];if(e&&e.responseStart>0&&e.responseStart<s.performance.now())return e}])},3241(e,t,r){"use strict";r.d(t,{W:()=>i});var n=r(6154);function i(e={}){try{n.gm.dispatchEvent(new CustomEvent("newrelic",{detail:e}))}catch(e){}}},1687(e,t,r){"use strict";r.d(t,{Ak:()=>o,Ze:()=>u,x3:()=>c});var n=r(3241),i=r(3606),a=r(860),s=r(2646);function o(e,t){if(!e)return;const r={staged:!1,priority:a.P3[t]||0};e.runtime.drainRegistry.get(t)||e.runtime.drainRegistry.set(t,r)}function c(e,t){if(!e)return;const r=e.runtime.drainRegistry;r&&(r.get(t)&&r.delete(t),l(e,t,!1),r.size&&d(e))}function u(e,t="feature",r=!1){if(e){if(!e.runtime.drainRegistry.get(t)||r)return l(e,t);e.runtime.drainRegistry.get(t).staged=!0,d(e)}}function d(e){if(!e)return;const t=Array.from(e.runtime.drainRegistry);t.every(([e,t])=>t.staged)&&(t.sort((e,t)=>e[1].priority-t[1].priority),t.forEach(([t])=>{e.runtime.drainRegistry.delete(t),l(e,t)}))}function l(e,t,r=!0){if(!e)return;const a=e.ee,o=i.i.handlers;if(a&&!a.aborted&&a.backlog&&o){if((0,n.W)({type:"lifecycle",name:"drain",feature:t}),r){const e=a.backlog[t],r=o[t];if(r){for(let t=0;e&&t<e.length;++t)f(e[t],r);Object.entries(r).forEach(([e,t])=>{Object.values(t||{}).forEach(t=>{t[0]?.on&&t[0].context()instanceof s.y&&!t[0].listeners(e).includes(t[1])&&t[0].on(e,t[1])})})}}a.isolatedBacklog||delete o[t],a.backlog[t]=null,a.emit("drain-"+t,[])}}function f(e,t){var r=e[1];Object.values(t[r]||{}).forEach(t=>{var r=e[0];if(t[0]===r){var n=t[1],i=e[3],a=e[2];n.apply(i,a)}})}},7836(e,t,r){"use strict";var n=r(384),i=r(8990),a=r(2646),s=r(5607);const o="nr@context:".concat(s.W),c=function e(t,r){var n={},s={},d={},l=!1;try{l=16===r.length&&u.initializedAgents?.[r]?.runtime.isolatedBacklog}catch(e){}var f={on:p,addEventListener:p,removeEventListener:function(e,t){var r=n[e];if(!r)return;for(var i=0;i<r.length;i++)r[i]===t&&r.splice(i,1)},emit:function(e,r,n,i,a){!1!==a&&(a=!0);if(c.aborted&&!i)return;t&&a&&t.emit(e,r,n);var o=g(n);m(e).forEach(e=>{e.apply(o,r)});var u=v()[s[e]];u&&u.push([f,e,r,o]);return o},get:h,listeners:m,context:g,buffer:function(e,t){const r=v();if(t=t||"feature",f.aborted)return;Object.entries(e||{}).forEach(([e,n])=>{s[n]=t,t in r||(r[t]=[])})},abort:function(){f._aborted=!0,Object.keys(f.backlog).forEach(e=>{delete f.backlog[e]})},isBuffering:function(e){return!!v()[s[e]]},debugId:r,backlog:l?{}:t&&"object"==typeof t.backlog?t.backlog:{},isolatedBacklog:l};return Object.defineProperty(f,"aborted",{get:()=>{let e=f._aborted||!1;return e||(t&&(e=t.aborted),e)}}),f;function g(e){return e&&e instanceof a.y?e:e?(0,i.I)(e,o,()=>new a.y(o)):new a.y(o)}function p(e,t){n[e]=m(e).concat(t)}function m(e){return n[e]||[]}function h(t){return d[t]=d[t]||e(f,t)}function v(){return f.backlog}}(void 0,"globalEE"),u=(0,n.Zm)();u.ee||(u.ee=c),r.d(t,["P",0,o,"ee",0,c])},2646(e,t,r){"use strict";r.d(t,{y:()=>n});class n{constructor(e){this.contextId=e}}},9908(e,t,r){"use strict";r.d(t,{d:()=>n,p:()=>i});var n=r(7836).ee.get("handle");function i(e,t,r,i,a){a?(a.buffer([e],i),a.emit(e,t,r)):(n.buffer([e],i),n.emit(e,t,r))}},3606(e,t,r){"use strict";r.d(t,{i:()=>a});var n=r(9908);a.on=s;var i=a.handlers={};function a(e,t,r,a){s(a||n.d,i,e,t,r)}function s(e,t,r,i,a){a||(a="feature"),e||(e=n.d);var s=t[a]=t[a]||{};(s[r]=s[r]||[]).push([e,i])}},3878(e,t,r){"use strict";function n(e,t){return{capture:e,passive:!1,signal:t}}function i(e,t,r=!1,i){window.addEventListener(e,t,n(r,i))}function a(e,t,r=!1,i){document.addEventListener(e,t,n(r,i))}r.d(t,{DD:()=>a,jT:()=>n,sp:()=>i})},5607(e,t,r){"use strict";const n=(0,r(9566).bz)();r.d(t,["W",0,n])},9566(e,t,r){"use strict";r.d(t,{LA:()=>s,bz:()=>a});var n=r(6154);function i(e,t){return e?15&e[t]:16*Math.random()|0}function a(){const e=n.gm?.crypto||n.gm?.msCrypto;let t,r=0;return e&&e.getRandomValues&&(t=e.getRandomValues(new Uint8Array(30))),"xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx".split("").map(e=>"x"===e?i(t,r++).toString(16):"y"===e?(3&i()|8).toString(16):e).join("")}function s(e){const t=n.gm?.crypto||n.gm?.msCrypto;let r,a=0;t&&t.getRandomValues&&(r=t.getRandomValues(new Uint8Array(e)));const s=[];for(var o=0;o<e;o++)s.push(i(r,a++).toString(16));return s.join("")}},2614(e,t,r){"use strict";r.d(t,["BB",0,18e5,"Wt",0,"NRBA_SESSION::","iL",0,{SAME_TAB:"same-tab",CROSS_TAB:"cross-tab"},"tS",0,{STARTED:"session-started",PAUSE:"session-pause",RESET:"session-reset",RESUME:"session-resume",UPDATE:"session-update"},"wk",0,144e5])},1863(e,t,r){"use strict";function n(){return Math.floor(performance.now())}r.d(t,{t:()=>n})},944(e,t,r){"use strict";r.d(t,{R:()=>i});var n=r(3241);function i(e,t){"function"==typeof console.debug&&(console.debug("New Relic Warning: https://github.com/newrelic/newrelic-browser-agent/blob/main/docs/warning-codes.md#".concat(e),t),(0,n.W)({drained:null,type:"data",name:"warn",feature:"warn",data:{code:e,secondary:t}}))}},8990(e,t,r){"use strict";r.d(t,{I:()=>i});var n=Object.prototype.hasOwnProperty;function i(e,t,r){if(n.call(e,t))return e[t];var i=r();if(Object.defineProperty&&Object.keys)try{return Object.defineProperty(e,t,{value:i,writable:!0,enumerable:!1}),i}catch(e){}return e[t]=i,i}},6389(e,t,r){"use strict";function n(e,t=500,r={}){const n=r?.leading||!1;let i;return(...r)=>{n&&void 0===i&&(e.apply(this,r),i=setTimeout(()=>{i=clearTimeout(i)},t)),n||(clearTimeout(i),i=setTimeout(()=>{e.apply(this,r)},t))}}function i(e){let t=!1;return(...r)=>{t||(t=!0,e.apply(this,r))}}r.d(t,{J:()=>i,s:()=>n})},1910(e,t,r){"use strict";r.d(t,{i:()=>a});var n=r(944);const i=new Map;function a(...e){return e.every(e=>{if(i.has(e))return i.get(e);const t="function"==typeof e?e.toString():"",r=t.includes("[native code]"),a=t.includes("nrWrapper");return r||a||(0,n.R)(64,e?.name||t),i.set(e,r),r})}},5289(e,t,r){"use strict";r.d(t,{GG:()=>s,Qr:()=>c,sB:()=>o});var n=r(3878),i=r(6389);function a(){return"undefined"==typeof document||"complete"===document.readyState}function s(e,t){if(a())return e();const r=(0,i.J)(e),s=setInterval(()=>{a()&&(clearInterval(s),r())},500);(0,n.sp)("load",r,t)}function o(e){if(a())return e();(0,n.DD)("DOMContentLoaded",e)}function c(e){if(a())return e();(0,n.sp)("popstate",e)}},384(e,t,r){"use strict";r.d(t,{Zm:()=>c,bQ:()=>d,dV:()=>u,pV:()=>l});var n=r(6154),i=r(1863),a=r(944),s=r(1910);const o={beacon:"bam.nr-data.net",errorBeacon:"bam.nr-data.net"};function c(){return n.gm.NREUM||(n.gm.NREUM={}),void 0===n.gm.newrelic&&(n.gm.newrelic=n.gm.NREUM),n.gm.NREUM}function u(){let e=c();return e.o||(e.o={ST:n.gm.setTimeout,SI:n.gm.setImmediate||n.gm.setInterval,CT:n.gm.clearTimeout,XHR:n.gm.XMLHttpRequest,REQ:n.gm.Request,EV:n.gm.Event,PR:n.gm.Promise,MO:n.gm.MutationObserver,FETCH:n.gm.fetch,WS:n.gm.WebSocket},(0,s.i)(...Object.values(e.o))),e}function d(e,t){let r=c();r.initializedAgents??={},t.initializedAt={ms:(0,i.t)(),date:new Date},r.initializedAgents[e]=t,2===Object.keys(r.initializedAgents).length&&(0,a.R)(69)}function l(){return function(){let e=c();const t=e.info||{};e.info={beacon:o.beacon,errorBeacon:o.errorBeacon,...t}}(),function(){let e=c();const t=e.init||{};e.init={...t}}(),u(),function(){let e=c();const t=e.loader_config||{};e.loader_config={...t}}(),c()}r.d(t,["NT",0,o])},2843(e,t,r){"use strict";r.d(t,{G:()=>a,u:()=>i});var n=r(3878);function i(e,t=!1,r,i){(0,n.DD)("visibilitychange",function(){if(t)return void("hidden"===document.visibilityState&&e());e(document.visibilityState)},r,i)}function a(e,t,r){(0,n.sp)("pagehide",e,t,r)}},9300(e,t,r){"use strict";r(860).K7.ajax;r.d(t,["mo",0,{NONE:"none",FAILURES:"failures",ALL:"all"}])},3969(e,t,r){"use strict";const n=r(860).K7.metrics;r.d(t,["TZ",0,n,"XG",0,"storeEventMetrics","xV",0,"storeSupportabilityMetrics"])},6630(e,t,r){"use strict";const n=r(860).K7.pageViewEvent;r.d(t,["T",0,n])},782(e,t,r){"use strict";const n=r(860).K7.pageViewTiming;r.d(t,["T",0,n])},4234(e,t,r){"use strict";r.d(t,{W:()=>i});var n=r(1687);class i{constructor(e,t){this.agentRef=e,this.ee=e?.ee,this.featureName=t,this.blocked=!1}deregisterDrain(){(0,n.x3)(this.agentRef,this.featureName)}}},7767(e,t,r){"use strict";var n=r(6154);r.d(t,["V",0,e=>n.RI&&!0===e?.privacy.cookies_enabled])},8362(e,t,r){"use strict";r.d(t,{d:()=>a});var n=r(9566),i=r(1741);class a extends i.W{agentIdentifier=(0,n.LA)(16)}},1741(e,t,r){"use strict";r.d(t,{W:()=>a});var n=r(944),i=r(4261);class a{#e(e,...t){if(this[e]!==a.prototype[e])return this[e](...t);(0,n.R)(35,e)}addPageAction(e,t){return this.#e(i.hG,e,t)}register(e){return this.#e(i.eY,e)}recordCustomEvent(e,t){return this.#e(i.fF,e,t)}setPageViewName(e,t){return this.#e(i.Fw,e,t)}setCustomAttribute(e,t,r){return this.#e(i.cD,e,t,r)}noticeError(e,t){return this.#e(i.o5,e,t)}setUserId(e,t=!1){return this.#e(i.Dl,e,t)}setApplicationVersion(e){return this.#e(i.nb,e)}setErrorHandler(e){return this.#e(i.bt,e)}addRelease(e,t){return this.#e(i.k6,e,t)}log(e,t){return this.#e("log",e,t)}start(){return this.#e("start")}finished(e){return this.#e(i.BL,e)}recordReplay(){return this.#e(i.CH)}pauseReplay(){return this.#e(i.Tb)}addToTrace(e){return this.#e(i.U2,e)}setCurrentRouteName(e){return this.#e(i.PA,e)}interaction(e){return this.#e(i.dT,e)}wrapLogger(e,t,r){return this.#e(i.Wb,e,t,r)}measure(e,t){return this.#e(i.V1,e,t)}consent(e){return this.#e(i.Pv,e)}}},4261(e,t,r){"use strict";r.d(t,["BL",0,"finished","CH",0,"recordReplay","Dl",0,"setUserId","Fw",0,"setPageViewName","PA",0,"setCurrentRouteName","Pv",0,"consent","Tb",0,"pauseReplay","U2",0,"addToTrace","V1",0,"measure","Wb",0,"wrapLogger","bt",0,"setErrorHandler","cD",0,"setCustomAttribute","dT",0,"interaction","eY",0,"register","fF",0,"recordCustomEvent","hG",0,"addPageAction","k6",0,"addRelease","nb",0,"setApplicationVersion","o5",0,"noticeError"])},1738(e,t,r){"use strict";r.d(t,{U:()=>l,Y:()=>d});var n=r(3241),i=r(9908),a=r(1863),s=r(944),o=r(3969),c=r(8362),u=r(860);function d(e,t,r,a){const d=a||r;!d||d[e]&&d[e]!==c.d.prototype[e]||(d[e]=function(){(0,i.p)(o.xV,["API/"+e+"/called"],void 0,u.K7.metrics,r.ee),(0,n.W)({drained:!!r.runtime?.activatedFeatures,type:"data",name:"api",feature:"api-"+e,data:{}});try{return t.apply(this,arguments)}catch(e){(0,s.R)(23,e)}})}function l(e,t,r,n,s){const o=e.info;null===r?delete o.jsAttributes[t]:o.jsAttributes[t]=r,(s||null===r)&&(0,i.p)("api-"+n,[(0,a.t)(),t,r],void 0,"session",e.ee)}},8374(e,t,r){r.nc=(()=>{try{return document?.currentScript?.nonce}catch(e){}return""})()},860(e,t,r){"use strict";const n="events",i="jserrors",a="browser/blobs",s="browser/logs",o={ajax:"ajax",genericEvents:"generic_events",jserrors:i,logging:"logging",metrics:"metrics",pageAction:"page_action",pageViewEvent:"page_view_event",pageViewTiming:"page_view_timing",sessionReplay:"session_replay",sessionTrace:"session_trace",softNav:"soft_navigations"},c={[o.pageViewEvent]:1,[o.pageViewTiming]:2,[o.metrics]:3,[o.jserrors]:4,[o.softNav]:5,[o.ajax]:6,[o.sessionTrace]:7,[o.sessionReplay]:8,[o.logging]:9,[o.genericEvents]:10},u={[o.pageViewEvent]:"rum",[o.pageViewTiming]:n,[o.ajax]:n,[o.softNav]:n,[o.metrics]:i,[o.jserrors]:i,[o.sessionTrace]:a,[o.sessionReplay]:a,[o.logging]:s,[o.genericEvents]:"ins"};r.d(t,["$J",0,u,"K7",0,o,"P3",0,c,"XX",0,i,"Yy",0,s,"df",0,a,"hg",0,"connect"])}};const t={};function r(n){const i=t[n];if(void 0!==i)return i.exports;const a=t[n]={exports:{}};return e[n](a,a.exports,r),a.exports}r.m=e,r.d=(e,t)=>{if(Array.isArray(t))for(var n=0;n<t.length;){var i=t[n++],a=t[n++];r.o(e,i)?0===a&&n++:0===a?Object.defineProperty(e,i,{enumerable:!0,value:t[n++]}):Object.defineProperty(e,i,{enumerable:!0,get:a})}else for(var i in t)r.o(t,i)&&!r.o(e,i)&&Object.defineProperty(e,i,{enumerable:!0,get:t[i]})},r.f={},r.e=e=>Promise.all(Object.keys(r.f).reduce((t,n)=>(r.f[n](e,t),t),[])),r.u=e=>"nr-rum-1.324.1.min.js",r.o=(e,t)=>Object.prototype.hasOwnProperty.call(e,t),(()=>{const e={},t="NRBA-1.324.1.PROD:";r.l=(n,i,a,s)=>{if(e[n])return void e[n].push(i);let o,c;if(void 0!==a){const e=document.getElementsByTagName("script");for(var u=0;u<e.length;u++){const r=e[u];if(r.getAttribute("src")==n||r.getAttribute("data-webpack")==t+a){o=r;break}}}if(!o){c=!0;var d={296:"sha512-zuv39xzZ8AH/HwpVrtkixvcBuOFo2ydcFzMtXjx+3Iwr5g++inX+6YDH7J/8fOCAtBetz8aDyaYCRkGy2nnG/w=="};o=document.createElement("script"),o.charset="utf-8",r.nc&&o.setAttribute("nonce",r.nc),o.setAttribute("data-webpack",t+a),o.src=n,0!==o.src.indexOf(window.location.origin+"/")&&(o.crossOrigin="anonymous"),d[s]&&(o.integrity=d[s])}e[n]=[i];const l=(t,r)=>{o.onerror=o.onload=null,clearTimeout(f);const i=e[n];if(delete e[n],o.parentNode?.removeChild(o),i?.forEach(e=>e(r)),t)return t(r)},f=setTimeout(l.bind(null,void 0,{type:"timeout",target:o}),12e4);o.onerror=l.bind(null,o.onerror),o.onload=l.bind(null,o.onload),c&&document.head.appendChild(o)}})(),r.r=e=>{Symbol.toStringTag&&Object.defineProperty(e,Symbol.toStringTag,{value:"Module"}),Object.defineProperty(e,"__esModule",{value:!0})},r.p="https://js-agent.newrelic.com/",(()=>{const e={374:0,840:0};r.f.j=(t,n)=>{let i=r.o(e,t)?e[t]:void 0;if(0!==i)if(i)n.push(i[2]);else{const a=new Promise((r,n)=>i=e[t]=[r,n]);n.push(i[2]=a);const s=r.p+r.u(t),o=new Error,c=n=>{if(r.o(e,t)&&(i=e[t],0!==i&&(e[t]=void 0),i)){const e=n&&("load"===n.type?"missing":n.type),r=n&&n.target&&n.target.src;o.message="Loading chunk "+t+" failed: ("+e+": "+r+")",o.name="ChunkLoadError",o.type=e,o.request=r,i[1](o)}};r.l(s,c,"chunk-"+t,t)}};const t=(t,n)=>{let[i,a,s]=n;var o,c,u=0;if(i.some(t=>0!==e[t])){for(o in a)r.o(a,o)&&(r.m[o]=a[o]);if(s)s(r)}for(t&&t(n);u<i.length;u++)c=i[u],r.o(e,c)&&e[c]&&e[c][0](),e[c]=0},n=self["webpackChunk:NRBA-1.324.1.PROD"]=self["webpackChunk:NRBA-1.324.1.PROD"]||[];n.forEach(t.bind(null,0)),n.push=t.bind(null,n.push.bind(n))})(),(()=>{"use strict";r(8374);var e=r(8362),t=r(860);const n=Object.values(t.K7);var i=r(384),a=r(1741);var s=r(2555),o=r(981);t.K7.genericEvents,o.R.PA,o.R.UA,o.R.BP;const c={RESOURCES:"experimental.resources",REGISTER:"register"};var u=r(9300);const d=e=>{if(!e||"string"!=typeof e)return!1;try{document.createDocumentFragment().querySelector(e)}catch{return!1}return!0};var l=r(2614),f=r(944),g=r(8122);const p="[data-nr-mask]",m=e=>(0,g.a)(e,(()=>{const e={feature_flags:[],experimental:{register:!1,resources:!1,iframe_bridge:!1,iframe_domains:[]},mask_selector:"*",block_selector:"[data-nr-block]",mask_input_options:{color:!1,date:!1,"datetime-local":!1,email:!1,month:!1,number:!1,range:!1,search:!1,tel:!1,text:!1,time:!1,url:!1,week:!1,textarea:!1,select:!1,password:!0}};return{ajax:{deny_list:void 0,block_internal:!0,enabled:!0,autoStart:!0,capture_payloads:u.mo.NONE},api:{register:{get enabled(){return e.feature_flags.includes(c.REGISTER)||e.experimental.register},set enabled(t){e.experimental.register=t},duplicate_data_to_container:!1,get allow_iframe_bridge(){return e.feature_flags.includes(c.IFRAME_BRIDGE)||e.experimental.iframe_bridge},set allow_iframe_bridge(t){e.experimental.iframe_bridge=t},get iframe_domains(){return e.experimental.iframe_domains},set iframe_domains(t){Array.isArray(t)?e.experimental.iframe_domains=t:(0,f.R)(1,t)}}},browser_consent_mode:{enabled:!1},distributed_tracing:{enabled:void 0,exclude_newrelic_header:void 0,cors_use_newrelic_header:void 0,cors_use_tracecontext_headers:void 0,allowed_origins:void 0},get feature_flags(){return e.feature_flags},set feature_flags(t){e.feature_flags=t},generic_events:{enabled:!0,autoStart:!0},harvest:{interval:30},jserrors:{enabled:!0,autoStart:!0},logging:{enabled:!0,autoStart:!0},metrics:{enabled:!0,autoStart:!0},obfuscate:void 0,page_action:{enabled:!0},page_view_event:{enabled:!0,autoStart:!0},page_view_timing:{enabled:!0,autoStart:!0},performance:{capture_marks:!1,capture_measures:!1,capture_detail:!0,resources:{get enabled(){return e.feature_flags.includes(c.RESOURCES)||e.experimental.resources},set enabled(t){e.experimental.resources=t},asset_types:[],first_party_domains:[],ignore_newrelic:!0}},privacy:{cookies_enabled:!0},proxy:{assets:void 0,beacon:void 0},session:{expiresMs:l.wk,inactiveMs:l.BB},session_replay:{autoStart:!0,enabled:!1,preload:!1,collect_fonts:!1,inline_images:!1,fix_stylesheets:!0,mask_all_inputs:!0,get mask_text_selector(){return e.mask_selector},set mask_text_selector(t){d(t)?e.mask_selector="".concat(t,",").concat(p):""===t||null===t?e.mask_selector=p:(0,f.R)(5,t)},get block_class(){return"nr-block"},get ignore_class(){return"nr-ignore"},get mask_text_class(){return"nr-mask"},get block_selector(){return e.block_selector},set block_selector(t){d(t)?e.block_selector+=",".concat(t):""!==t&&(0,f.R)(6,t)},get mask_input_options(){return e.mask_input_options},set mask_input_options(t){t&&"object"==typeof t?e.mask_input_options={...t,password:!0}:(0,f.R)(7,t)}},session_trace:{enabled:!0,autoStart:!0},soft_navigations:{enabled:!0,autoStart:!0},ssl:void 0,user_actions:{enabled:!0,elementAttributes:["id","className","tagName","type"]},web_sockets:{enabled:!1}}})());var h=r(6154),v=r(9324);let b=0;const y={buildEnv:"PROD",distMethod:"CDN",version:v.xv,originTime:h.WN},_={consented:!1},w={activatedFeatures:void 0,appMetadata:{},configured:!1,get consented(){return this.session?.state?.consent||_.consented},set consented(e){_.consented=e},customTransaction:void 0,denyList:[],disabled:!1,drainRegistry:new Map,connector:void 0,harvester:void 0,v2Target:void 0,isolatedBacklog:!1,isRecording:!1,loaderType:void 0,maxBytes:3e4,obfuscator:void 0,onerror:void 0,ptid:void 0,releaseIds:{},session:void 0,timeKeeper:void 0,registeredEntities:[],jsAttributesMetadata:{bytes:0},get harvestCount(){return++b},listeningForIframeMessages:!1},R="BA";var A=r(7836),x=r(3241);const E={accountID:void 0,trustKey:void 0,agentID:void 0,licenseKey:void 0,applicationID:void 0,xpid:void 0};var S=r(9908);const k="newrelic-iframe-";function T(e,t={},n,o){let{init:c,info:u,loader_config:d,runtime:l={},exposed:f=!0}=t;if(!u){const e=(0,i.pV)();c=e.init,u=e.info,d=e.loader_config}var p;e.init=m(c||{}),e.loader_config=(p=d||{},(0,g.a)(p,E)),u.jsAttributes??={},h.bv&&(u.jsAttributes.isWorker=!0),e.info=(0,s.D)(u);const v=e.init;e.runtime??=(e=>{const t=(0,g.a)(e,w),r=Object.keys(y).reduce((e,t)=>(e[t]={value:y[t],writable:!1,configurable:!0,enumerable:!0},e),{});return Object.defineProperties(t,r)})(l),e.runtime.v2Target??={type:R,instance:e.agentIdentifier,get id(){return e.runtime.appMetadata?.agents?.[0]?.entityGuid},get attributes(){return{"entity.guid":this.id,appId:e.info.applicationID}}},v.proxy.assets&&(e=>{const t=e.startsWith("http");e+="/",r.p=t?e:"https://"+e})(v.proxy.assets),e.runtime.configured||(Object.defineProperty(e,"beacons",{get:()=>[e.info.beacon,e.info.errorBeacon,e.init.proxy.assets,e.init.proxy.beacon].filter(Boolean)}),Object.defineProperty(e.runtime,"denyList",{get:()=>[...e.init.ajax.deny_list||[],...e.init.ajax.block_internal?e.beacons:[]]}),e.runtime.ptid=e.agentIdentifier,function(e){const t=(0,i.pV)();Object.getOwnPropertyNames(a.W.prototype).forEach(r=>{const n=a.W.prototype[r];if("function"!=typeof n||"constructor"===n)return;let i=t[r];e[r]&&!1!==e.exposed&&"micro-agent"!==e.runtime?.loaderType&&(t[r]=(...t)=>{const n=e[r](...t);return i?i(...t):n})})}(e),e.runtime.loaderType=n,e.ee=A.ee.get(e.agentIdentifier),e.exposed=f,(0,x.W)({drained:!!e.runtime.activatedFeatures,type:"lifecycle",name:"initialize",feature:void 0,data:e.config}),e.init.api.register.allow_iframe_bridge&&h.gm.addEventListener("message",t=>{"string"==typeof t.data?.type&&t.data.type.startsWith(k)&&(0,S.p)("iframe-message",[t],void 0,"IFRAME",e.ee)}),e.runtime.configured=!0)}var j=r(1863),P=r(4261),N=r(1738);var O=r(1687),M=r(4234),I=r(5289),D=r(7767);function V(e){return!!(0,i.dV)().o.MO&&(0,D.V)(e)&&!0===e?.session_trace.enabled}var W=r(6389),B=r(7699);const C=new WeakSet,K=new WeakMap;class U extends M.W{constructor(e,t){super(e,t),this.abortHandler=void 0,this.featAggregate=void 0,this.loadedSuccessfully=void 0,this.onAggregateImported=new Promise(e=>{this.loadedSuccessfully=e}),this.deferred=Promise.resolve(),!1===e.init[this.featureName].autoStart?this.deferred=new Promise((t,r)=>{this.ee.on("manual-start-all",(0,W.J)(()=>{(0,O.Ak)(e,this.featureName),t()}))}):(0,O.Ak)(e,t)}importAggregator(e,t,n={}){if(this.featAggregate)return;const i=async()=>{if(await this.deferred,this.#t(e),!(0,s.f)(e.info))return(0,f.R)(43),e.ee.abort(),void this.loadedSuccessfully(!1);try{await async function(e,t,n){if(K.has(e))return K.get(e);const i=(async()=>{if((0,D.V)(e.init))try{const{setupAgentSession:t}=await r.e(296).then(r.bind(r,1768));t(e)}catch(e){(0,f.R)(20,e),t.emit("internal-error",[e]),(0,S.p)(B.qh,[e],void 0,n,t)}if(e.init.api.register.allow_iframe_bridge)try{const{setupIframeMFEMessageListener:t}=await Promise.resolve().then(function(){const e=new Error("Cannot find module '../../loaders/configure/iframe-message-handler'");throw e.code="MODULE_NOT_FOUND",e});t(e)}catch(e){(0,f.R)(23,e)}const[{Connector:i},{Harvester:a}]=await Promise.all([r.e(296).then(r.bind(r,6589)),r.e(296).then(r.bind(r,5237))]);e.runtime.connector=new i(e),e.runtime.harvester=new a(e);const s=Object.values(e.features).filter(t=>e.runtime.drainRegistry.has(t.featureName));Promise.all(s.map(e=>e.onAggregateImported)).then(()=>e.runtime.harvester.startTimer())})();K.set(e,i),await i}(e,this.ee,this.featureName)}catch(e){return(0,f.R)(79,e),this.ee.abort(),void this.loadedSuccessfully(!1)}try{if(!this.#r(this.featureName,e.runtime.session,e.init))return this.abortHandler?.(),(0,O.Ze)(this.agentRef,this.featureName),void this.loadedSuccessfully(!1);const{Aggregate:r}=await t();this.featAggregate=new r(e,n),e.runtime.harvester.initializedAggregates.push(this.featAggregate),this.loadedSuccessfully(!0)}catch(e){(0,f.R)(34,e),this.abortHandler?.(),(0,O.Ze)(this.agentRef,this.featureName,!0),this.loadedSuccessfully(!1)}};h.RI?(0,I.GG)(()=>i(),!0):i()}#r(e,r,n){if(this.blocked)return!1;switch(e){case t.K7.sessionReplay:return V(n)&&!!r;case t.K7.sessionTrace:return!!r;default:return!0}}#t(e){if(!C.has(e)&&(C.add(e),!(0,s.f)(e.info))){const t=(0,i.pV)();let r={...t.info?.jsAttributes};try{r={...r,...e.info?.jsAttributes}}catch(e){}T(e,{...t,info:{...t.info,jsAttributes:r},runtime:e.runtime},e.runtime.loaderType)}}}var L=r(6630);class F extends U{static featureName=L.T;constructor(e){var t;super(e,L.T),this.setupInspectionEvents(),t=e,(0,N.Y)(P.Fw,function(e,r){"string"==typeof e&&("/"!==e.charAt(0)&&(e="/"+e),t.runtime.customTransaction=(r||"http://custom.transaction")+e,(0,S.p)("api-"+P.Fw,[(0,j.t)()],void 0,void 0,t.ee))},t),this.importAggregator(e,()=>e.init.feature_flags.includes("rum_v2")?r.e(296).then(r.bind(r,908)):r.e(296).then(r.bind(r,7927)))}setupInspectionEvents(){const e=(e,t)=>{e&&(0,x.W)({timeStamp:e.timeStamp,loaded:"complete"===e.target.readyState,type:"window",name:t,data:e.target.location+""})};(0,I.sB)(t=>{e(t,"DOMContentLoaded")}),(0,I.GG)(t=>{e(t,"load")}),(0,I.Qr)(t=>{e(t,"navigate")}),this.ee.on(l.tS.UPDATE,(e,t)=>{(0,x.W)({type:"lifecycle",name:"session",data:t})})}}class G extends e.d{constructor(e){var t;(super(),h.gm)?(this.features={},(0,i.bQ)(this.agentIdentifier,this),this.desiredFeatures=new Set(e.features||[]),this.desiredFeatures.add(F),T(this,e,e.loaderType||"agent"),t=this,(0,N.Y)(P.cD,function(e,r,n=!1){if("string"==typeof e){if(["string","number","boolean"].includes(typeof r)||null===r)return(0,N.U)(t,e,r,P.cD,n);(0,f.R)(40,typeof r)}else(0,f.R)(39,typeof e)},t),function(e){(0,N.Y)(P.Dl,function(t,r=!1){if("string"!=typeof t&&null!==t)return void(0,f.R)(41,typeof t);const n=e.info.jsAttributes["enduser.id"];r&&null!=n&&n!==t?(0,S.p)("api-setUserIdAndResetSession",[t],void 0,"session",e.ee):(0,N.U)(e,"enduser.id",t,P.Dl,!0)},e)}(this),function(e){(0,N.Y)(P.nb,function(t){if("string"==typeof t||null===t)return(0,N.U)(e,"application.version",t,P.nb,!1);(0,f.R)(42,typeof t)},e)}(this),function(e){(0,N.Y)("start",function(){e.ee.emit("manual-start-all")},e)}(this),function(e){(0,N.Y)(P.Pv,function(t=!0){if("boolean"==typeof t){if((0,S.p)("api-"+P.Pv,[t],void 0,"session",e.ee),e.runtime.consented=t,t){const t=e.features.page_view_event;t.onAggregateImported.then(e=>{const r=t.featAggregate;e&&!r.sentRum&&r.sendRum?.()})}}else(0,f.R)(65,typeof t)},e)}(this),this.run()):(0,f.R)(21)}get config(){return{info:this.info,init:this.init,loader_config:this.loader_config,runtime:this.runtime}}get api(){return this}run(){try{const e=function(e){const t={};return n.forEach(r=>{t[r]=!!e[r]?.enabled}),t}(this.init),r=[...this.desiredFeatures],i=this.init.feature_flags.includes("rum_v2");r.sort((e,r)=>t.P3[e.featureName]-t.P3[r.featureName]),r.forEach(r=>{if(!e[r.featureName]&&(i||r.featureName!==t.K7.pageViewEvent))return;const n=function(e){switch(e){case t.K7.ajax:return[t.K7.jserrors];case t.K7.sessionTrace:return[t.K7.ajax,t.K7.pageViewEvent];case t.K7.sessionReplay:return[t.K7.sessionTrace];case t.K7.pageViewTiming:return[t.K7.pageViewEvent];default:return[]}}(r.featureName).filter(e=>!(e in this.features));n.length>0&&(0,f.R)(36,{targetFeature:r.featureName,missingDependencies:n}),this.features[r.featureName]=new r(this)})}catch(e){(0,f.R)(22,e);for(const e in this.features)this.features[e].abortHandler?.();const t=(0,i.Zm)();delete t.initializedAgents[this.agentIdentifier]?.features,delete this.sharedAggregator;return t.ee.get(this.agentIdentifier).abort(),!1}}}var H=r(2843),z=r(782);class Y extends U{static featureName=z.T;constructor(e){super(e,z.T),h.RI&&((0,H.u)(()=>(0,S.p)("docHidden",[(0,j.t)()],void 0,z.T,this.ee),!0),(0,H.G)(()=>(0,S.p)("winPagehide",[(0,j.t)()],void 0,z.T,this.ee)),this.importAggregator(e,()=>r.e(296).then(r.bind(r,9981))))}}var Z=r(3969);class q extends U{static featureName=Z.TZ;constructor(e){super(e,Z.TZ),this.importAggregator(e,()=>r.e(296).then(r.bind(r,9623)))}}new G({features:[F,Y,q],loaderType:"lite"})})()})();</script>
+	
+	<!--FavIcon-->
+	<link rel="icon" href="/favicon.ico">
+
+	<title>Modular 11 Events</title>
+
+	<!--Scripts and Styles-->
+	<!--Main CSS-->
+<link rel="stylesheet" href="/assets/css/main.css?v=1.1795687405750">
+
+
+<!--Environment-->
+<script>
+	const ENVIRONMENT = "production";
+	const PUSHER_KEY = "262cbc002ed0f68d1b7d";
+	const PUSHER_CLUSTER = "eu";
+	const pathMapScript = "https://maps.googleapis.com/maps/api/js?key=AIzaSyB6hgTqwP4Asd3p3TwJjXVPvO0Zjy5n2ws&callback=mod.institutionTableFilter.matrixReady&sensor=false&libraries=geometry,places";
+	const section = "/events/";
+	const CHAT_APPID = "";
+	const ROLLBAR_TOKEN = "";
+	const ajax_type = "";
+	var initVideoPrev;
+</script>
+
+	<script>
+	var _rollbarConfig = {
+		accessToken: ROLLBAR_TOKEN,
+		captureUncaught: true,
+		captureUnhandledRejections: true,
+		payload: {
+			environment: ENVIRONMENT,
+
+			
+			//trace_id: 'abc',
+			client: {
+				javascript: {
+					code_version: "1.0.0",
+					source_map_enabled: true,
+					guess_uncaught_frames: true
+				}
+			},
+		}
+	};
+	// Rollbar Snippet
+	!function(r){var e={};function o(n){if(e[n])return e[n].exports;var t=e[n]={i:n,l:!1,exports:{}};return r[n].call(t.exports,t,t.exports,o),t.l=!0,t.exports}o.m=r,o.c=e,o.d=function(r,e,n){o.o(r,e)||Object.defineProperty(r,e,{enumerable:!0,get:n})},o.r=function(r){"undefined"!=typeof Symbol&&Symbol.toStringTag&&Object.defineProperty(r,Symbol.toStringTag,{value:"Module"}),Object.defineProperty(r,"__esModule",{value:!0})},o.t=function(r,e){if(1&e&&(r=o(r)),8&e)return r;if(4&e&&"object"==typeof r&&r&&r.__esModule)return r;var n=Object.create(null);if(o.r(n),Object.defineProperty(n,"default",{enumerable:!0,value:r}),2&e&&"string"!=typeof r)for(var t in r)o.d(n,t,function(e){return r[e]}.bind(null,t));return n},o.n=function(r){var e=r&&r.__esModule?function(){return r.default}:function(){return r};return o.d(e,"a",e),e},o.o=function(r,e){return Object.prototype.hasOwnProperty.call(r,e)},o.p="",o(o.s=0)}([function(r,e,o){"use strict";var n=o(1),t=o(5);_rollbarConfig=_rollbarConfig||{},_rollbarConfig.rollbarJsUrl=_rollbarConfig.rollbarJsUrl||"https://cdn.rollbar.com/rollbarjs/refs/tags/v2.26.0/rollbar.min.js",_rollbarConfig.async=void 0===_rollbarConfig.async||_rollbarConfig.async;var a=n.setupShim(window,_rollbarConfig),l=t(_rollbarConfig);window.rollbar=n.Rollbar,a.loadFull(window,document,!_rollbarConfig.async,_rollbarConfig,l)},function(r,e,o){"use strict";var n=o(2),t=o(3);function a(r){return function(){try{return r.apply(this,arguments)}catch(r){try{console.error("[Rollbar]: Internal error",r)}catch(r){}}}}var l=0;function i(r,e){this.options=r,this._rollbarOldOnError=null;var o=l++;this.shimId=function(){return o},"undefined"!=typeof window&&window._rollbarShims&&(window._rollbarShims[o]={handler:e,messages:[]})}var s=o(4),d=function(r,e){return new i(r,e)},c=function(r){return new s(d,r)};function u(r){return a((function(){var e=this,o=Array.prototype.slice.call(arguments,0),n={shim:e,method:r,args:o,ts:new Date};window._rollbarShims[this.shimId()].messages.push(n)}))}i.prototype.loadFull=function(r,e,o,n,t){var l=!1,i=e.createElement("script"),s=e.getElementsByTagName("script")[0],d=s.parentNode;i.crossOrigin="",i.src=n.rollbarJsUrl,o||(i.async=!0),i.onload=i.onreadystatechange=a((function(){if(!(l||this.readyState&&"loaded"!==this.readyState&&"complete"!==this.readyState)){i.onload=i.onreadystatechange=null;try{d.removeChild(i)}catch(r){}l=!0,function(){var e;if(void 0===r._rollbarDidLoad){e=new Error("rollbar.js did not load");for(var o,n,a,l,i=0;o=r._rollbarShims[i++];)for(o=o.messages||[];n=o.shift();)for(a=n.args||[],i=0;i<a.length;++i)if("function"==typeof(l=a[i])){l(e);break}}"function"==typeof t&&t(e)}()}})),d.insertBefore(i,s)},i.prototype.wrap=function(r,e,o){try{var n;if(n="function"==typeof e?e:function(){return e||{}},"function"!=typeof r)return r;if(r._isWrap)return r;if(!r._rollbar_wrapped&&(r._rollbar_wrapped=function(){o&&"function"==typeof o&&o.apply(this,arguments);try{return r.apply(this,arguments)}catch(o){var e=o;throw e&&("string"==typeof e&&(e=new String(e)),e._rollbarContext=n()||{},e._rollbarContext._wrappedSource=r.toString(),window._rollbarWrappedError=e),e}},r._rollbar_wrapped._isWrap=!0,r.hasOwnProperty))for(var t in r)r.hasOwnProperty(t)&&(r._rollbar_wrapped[t]=r[t]);return r._rollbar_wrapped}catch(e){return r}};for(var p="log,debug,info,warn,warning,error,critical,global,configure,handleUncaughtException,handleAnonymousErrors,handleUnhandledRejection,captureEvent,captureDomContentLoaded,captureLoad".split(","),f=0;f<p.length;++f)i.prototype[p[f]]=u(p[f]);r.exports={setupShim:function(r,e){if(r){var o=e.globalAlias||"Rollbar";if("object"==typeof r[o])return r[o];r._rollbarShims={},r._rollbarWrappedError=null;var l=new c(e);return a((function(){e.captureUncaught&&(l._rollbarOldOnError=r.onerror,n.captureUncaughtExceptions(r,l,!0),e.wrapGlobalEventHandlers&&t(r,l,!0)),e.captureUnhandledRejections&&n.captureUnhandledRejections(r,l,!0);var a=e.autoInstrument;return!1!==e.enabled&&(void 0===a||!0===a||function(r){return!("object"!=typeof r||void 0!==r.page&&!r.page)}(a))&&r.addEventListener&&(r.addEventListener("load",l.captureLoad.bind(l)),r.addEventListener("DOMContentLoaded",l.captureDomContentLoaded.bind(l))),r[o]=l,l}))()}},Rollbar:c}},function(r,e,o){"use strict";function n(r,e,o,n){r._rollbarWrappedError&&(n[4]||(n[4]=r._rollbarWrappedError),n[5]||(n[5]=r._rollbarWrappedError._rollbarContext),r._rollbarWrappedError=null);var t=e.handleUncaughtException.apply(e,n);o&&o.apply(r,n),"anonymous"===t&&(e.anonymousErrorsPending+=1)}r.exports={captureUncaughtExceptions:function(r,e,o){if(r){var t;if("function"==typeof e._rollbarOldOnError)t=e._rollbarOldOnError;else if(r.onerror){for(t=r.onerror;t._rollbarOldOnError;)t=t._rollbarOldOnError;e._rollbarOldOnError=t}e.handleAnonymousErrors();var a=function(){var o=Array.prototype.slice.call(arguments,0);n(r,e,t,o)};o&&(a._rollbarOldOnError=t),r.onerror=a}},captureUnhandledRejections:function(r,e,o){if(r){"function"==typeof r._rollbarURH&&r._rollbarURH.belongsToShim&&r.removeEventListener("unhandledrejection",r._rollbarURH);var n=function(r){var o,n,t;try{o=r.reason}catch(r){o=void 0}try{n=r.promise}catch(r){n="[unhandledrejection] error getting `promise` from event"}try{t=r.detail,!o&&t&&(o=t.reason,n=t.promise)}catch(r){}o||(o="[unhandledrejection] error getting `reason` from event"),e&&e.handleUnhandledRejection&&e.handleUnhandledRejection(o,n)};n.belongsToShim=o,r._rollbarURH=n,r.addEventListener("unhandledrejection",n)}}}},function(r,e,o){"use strict";function n(r,e,o){if(e.hasOwnProperty&&e.hasOwnProperty("addEventListener")){for(var n=e.addEventListener;n._rollbarOldAdd&&n.belongsToShim;)n=n._rollbarOldAdd;var t=function(e,o,t){n.call(this,e,r.wrap(o),t)};t._rollbarOldAdd=n,t.belongsToShim=o,e.addEventListener=t;for(var a=e.removeEventListener;a._rollbarOldRemove&&a.belongsToShim;)a=a._rollbarOldRemove;var l=function(r,e,o){a.call(this,r,e&&e._rollbar_wrapped||e,o)};l._rollbarOldRemove=a,l.belongsToShim=o,e.removeEventListener=l}}r.exports=function(r,e,o){if(r){var t,a,l="EventTarget,Window,Node,ApplicationCache,AudioTrackList,ChannelMergerNode,CryptoOperation,EventSource,FileReader,HTMLUnknownElement,IDBDatabase,IDBRequest,IDBTransaction,KeyOperation,MediaController,MessagePort,ModalWindow,Notification,SVGElementInstance,Screen,TextTrack,TextTrackCue,TextTrackList,WebSocket,WebSocketWorker,Worker,XMLHttpRequest,XMLHttpRequestEventTarget,XMLHttpRequestUpload".split(",");for(t=0;t<l.length;++t)r[a=l[t]]&&r[a].prototype&&n(e,r[a].prototype,o)}}},function(r,e,o){"use strict";function n(r,e){this.impl=r(e,this),this.options=e,function(r){for(var e=function(r){return function(){var e=Array.prototype.slice.call(arguments,0);if(this.impl[r])return this.impl[r].apply(this.impl,e)}},o="log,debug,info,warn,warning,error,critical,global,configure,handleUncaughtException,handleAnonymousErrors,handleUnhandledRejection,_createItem,wrap,loadFull,shimId,captureEvent,captureDomContentLoaded,captureLoad".split(","),n=0;n<o.length;n++)r[o[n]]=e(o[n])}(n.prototype)}n.prototype._swapAndProcessMessages=function(r,e){var o,n,t;for(this.impl=r(this.options);o=e.shift();)n=o.method,t=o.args,this[n]&&"function"==typeof this[n]&&("captureDomContentLoaded"===n||"captureLoad"===n?this[n].apply(this,[t[0],o.ts]):this[n].apply(this,t));return this},r.exports=n},function(r,e,o){"use strict";r.exports=function(r){return function(e){if(!e&&!window._rollbarInitialized){for(var o,n,t=(r=r||{}).globalAlias||"Rollbar",a=window.rollbar,l=function(r){return new a(r)},i=0;o=window._rollbarShims[i++];)n||(n=o.handler),o.handler._swapAndProcessMessages(l,o.messages);window[t]=n,window._rollbarInitialized=!0}}}}]);
+	// End Rollbar Snippet
+</script>
+
+<!--Libs-->
+<script id="vendor-script" data-vendor-script src="/assets/js/vendors.min.js?v=1.1795687405750"></script>
+
+<!--Main JS-->
+	<script src="/assets/js/main.min.js?v=1.1795687405750"></script>
+
+
+	<script language='javascript'>
+		// Config for all ajax queries to properly response when session timeout
+		$.ajaxSetup({
+			headers: {
+				"x-request-type": 'ajax'
+			}
+		});
+	</script>
+
+	<script language='javascript'>
+		var link = '/';
+		var requestToken = new RequestToken();
+		var sessionExpired = new SessionExpired();
+
+		// config loader for all ajax requests
+		$(document).ajaxSend(function(event, request, settings) {
+			$.active == '1' ? $('.horizontal-loader').show() : '';
+		});
+
+		$(document).ajaxComplete(function(event, request, settings) {
+			$.active == '1' ? $('.horizontal-loader').hide() : '';
+		});
+
+		// Pusher object
+		var pusher = new InitPusher({
+			authParams: requestToken.getParams()
+		});
+		document.addEventListener("DOMContentLoaded", function() {
+
+			//Prevent reloading page while file is uploading
+			$(document).on('click', 'a', function(e) {
+				if (!processingUpload) {
+					return;
+				}
+
+				e.preventDefault();
+				let url = (!!e.target.href) ? e.target.href : link;
+				const params = {
+					title: 'Warning',
+					body: 'If you want to navigate away from this page, please open a new tab to avoid losing your upload.',
+					footer: '<button class="btn btn-primary btn-lg btn-green" js-redirect="' + url + '">Open new tab</button>'
+				};
+				mod._openConfirm(params);
+				$('.modal-body').find('.container').addClass('container-custom');
+			});
+
+			window.onbeforeunload = function() {
+				if (processingUpload) {
+					return "If you navigate away you will loss the progress.";
+				} else {
+					return null;
+				}
+			};
+
+			$(document).ajaxSuccess(function(event, request, settings) {
+				if (request.status == 401) {
+					sessionExpired.show();
+				}
+			});
+			$(document).ajaxError(function(event, request, settings) {
+				if (request.status == 401) {
+					sessionExpired.show();
+				}
+			});
+
+			/*Init Top menu*/
+			setActiveLink();
+			setActiveDropdown();
+
+			/*Temp*/
+			$('.select-in-header').on('changed.bs.select', function(e, clickedIndex, newValue, oldValue) {
+				if (!!$(e.currentTarget).val()) {
+					link = $(e.currentTarget).val();
+				}
+				window.open($(e.currentTarget).val(), '_self');
+			});
+
+			$('#user-select-open').click();
+		});
+
+		let modalAlrets;
+		let modalOverlay;
+		let submitFormAnimation;
+		$(document).ready(() => {
+			modalOverlay = new ModalOverlay();
+			modalAlrets = new ModalAlert();
+			submitFormAnimation = new ModalAnimation();
+		})
+	</script>
+
+			<script language='javascript'>
+			// Termly Tracking Code
+			(function() {
+				var s = document.createElement('script');
+				s.type = 'text/javascript';
+				s.async = true;
+				s.src = 'https://app.termly.io/embed.min.js';
+				s.id = 'b1dec0c6-6095-45f3-9c65-0da363f42585';
+				s.setAttribute("data-name", "termly-embed-banner");
+				var x = document.getElementsByTagName('script')[0];
+				x.parentNode.insertBefore(s, x);
+			})();
+		</script>
+	
+	</head>
+
+
+<body class="staticimage">
+	<div class="notification">
+	</div>
+		<div class="container-fluid new-design" js-body-content>
+		<div class="row mobile-design" style="display: flex; margin: 0;">
+			<div class="col-xs-12 mobile-design">
+				<style>
+    .new-design .t-navigations .active a,
+    .new-design .t-navigations a:hover {
+        background-color: #000 !important;
+        color: #fff !important;
+	}
+	.new-design .t-navigations a {
+        color: #000!important;
+	}
+
+	.new-design .container-standings-list .navigation-tab li.active > a,
+	.new-design .container-standings-list .navigation-tab li.active:hover > a,
+	.new-design .container-standings-list .navigation-tab li:hover > a,
+	.new-design .container-standings-list .navigation-tab li.active>a:focus,
+    .new-design .container-table-matches .navigation-tab li.active > a,
+    .new-design .container-table-matches .navigation-tab li.active:hover > a,
+    .new-design .container-table-matches .navigation-tab li:hover > a,
+    .new-design .container-table-matches .navigation-tab li.active>a:focus {
+		background-color: #000 !important;
+		color: #fff !important;
+	}
+
+    .new-design .container-table-matches .container-table-content .row-heading,
+    .new-design .container-table-standing .row-heading,
+    .new-design .container-table-matches .container-table-content .btn-watch:before  {
+		background-color: #000 !important;
+		color: #fff !important;
+	}
+
+    .new-design .container-table-matches .container-table-content .btn-watch {
+        background-color: #000 !important;
+        color: #fff !important;
+    }
+
+	.team-loader .blob,
+    .new-design .blob,
+    .new-design .bootstrap-select.survey-select-picker-small button .bs-caret,
+    .container-filter-events .container-filter-matches:before,
+    .input-addon-custom,
+    .new-design .link-game-details:before {
+		background-color: #000 !important;
+	}
+
+    .new-design .btn-list-matches, .new-design .btn-view-competition, .new-design .open-table {
+        background-color: #000 !important;
+        color: #fff !important;
+	}
+
+    .new-design .btn-list-matches:before, .new-design .btn-view-competition:before {
+        background-color: #000 !important;
+	}
+
+    .new-design .bootstrap-select.survey-select-picker-small button .bs-caret {
+        color: #fff !important;
+    }
+
+    .new-design .link-game-details:hover,
+    .container-table-matches .container-table-content .dotted-menu .btn-dropdown-open,
+    .new-design .create-game-link,
+    .new-design .create-game-link:hover {
+        color: #000 !important;
+    }
+
+    .new-design .pagination .page-number:focus:before,
+    .new-design .pagination .page-number:focus:after,
+    .new-design .pagination .page-number:hover:before,
+    .new-design .pagination .page-number:hover:after {
+        border: 1px solid #000 !important;
+        opacity: 1;
+    }
+
+    .new-design .pagination .page-number:first-child:focus,
+    .new-design .pagination .page-number:first-child:hover {
+        border-left: 2px solid #000 !important;
+        opacity: 1;
+    }
+
+    .new-design .pagination .page-number:last-child:focus,
+    .new-design .pagination .page-number:last-child:hover {
+        border-right: 2px solid #000 !important;
+        border-left: unset;
+        opacity: 1;
+    }
+
+    .new-design .container-filter-events .container-filter-matches:before {
+        background-image: url('/assets/images/icon-search-white.svg');
+    }
+
+    .input-addon-custom {
+        background-image: url('/assets/images/icon-calendar-white.svg');
+    }
+</style>
+
+<div class="container-title-events">
+	<div class="container-title-events--mobile">
+		<button class="btn-filter-mobile visible-xs"></button>
+	</div>
+	<a href="/events/event/iframe/hdgroupplay/75/21" class="btn-lg btn-green btn-view-competition">View Competition</a>
+</div>
+<div class="container-fluid container-standings-list container-filter-events hidden-xs">
+	<div class="visible-xs">
+		<div class="container-filter-events-heading">
+			<button class="back-btn"></button>
+			<h2>Filters</h2>
+		</div>
+	</div>
+	<div class="row container-filter-events-row marg-0">
+		<div class="col-xs-12 col-lg-7">
+			<div class="row">
+				<div class="col-xs-12 col-sm-3 pad-left">
+					<label>Match Number
+						<div class="container-filter-matches" id="field-match-id">
+							<input type="text" name="match_id" placeholder="Search by match ID" class="survey-inputs-small" js-match-number>
+						</div>
+					</label>
+				</div>
+				<div class="col-xs-12 col-sm-3 pad-left">
+					<label>Match Date
+						<div class="date input-group" style="width: 100%;"
+							js-start-date="2025-12-04 00:00:00"
+							js-end-date="2025-12-15 23:59:59"
+							js-min-date="2025-12-04 00:00:00"
+							js-max-date="2025-12-15 23:59:59"
+							js-date js-date-time-picker-date-range
+							js-date-time-picker-range="2025-12-15 23:59:59">
+							<input type="text" class="form-control input-datapicker select-schedule" name="datefilter" aria-invalid="false">
+							<span class="input-group-addon input-addon-custom">
+								<span class="glyphicon glyphicon-calendar"></span>
+							</span>
+						</div>
+					</label>
+				</div>
+
+				<div class="col-xs-12 col-sm-3 pad-left">
+					<label>Club
+						<select class="selectpicker survey-select-picker-small filter-select-custom select-schedule select-roster" multiple="multiple" data-live-search="true" js-academy>
+															<option value="1274">956 United</option>
+															<option value="1144">AC River</option>
+															<option value="371">Achilles FC</option>
+															<option value="455">AFC Lightning</option>
+															<option value="874">ALBION SC Atlanta</option>
+															<option value="964">ALBION SC Colorado</option>
+															<option value="1077">ALBION SC Denver</option>
+															<option value="456">ALBION SC Las Vegas</option>
+															<option value="103">ALBION SC Los Angeles</option>
+															<option value="568">ALBION SC Merced</option>
+															<option value="871">ALBION SC Riverside</option>
+															<option value="101">ALBION SC San Diego</option>
+															<option value="1125">ALBION SC Santa Ana</option>
+															<option value="373">Alexandria SA</option>
+															<option value="990">Almaden FC</option>
+															<option value="1300">ASG</option>
+															<option value="1326">Aspire FC</option>
+															<option value="856">Athletum FC Academy</option>
+															<option value="95">Atlanta United</option>
+															<option value="1286">Atlantic United</option>
+															<option value="1096">Atletico</option>
+															<option value="457">Atletico Santa Rosa</option>
+															<option value="362">Austin FC</option>
+															<option value="105">Ballistic United</option>
+															<option value="54">Baltimore Armour</option>
+															<option value="102">Barca Residency Academy</option>
+															<option value="458">Bavarian United SC</option>
+															<option value="403">Bayside FC</option>
+															<option value="89">Beachside of Connecticut</option>
+															<option value="459">Beadling SC</option>
+															<option value="91">Bethesda SC</option>
+															<option value="32">Blau Weiss Gottschee</option>
+															<option value="1342">Broomfield Soccer Club</option>
+															<option value="132">Burlingame Soccer Club</option>
+															<option value="1266">Capital City North</option>
+															<option value="857">Capital City SC</option>
+															<option value="1267">Capital City South</option>
+															<option value="1145">Carolina Core FC</option>
+															<option value="137">Cedar Stars Academy Bergen</option>
+															<option value="138">Cedar Stars Academy Monmouth</option>
+															<option value="1283">Cedar Stars Academy Newark</option>
+															<option value="1346">Celtic Storm</option>
+															<option value="18">CF Montreal</option>
+															<option value="36">Chargers Soccer Club</option>
+															<option value="398">Charlotte FC</option>
+															<option value="494">Charlotte Independence</option>
+															<option value="1360">Chattanooga FC Academy</option>
+															<option value="83">Chicago FC United</option>
+															<option value="31">Chicago Fire FC</option>
+															<option value="1306">Chicago Fire Youth SC</option>
+															<option value="393">Chula Vista FC</option>
+															<option value="369">Cincinnati United Soccer Club</option>
+															<option value="392">City SC - San Diego</option>
+															<option value="396">City SC Southwest</option>
+															<option value="1409">City SC Southwest</option>
+															<option value="1347">City SC Utah</option>
+															<option value="1343">Classic FC</option>
+															<option value="1307">Club Ohio</option>
+															<option value="49">Colorado Rapids</option>
+															<option value="879">Colorado United</option>
+															<option value="58">Columbus Crew</option>
+															<option value="1275">Connecticut Rush</option>
+															<option value="1142">Connecticut United FC</option>
+															<option value="1287">Coppermine SC</option>
+															<option value="40">D.C. United</option>
+															<option value="866">Dallas Hornets</option>
+															<option value="1269">Dallas Hornets East</option>
+															<option value="1268">Dallas Hornets North</option>
+															<option value="77">De Anza Force</option>
+															<option value="882">Downtown Las Vegas Soccer Club</option>
+															<option value="1143">Downtown United Soccer Club</option>
+															<option value="158">Elk Grove Soccer</option>
+															<option value="1315">Elmbrook United</option>
+															<option value="496">FA Euro New York</option>
+															<option value="406">FC Bay Area Surf</option>
+															<option value="334">FC Cincinnati</option>
+															<option value="10">FC Dallas</option>
+															<option value="62">FC DELCO</option>
+															<option value="19">FC Golden State Force</option>
+															<option value="67">FC Greater Boston Bolts</option>
+															<option value="1284">FC Hudson Valley</option>
+															<option value="580">FC Tucson Youth</option>
+															<option value="38">FC Westchester</option>
+															<option value="1024">Forward Madison FC</option>
+															<option value="1303">Galacticos Soccer Academy</option>
+															<option value="1250">Galaxy SC</option>
+															<option value="941">GFI Academy North</option>
+															<option value="942">GFI Academy South</option>
+															<option value="1276">Ginga FC</option>
+															<option value="867">Global Football Innovation Academy</option>
+															<option value="1140">Hoosier Premier</option>
+															<option value="462">Hoover-Vestavia Soccer</option>
+															<option value="44">Houston Dynamo FC</option>
+															<option value="1321">Houston Futsal Club (HFA)</option>
+															<option value="868">Houston Rangers</option>
+															<option value="963">IDEA Toros F&uacute;tbol Academy</option>
+															<option value="463">IdeaSport SA</option>
+															<option value="1263">IFA West</option>
+															<option value="37">IMG</option>
+															<option value="48">Indy Eleven</option>
+															<option value="383">Inter Atlanta FC</option>
+															<option value="335">Inter Miami CF</option>
+															<option value="464">Intercontinental Football Academy of New England</option>
+															<option value="490">Ironbound SC</option>
+															<option value="386">Jacksonville Armada FC</option>
+															<option value="1243">Jacksonville FC</option>
+															<option value="400">Javanon FC </option>
+															<option value="1139">Keystone FC</option>
+															<option value="1308">Kings Hammer Cincinnati</option>
+															<option value="1301">Kings Hammer Nashville</option>
+															<option value="466">KSA</option>
+															<option value="14">LA Galaxy</option>
+															<option value="395">LA Surf Soccer Club</option>
+															<option value="890">Laguna United</option>
+															<option value="1316">Lakeville SC</option>
+															<option value="411">Lamorinda Soccer Club</option>
+															<option value="382">Lanier Soccer Association</option>
+															<option value="467">Las Vegas Sports Academy</option>
+															<option value="1285">Long Island Slammers</option>
+															<option value="1146">Long Island Soccer Club</option>
+															<option value="581">Los Angeles Bulls Soccer Club</option>
+															<option value="184">Los Angeles Football Club</option>
+															<option value="858">Los Angeles SC</option>
+															<option value="1273">Los Angeles Sports Club</option>
+															<option value="468">Lou Fusz Athletic</option>
+															<option value="1270">Lou Fusz Athletic 2</option>
+															<option value="1419">Louisiana Elite SP</option>
+															<option value="1299">Lowcountry United </option>
+															<option value="933">Manitou FC</option>
+															<option value="187">McLean Youth Soccer</option>
+															<option value="188">Metropolitan Oval</option>
+															<option value="35">Miami Futbol Academy Rush</option>
+															<option value="1309">Michigan Bucks Academy</option>
+															<option value="1310">Michigan Futbol Academy</option>
+															<option value="370">Michigan Jaguars</option>
+															<option value="1311">Michigan Jaguars United FC</option>
+															<option value="1312">Michigan Stars Elite</option>
+															<option value="1313">Michigan Tigers FC</option>
+															<option value="273">Michigan Wolves</option>
+															<option value="368">Midwest United FC</option>
+															<option value="1317">Minneapolis United SC</option>
+															<option value="191">Minnesota United FC</option>
+															<option value="452">MLS NEXT Best Of</option>
+															<option value="859">Modesto Ajax United</option>
+															<option value="1348">Monarchs AZ</option>
+															<option value="894">Mt. Rainier</option>
+															<option value="410">Napa United</option>
+															<option value="385">Nashville SC</option>
+															<option value="405">NEFC</option>
+															<option value="1277">NEFC South</option>
+															<option value="27">New England Revolution</option>
+															<option value="1278">New England Surf SC</option>
+															<option value="1076">New Mexico Soccer Academy</option>
+															<option value="196">New York City FC</option>
+															<option value="1279">New York Elite Alleycats FC</option>
+															<option value="13">New York Red Bulls</option>
+															<option value="90">New York SC</option>
+															<option value="585">NONA Soccer Academy</option>
+															<option value="1407">Northern Virginia Alliance</option>
+															<option value="925">Oaks FC</option>
+															<option value="25">Oakwood Soccer Club</option>
+															<option value="1304">One FC</option>
+															<option value="597">One Knoxville SC</option>
+															<option value="1333">Oregon Surf SC</option>
+															<option value="22">Orlando City SC</option>
+															<option value="471">Orlando City Soccer School South</option>
+															<option value="364">Orlando City Youth SC</option>
+															<option value="1323">Ozark United FC Academy</option>
+															<option value="29">PA Classics</option>
+															<option value="1288">PA Classics Harrisburg</option>
+															<option value="1289">PDA Hibernian</option>
+															<option value="21">Philadelphia Union</option>
+															<option value="1134">Phoenix Premier FC</option>
+															<option value="390">Phoenix Rising FC</option>
+															<option value="1305">Plantation FC Rush</option>
+															<option value="63">Players Development Academy</option>
+															<option value="1349">Players SC</option>
+															<option value="4">Portland Timbers</option>
+															<option value="472">Queen City Mutiny FC</option>
+															<option value="401">Real Futbol Academy</option>
+															<option value="107">Real Salt Lake</option>
+															<option value="1281">Rhode Island Surf SC</option>
+															<option value="70">Rochester NY FC</option>
+															<option value="1302">Roswell Soccer Club</option>
+															<option value="391">RSL Arizona</option>
+															<option value="563">RSL Arizona Mesa</option>
+															<option value="1322">SA United SC</option>
+															<option value="45">Sacramento Republic FC</option>
+															<option value="564">Sacramento United</option>
+															<option value="1318">Saint Paul Blackhawks</option>
+															<option value="1334">Saints Academy</option>
+															<option value="1421">San Diego FC</option>
+															<option value="409">San Francisco Glens SC</option>
+															<option value="565">San Francisco Seals</option>
+															<option value="9">San Jose Earthquakes</option>
+															<option value="394">Santa Barbara Soccer Club</option>
+															<option value="389">SC Del Sol</option>
+															<option value="473">SC Wave</option>
+															<option value="72">Seacoast United</option>
+															<option value="902">Seattle Celtic</option>
+															<option value="5">Seattle Sounders FC</option>
+															<option value="1420">SGA</option>
+															<option value="81">Shattuck-St. Mary&#039;s</option>
+															<option value="104">Silicon Valley Soccer Academy</option>
+															<option value="1345">Skyline Soccer Association</option>
+															<option value="566">SoCal Reds FC</option>
+															<option value="1335">Soccer Chance Academy</option>
+															<option value="16">Sockers FC Chicago</option>
+															<option value="363">Sol SC Florida</option>
+															<option value="1336">Sound FC</option>
+															<option value="278">South Florida Football Academy</option>
+															<option value="366">Southern Soccer Academy</option>
+															<option value="1350">Sparta United Soccer Club</option>
+															<option value="862">Sporting Athletic Club</option>
+															<option value="241">SPORTING Blue Valley</option>
+															<option value="1328">Sporting City</option>
+															<option value="41">Sporting Kansas City</option>
+															<option value="1324">Sporting Oklahoma</option>
+															<option value="1352">Sporting San Diego</option>
+															<option value="961">Sporting Wichita</option>
+															<option value="372">Springfield SYC</option>
+															<option value="470">St. Louis CITY SC</option>
+															<option value="1330">St. Louis Development Academy</option>
+															<option value="82">St. Louis Scott Gallagher</option>
+															<option value="1314">St. Louis Scott Gallagher Illinois</option>
+															<option value="1271">St. Louis Scott Gallagher St. Charles (Missouri)</option>
+															<option value="1331">Sting Nebraska</option>
+															<option value="474">Strikers FC</option>
+															<option value="1282">Syracuse Development Academy</option>
+															<option value="387">Tampa Bay United</option>
+															<option value="785">TBD</option>
+															<option value="1290">The Football Academy</option>
+															<option value="848">The St. James FC</option>
+															<option value="461">The Town FC Academy</option>
+															<option value="1319">Tonka Fusion Elite</option>
+															<option value="476">Tormenta FC Academy</option>
+															<option value="106">Toronto FC</option>
+															<option value="249">Total Futbol Academy</option>
+															<option value="1291">Trenton City Soccer Club</option>
+															<option value="567">Triangle United Soccer Association</option>
+															<option value="365">TSF Academy</option>
+															<option value="1325">Tulsa Greenwood SC</option>
+															<option value="252">United Soccer Alliance</option>
+															<option value="402">Valeo Futbol Club</option>
+															<option value="1338">Valor Soccer</option>
+															<option value="15">Vancouver Whitecaps FC</option>
+															<option value="43">Vardar Soccer Club</option>
+															<option value="397">Ventura County Fusion</option>
+															<option value="1294">Virginia Revolution SC</option>
+															<option value="1295">Virginia Rush</option>
+															<option value="477">Wake FC</option>
+															<option value="913">Wasatch SC</option>
+															<option value="914">Washington East Surf SC</option>
+															<option value="258">Washington Rush</option>
+															<option value="399">West Florida Flames</option>
+															<option value="863">West Virginia Soccer</option>
+															<option value="909">Western Washington Surf</option>
+															<option value="11">Weston FC</option>
+															<option value="1339">Westside Metros FC</option>
+															<option value="1340">Westside Metros FC South</option>
+															<option value="1320">Wisconsin United FC</option>
+															<option value="478">Woodside Soccer Club Crush</option>
+													</select>
+					</label>
+				</div>
+
+				<div class="col-xs-12 col-sm-3 pad-left">
+					<label>Age Group
+						<select class="selectpicker survey-select-picker-small filter-select-custom select-schedule select-roster" multiple="multiple" js-age>
+															<option value="21" >U13</option>
+															<option value="22" selected>U14</option>
+															<option value="33" >U15</option>
+															<option value="14" >U16</option>
+															<option value="15" >U17</option>
+															<option value="26" >U19</option>
+													</select>
+					</label>
+				</div>
+			</div>
+		</div>
+		<div class="col-xs-12 col-lg-5">
+			<div class="row">
+				<div class="col-xs-12 col-sm-4 pad-left">
+					<label>Bracket
+						<select class="selectpicker survey-select-picker-small filter-select-custom select-schedule select-roster" multiple="multiple" js-brackets>
+															<option value="76" data-nickname="hdgroupplay" >HD Group Play</option>
+															<option value="75" data-nickname="adgroupplay" >AD Group Play</option>
+															<option value="79" data-nickname="hdshowcase" >HD Showcase</option>
+															<option value="78" data-nickname="adshowcase" >AD Showcase</option>
+															<option value="66" data-nickname="gacup" >GA Cup Qualifier</option>
+															<option value="65" data-nickname="propathway" >Pro Player Pathway</option>
+															<option value="62" data-nickname="bestof" >Best Of</option>
+													</select>
+					</label>
+				</div>
+				<div class="col-xs-12 col-sm-4 pad-left">
+					<label>Group
+						<select class="selectpicker survey-select-picker-small filter-select-custom select-schedule select-roster" multiple="multiple" js-groups>
+															<option value="2">A</option>
+															<option value="3">B</option>
+															<option value="4">C</option>
+															<option value="116">Consolation</option>
+															<option value="5">D</option>
+															<option value="109">E</option>
+															<option value="110">F</option>
+															<option value="205">FEST</option>
+															<option value="232">Finals</option>
+															<option value="111">G</option>
+															<option value="112">H</option>
+															<option value="113">I</option>
+															<option value="114">J</option>
+															<option value="119">K</option>
+															<option value="120">L</option>
+															<option value="121">M</option>
+															<option value="122">N</option>
+															<option value="266">NEXT Pro</option>
+															<option value="123">O</option>
+															<option value="124">P</option>
+															<option value="23">Playoff</option>
+															<option value="267">Playoffs</option>
+															<option value="135">Q</option>
+															<option value="125">R</option>
+															<option value="126">S</option>
+															<option value="127">T</option>
+															<option value="268">U</option>
+															<option value="129">V</option>
+															<option value="130">W</option>
+															<option value="269">X</option>
+															<option value="128">Y</option>
+															<option value="131">Z</option>
+													</select>
+					</label>
+				</div>
+							</div>
+		</div>
+	</div>
+	<div class="visible-xs">
+		<button class="btn-lg btn-green add-green-btn"  style="margin: 40px auto 0;">
+			<span class="btn-icon"></span>
+			Apply Filter
+		</button>
+	</div>
+</div>
+
+<div class="container-fluid mobile-container-fluid">
+	<!--Loader-->
+	<div class="standings" style="text-align: center; min-height: 143px; margin-bottom: 20px;">
+		<h3 class="standings-text">Please select the Gender, League &amp; Age of the Matches you are looking for.</h3>
+		<div class="playoff-loader hidden" style="margin-top: 2%;">
+							<div class="blob blob-0"></div>
+							<div class="blob blob-1"></div>
+							<div class="blob blob-2"></div>
+							<div class="blob blob-3"></div>
+							<div class="blob blob-4"></div>
+							<div class="blob blob-5"></div>
+					</div>
+	</div>
+	<!--Loader-->
+
+	<!--Matches-->
+	<div class="league-matches-list hidden"></div>
+	<!--Matches-->
+</div>
+
+<script>
+	let scheduleConfig = {};
+	scheduleConfig.filter = {};
+	scheduleConfig.filter.matchType = 1;
+	scheduleConfig.filter.tournament = 75;
+	scheduleConfig.filter.gender = 1;
+			scheduleConfig.filter.age = 22;
+					scheduleConfig.nickName = 'hdgroupplay';
+	
+	
+	new LeagueSchedule(scheduleConfig);
+
+	$('.btn-filter-mobile').click(function() {
+		$('.container-title-events').addClass('hidden');
+		$('.container-filter-events').removeClass('hidden-xs');
+		$('.mobile-container-fluid').addClass('hidden');
+	});
+
+	$('.back-btn').click(function() {
+		$('.container-title-events').removeClass('hidden');
+		$('.container-filter-events').addClass('hidden-xs');
+		$('.mobile-container-fluid').removeClass('hidden');
+	});
+
+	$('.add-green-btn').click(function() {
+		$('.container-title-events').removeClass('hidden');
+		$('.container-filter-events').addClass('hidden-xs');
+		$('.mobile-container-fluid').removeClass('hidden');
+	});
+</script>
+
+			</div>
+		</div>
+	</div>
+<script type="text/javascript">window.NREUM||(NREUM={});NREUM.info={"beacon":"bam.nr-data.net","licenseKey":"NRJS-8ef4a220fec109e6b92","applicationID":"533804133","transactionName":"bgdUMkYHWRBXVEFcXldNYxRdSV4NUlJNG0FREg==","queueTime":2,"applicationTime":75,"atts":"QkBXRA4dSh4=","errorBeacon":"bam.nr-data.net","agent":""}</script></body>
+</html>
