@@ -201,14 +201,26 @@ def fest_games(age, ours, names):
                 stage, bn = st.get("name") or "", b.get("name") or ""
                 label = bn if bn.lower().startswith(stage.lower()) else f"{stage} {bn}".strip()
                 brackets[b["id"]] = (label, st.get("format"))
+    # Knockout paths (Graham, Nov 28): where the file links a game to the next one ("winner goes to game X,
+    # home/away"), the whole bracket shows, open slots read "Winner of Game N" (N = MLS NEXT's game number),
+    # and the page fills them in as results arrive, like ECNL brackets. Rounds with no such link (Showcase
+    # H2H / Consolation: placed by group finish) still show only once MLS NEXT posts both teams.
+    evs = [e for e in F.get("events", []) if e.get("competition_bracket_id") in brackets]
+    num = {e.get("game_event_id"): int(e["game_key"]) for e in evs if str(e.get("game_key") or "").isdigit()}
+    feeder = {}   # (game_event_id, "home"/"away") -> feeding game's number
+    for e in evs:
+        if e.get("next_game_event_id") and e.get("next_venue_type") in ("home", "away") and e.get("game_event_id") in num:
+            feeder[(e["next_game_event_id"], e["next_venue_type"])] = num[e["game_event_id"]]
+    linked = {e["competition_bracket_id"] for e in evs if e.get("next_game_event_id")}
+    ours_in = {e["competition_bracket_id"] for e in evs if e.get("home_squad_id") in ours or e.get("away_squad_id") in ours}
     out = []
-    for e in F.get("events", []):
+    for e in evs:
         bid = e.get("competition_bracket_id")
-        if bid not in brackets:
-            continue
         h, a = e.get("home_squad_id"), e.get("away_squad_id")
-        if h not in ours and a not in ours:
+        if h not in ours and a not in ours and not (bid in linked and bid in ours_in):
             continue
+        if bid in linked and not (h and a) and not any((e.get("game_event_id"), s) in feeder for s in ("home", "away") if not (h if s == "home" else a)):
+            continue   # an open slot nothing feeds into: nothing to show
         for sid, side in ((h, "home"), (a, "away")):
             if sid and sid not in names:
                 names[sid] = (orgs.get(e.get(f"{side}_organisation_id")) or "Team").strip()
@@ -218,10 +230,16 @@ def fest_games(age, ours, names):
         venue = places.get(e.get("event_location_id"), "").replace(" - ", " · ", 1)   # "Complex · Field 4", like other tournaments
         zp = next((z for k, z in FEST_ZIP.items() if venue.startswith(k)), None)
         tie_pk = done and e["home_score"] == e["away_score"] and (e.get("home_penalty_shootout_score") or e.get("away_penalty_shootout_score"))
-        out.append({"id": e["id"], "num": None, "event_id": FEST_EVENT_ID, "flight": None,
+        def slot(sid, side):
+            if sid:
+                return names.get(sid)
+            f = feeder.get((e.get("game_event_id"), side))
+            return f"Winner of Game {f}" if f else "TBD"
+        out.append({"id": e["id"], "num": num.get(e.get("game_event_id")) if bid in linked else None,
+                    "event_id": FEST_EVENT_ID, "flight": None,
                     "type": "Bracket" if fmt == "knockout" else "Group",
                     "date": date, "time": tm, "home_id": h, "away_id": a,
-                    "home": names.get(h) if h else "TBD", "away": names.get(a) if a else "TBD",
+                    "home": slot(h, "home"), "away": slot(a, "away"),
                     "home_club": e.get("home_organisation_id"), "away_club": e.get("away_organisation_id"),
                     "hs": e.get("home_score") if done else None, "as": e.get("away_score") if done else None,
                     "hpk": e.get("home_penalty_shootout_score") if tie_pk else None,
