@@ -12,6 +12,8 @@ Each bracket (e.g. U16 Northwest, U16 Central (Pro Player Pathway), U16 Flex Fro
 """
 import json
 import os
+import re
+import zlib
 import time
 import urllib.request
 from datetime import datetime, timezone
@@ -42,7 +44,32 @@ FEST_ZIP = {"Arizona Athletic Grounds": "85212", "Scottsdale Sports Complex": "8
 
 # Every MLS NEXT data file we read (the coverage check flags any other file MLS NEXT's pages link to).
 SOURCES = [SEASON, ACADEMY, FEST]
-SOURCE_PATTERNS = []   # regexes for file families read automatically
+# File families read automatically as soon as the daily coverage scan finds them on MLS NEXT's pages
+# (data/coverage_found.json): MLS NEXT Cup Qualifier regionals (Graham, Nov 28), shown like Fest.
+QUALIFIER = r"mls-next-cup-qualifier-[a-z0-9-]+"
+SOURCE_PATTERNS = [QUALIFIER]
+QUAL_LINK = "https://www.mlssoccer.com/mlsnext/tournaments/cup/qualifiers/standings/{}"
+FOUND = os.path.join(os.path.dirname(__file__), "..", "data", "coverage_found.json")
+
+
+def tournaments():
+    """[(file, our event id, name, link)] for every tournament file we show: Fest, then each Cup Qualifier
+    regional the coverage scan has found. Event ids are ours (9xxxxxx), fixed per file."""
+    out = [(FEST, FEST_EVENT_ID, FEST_NAME, FEST_LINK)]
+    try:
+        files = json.load(open(FOUND)).get("files") or {}
+    except Exception:
+        files = {}
+    for f in sorted(files):
+        if re.fullmatch(QUALIFIER, f):
+            region = f[len("mls-next-cup-qualifier-"):]
+            name = "MLS NEXT Cup Qualifier · " + " ".join(w.capitalize() for w in region.split("-"))
+            out.append((f, 9100000 + zlib.crc32(f.encode()) % 900000, name, QUAL_LINK.format(region.replace("-", "_"))))
+    return out
+
+
+def tournament_links():
+    return {eid: link for _, eid, _, link in tournaments()}
 
 
 def _max_age(season):
@@ -184,16 +211,17 @@ def pool(age, season=SEASON):
                         "pts": int(float(tv.get("points_penalty_shootout") or 0)), "rank": r.get("position")})
         if tab:
             official[(bid, bid)] = tab
-    games += fest_games(age, set(member), names)
+    for f, eid, tname, _ in tournaments():
+        games += fest_games(age, set(member), names, f, eid, tname)
     return games, team_conf, names, conf_names, official
 
 
-def fest_games(age, ours, names):
+def fest_games(age, ours, names, src=FEST, event_id=FEST_EVENT_ID, event_name=FEST_NAME):
     """MLS NEXT Fest games for one age group that involve a team of this pool (`ours` = squad ids),
     as tournament games (conf "event"), one block per Fest bracket (group / knockout round).
     Opponents from the other division get their club name. A game with one slot still open
     (knockout: winner of an earlier game) keeps the known team and shows "TBD" for the other."""
-    F = load(FEST)
+    F = load(src)
     if not F or not ours:
         return []
     ages = {a["id"]: a["name"] for a in F.get("age_groups", [])}
@@ -241,7 +269,7 @@ def fest_games(age, ours, names):
             f = feeder.get((e.get("game_event_id"), side))
             return f"Winner of Game {f}" if f else "TBD"
         out.append({"id": e["id"], "num": num.get(e.get("game_event_id")) if bid in linked else None,
-                    "event_id": FEST_EVENT_ID, "flight": None,
+                    "event_id": event_id, "flight": None,
                     "type": "Bracket" if fmt == "knockout" else "Group",
                     "date": date, "time": tm, "home_id": h, "away_id": a,
                     "home": slot(h, "home"), "away": slot(a, "away"),
@@ -251,6 +279,6 @@ def fest_games(age, ours, names):
                     "apk": e.get("away_penalty_shootout_score") if tie_pk else None,
                     "venue": venue, "status": "Final" if done else "", "bad": False,
                     "conf": "event", "neutral": True, "weight_mult": 1.0, "source": "current",
-                    "event_name": FEST_NAME, "flight_id": bid, "division_id": None, "flight_name": label,
+                    "event_name": event_name, "flight_id": bid, "division_id": None, "flight_name": label,
                     "tz": e.get("local_timezone") or "America/Phoenix", "zip": zp})
     return out

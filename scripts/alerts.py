@@ -32,6 +32,11 @@ from datetime import datetime, timedelta, timezone
 # arrives at once, so no "new schedule" alert for everyone; only teams added after that alert).
 SILENT_FIRST_EVENTS = {"9001661"}   # = mlsnext.FEST_EVENT_ID
 
+
+def _silent_first(ev):
+    """MLS NEXT tournaments (Fest, Cup Qualifiers: our event ids 9000000+) load silently the first time."""
+    return str(ev) in SILENT_FIRST_EVENTS or (str(ev).isdigit() and int(ev) >= 9000000)
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "site", "data")
 KEEP_DAYS = 21        # games this recent are tracked
@@ -236,7 +241,7 @@ def new_event_schedules(confs, now, pt_today):
     for key, it in cur.items():
         if key in seen:
             continue
-        if first or (str(it["ev"]) in SILENT_FIRST_EVENTS and str(it["ev"]) not in known_ev):
+        if first or (_silent_first(it["ev"]) and str(it["ev"]) not in known_ev):
             new_seen[key] = run_id
             continue
         since = pend.get(key)
