@@ -12,7 +12,7 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Sideline">
 <title>Sideline Standings</title>
-<meta name="app-version" content="v1.87">
+<meta name="app-version" content="v1.88">
 <meta name="apple-itunes-app" content="app-id=6833709358">
 <style>
 /* Dark theme. Every text/background pair below is checked for WCAG AA contrast (tests/contrast.py). */
@@ -2828,7 +2828,7 @@ function onPick(e) {
 }
 
 // Events (national events, tournaments) inside the team page; brackets show the possible path.
-const EV_WORDS = /showcase|cup|classic|tournament|invitational|festival|series|playoff|final|challenge|shootout/i;
+const EV_WORDS = /showcase|cup|classic|tournament|invitational|festival|\bfest\b|series|playoff|final|challenge|shootout/i;
 const evName = ev => (ev.name || "Event").replace(/\s+20\d\d(-\d\d)?\s*$/, "") + (ev.competition || EV_WORDS.test(ev.name || "") ? "" : " Showcase");
 function dateRange(dates) {
   const a = new Date(dates[0] + "T12:00:00"), b = new Date(dates[dates.length - 1] + "T12:00:00");
