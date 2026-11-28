@@ -799,7 +799,7 @@ def main():
             block = {"event_id": eid, "flight_id": fid, "name": gs[0].get("event_name"),
                      "flight": gs[0].get("flight_name"),
                      "bracket": any(g["type"] == "Bracket" or re.search(r"winner|loser", (g["home"] or ""), re.I) for g in gs),
-                     "ecnl_link": f"https://app.athleteone.com/public/event/{eid}/schedules-standings",
+                     "ecnl_link": mlsnext.FEST_LINK if eid == mlsnext.FEST_EVENT_ID else f"https://app.athleteone.com/public/event/{eid}/schedules-standings",
                      "games": ev_games(gs),
                      "teams": [team_obj(t, with_record=True) for t in tids]}
             for t in tids:

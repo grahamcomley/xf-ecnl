@@ -28,6 +28,10 @@ import re
 from zoneinfo import ZoneInfo
 from datetime import datetime, timedelta, timezone
 
+# Tournaments whose first appearance loads silently (Graham, Nov 28: MLS NEXT Fest's whole schedule
+# arrives at once, so no "new schedule" alert for everyone; only teams added after that alert).
+SILENT_FIRST_EVENTS = {"9001661"}   # = mlsnext.FEST_EVENT_ID
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "site", "data")
 KEEP_DAYS = 21        # games this recent are tracked
@@ -228,10 +232,11 @@ def new_event_schedules(confs, now, pt_today):
                             "later": [later[0], later[-1]] if later else []}
     out = []
     new_seen, new_pend = dict(seen), {}
+    known_ev = {k.rsplit("|", 1)[-1] for k in seen}
     for key, it in cur.items():
         if key in seen:
             continue
-        if first:
+        if first or (str(it["ev"]) in SILENT_FIRST_EVENTS and str(it["ev"]) not in known_ev):
             new_seen[key] = run_id
             continue
         since = pend.get(key)

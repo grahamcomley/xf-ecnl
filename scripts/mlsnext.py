@@ -25,6 +25,33 @@ URL = "https://mls-assist.theintelligenceplatform.com/data/standings/{}.json"
 CACHE_DIR = os.path.join(os.path.dirname(__file__), "..", "data", "cache")
 UA = "xf-ecnl-standings/1.0 (+https://sidelinestandings.com)"
 MAX_AGE = 30 * 60
+
+# MLS NEXT Fest (Graham, Nov 28): its own file on the same site, same format (linked from
+# mlssoccer.com/mlsnext/tournaments/fest/schedule-and-standings). Homegrown and Academy teams, U13-U19,
+# same team IDs as the league files. Shown as a tournament ("MLS NEXT Fest") on each team's page;
+# league tables are never touched. Refreshed every ~8 minutes on Fest days, hourly otherwise.
+FEST = "mls-next-fest-allstate-homegrown-division"
+FEST_EVENT_ID = 9001661   # our own event id for Fest (Kitman competition 1661 "Fest"), clear of ECNL event ids
+FEST_NAME = "MLS NEXT Fest"
+FEST_DAYS = ("2026-12-01", "2026-12-14")   # UTC dates (Fest is Dec 2-13 in Arizona)
+FEST_LINK = "https://www.mlssoccer.com/mlsnext/tournaments/fest/schedule-and-standings"
+# Field ZIPs for weather (checked Nov 28 on the venues' and cities' own pages)
+FEST_ZIP = {"Arizona Athletic Grounds": "85212", "Scottsdale Sports Complex": "85255", "Bell 94 Sports Complex": "85255",
+            "Reata Sports Complex": "85260", "Lehi Sports Park": "85201", "Red Mountain": "85207"}
+
+
+def _max_age(season):
+    if season == FEST:
+        today = datetime.now(timezone.utc).date().isoformat()
+        return 8 * 60 if FEST_DAYS[0] <= today <= FEST_DAYS[1] else 60 * 60
+    return MAX_AGE
+
+
+def _stage_brackets(st):
+    """A stage's brackets: listed directly (knockout, ranking) or per age group (group play)."""
+    yield from st.get("competition_brackets") or []
+    for c in st.get("competition_stage_categories") or []:
+        yield from c.get("competition_brackets") or []
 STAGE_NAME = {"League": "MLS NEXT Homegrown", "Flex": "MLS NEXT Flex", "Academy": "MLS NEXT Academy"}
 LEAGUE_STAGES = {"League", "Academy"}   # a team's regular league table (not Flex / Pro Player Pathway)
 # Homegrown "Northwest" is Northern California clubs (Pacific Northwest clubs are in Academy Pacific Northwest)
@@ -37,7 +64,7 @@ def load(season=SEASON):
     if season in _data:
         return _data[season]
     CACHE = os.path.join(CACHE_DIR, "mlsnext_standings.json" if season == SEASON else f"mlsnext_{season}.json")
-    fresh = os.path.exists(CACHE) and time.time() - os.path.getmtime(CACHE) < MAX_AGE
+    fresh = os.path.exists(CACHE) and time.time() - os.path.getmtime(CACHE) < _max_age(season)
     if not fresh:
         try:
             req = urllib.request.Request(URL.format(season), headers={"User-Agent": UA, "Accept": "application/json"})
@@ -152,4 +179,55 @@ def pool(age, season=SEASON):
                         "pts": int(float(tv.get("points_penalty_shootout") or 0)), "rank": r.get("position")})
         if tab:
             official[(bid, bid)] = tab
+    games += fest_games(age, set(member), names)
     return games, team_conf, names, conf_names, official
+
+
+def fest_games(age, ours, names):
+    """MLS NEXT Fest games for one age group that involve a team of this pool (`ours` = squad ids),
+    as tournament games (conf "event"), one block per Fest bracket (group / knockout round).
+    Opponents from the other division get their club name. A game with one slot still open
+    (knockout: winner of an earlier game) keeps the known team and shows "TBD" for the other."""
+    F = load(FEST)
+    if not F or not ours:
+        return []
+    ages = {a["id"]: a["name"] for a in F.get("age_groups", [])}
+    orgs = {o["id"]: o["name"] for o in F.get("organisations", [])}
+    places = {p["id"]: p["name"] for p in F.get("event_locations", [])}
+    brackets = {}
+    for st in F.get("competition_season_stages", []):
+        for b in _stage_brackets(st):
+            if ages.get(b.get("age_group_id")) == age:
+                stage, bn = st.get("name") or "", b.get("name") or ""
+                label = bn if bn.lower().startswith(stage.lower()) else f"{stage} {bn}".strip()
+                brackets[b["id"]] = (label, st.get("format"))
+    out = []
+    for e in F.get("events", []):
+        bid = e.get("competition_bracket_id")
+        if bid not in brackets:
+            continue
+        h, a = e.get("home_squad_id"), e.get("away_squad_id")
+        if h not in ours and a not in ours:
+            continue
+        for sid, side in ((h, "home"), (a, "away")):
+            if sid and sid not in names:
+                names[sid] = (orgs.get(e.get(f"{side}_organisation_id")) or "Team").strip()
+        label, fmt = brackets[bid]
+        date, tm = _local(e["start_time"], e.get("local_timezone"))
+        done = bool(e.get("completed")) and e.get("home_score") is not None and e.get("away_score") is not None and h and a
+        venue = places.get(e.get("event_location_id"), "").replace(" - ", " · ", 1)   # "Complex · Field 4", like other tournaments
+        zp = next((z for k, z in FEST_ZIP.items() if venue.startswith(k)), None)
+        tie_pk = done and e["home_score"] == e["away_score"] and (e.get("home_penalty_shootout_score") or e.get("away_penalty_shootout_score"))
+        out.append({"id": e["id"], "num": None, "event_id": FEST_EVENT_ID, "flight": None,
+                    "type": "Bracket" if fmt == "knockout" else "Group",
+                    "date": date, "time": tm, "home_id": h, "away_id": a,
+                    "home": names.get(h) if h else "TBD", "away": names.get(a) if a else "TBD",
+                    "home_club": e.get("home_organisation_id"), "away_club": e.get("away_organisation_id"),
+                    "hs": e.get("home_score") if done else None, "as": e.get("away_score") if done else None,
+                    "hpk": e.get("home_penalty_shootout_score") if tie_pk else None,
+                    "apk": e.get("away_penalty_shootout_score") if tie_pk else None,
+                    "venue": venue, "status": "Final" if done else "", "bad": False,
+                    "conf": "event", "neutral": True, "weight_mult": 1.0, "source": "current",
+                    "event_name": FEST_NAME, "flight_id": bid, "division_id": None, "flight_name": label,
+                    "tz": e.get("local_timezone") or "America/Phoenix", "zip": zp})
+    return out
