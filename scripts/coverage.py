@@ -137,7 +137,7 @@ def evaluate(today=None):
     read = set(mlsnext.SOURCES)
     for s, v in (found.get("files") or {}).items():
         if s not in read and not any(re.fullmatch(p, s) for p in mlsnext.SOURCE_PATTERNS):
-            gaps.append({"k": f"unread:{s}", "sev": "unread", "league": "MLS NEXT",
+            gaps.append({"k": f"unread:{s}", "sev": "unread", "league": "MLS NEXT", "n": s, "w": "",
                          "t": f"MLS NEXT data file not read: {s}", "d": f"Linked from {', '.join(v.get('pages', [])[:2])} since {v.get('first')}"})
 
     # 2. big events from the published calendars
@@ -153,7 +153,9 @@ def evaluate(today=None):
         if n >= MIN_GAMES:
             continue
         sev = "urgent" if days <= URGENT_DAYS else "watch"
-        gaps.append({"k": f"event:{e['league']}:{e['name']}:{e['start']}", "sev": sev, "league": e["league"],
+        short = e["name"].replace("MLS NEXT Cup Qualifier · ", "Cup Qualifier ")
+        gaps.append({"k": f"event:{e['league']}:{e['name']}:{e['start']}" + (":missing" if sev == "urgent" else ""), "sev": sev, "league": e["league"], "n": short,
+                     "w": when.replace("starts in ", "in ").replace("ended ", ""),
                      "t": f"{e['name']}: {n or 'no'} games in our data ({when})", "d": f"{e['start']} to {e['end']} · {e.get('where', '')}".strip(" ·")})
 
     # 3. ECNL catalog events coming up, with our game counts
@@ -178,7 +180,7 @@ def evaluate(today=None):
         days = (date.fromisoformat(s) - today).days
         ecnl_rows.append({"name": nm, "id": e.get("event_id"), "start": s, "end": e.get("end"), "games": n, "when": f"starts in {days} days"})
         if not n and days <= ECNL_URGENT_DAYS:
-            gaps.append({"k": f"ecnl:{e.get('event_id')}", "sev": "urgent", "league": "ECNL",
+            gaps.append({"k": f"ecnl:{e.get('event_id')}", "sev": "urgent", "league": "ECNL", "n": nm, "w": f"in {days} days",
                          "t": f"{nm}: 0 games in our data (starts in {days} days)", "d": f"{s} to {e.get('end')} · ECNL event {e.get('event_id')}"})
 
     order = {"unread": 0, "urgent": 1, "watch": 2}
