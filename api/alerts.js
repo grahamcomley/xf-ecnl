@@ -351,6 +351,7 @@ export async function check(env, now = Date.now()) {
   try { out.reminders = await reminders(env, st, data.up || [], now); sent += out.reminders; } catch (e) { out.remErr = String(e); }
   try { out.wrapups = await wrapups(env, st, data.wk || {}, now); sent += out.wrapups; } catch (e) { out.wrapErr = String(e); }
   try { out.drift = await driftAlert(env, st, now); sent += out.drift; } catch (e) { out.driftErr = String(e); }
+  try { out.cov = await coverageAlert(env, now); sent += out.cov; } catch (e) { out.covErr = String(e); }
   // tidy: forget hourly timers older than a day, reminders older than 2 days, wrap-ups older than 3 weeks; keep 8 weeks of counts
   for (const k of Object.keys(st.ll)) if (now - st.ll[k] > 24 * HOUR) delete st.ll[k];
   for (const k of Object.keys(st.rem)) if (now - st.rem[k] > 48 * HOUR) delete st.rem[k];
@@ -575,6 +576,35 @@ async function driftAlert(env, st, now) {
   // Logged only (Claude reads the logs); no alert to the owner (Graham, 2026-11-11).
   LOG && LOG.keep("drift", {conferences: probs.length, list: probs.slice(0, 20).map(p => `${p.name}: ` + p.teams.slice(0, 4).map(t => `${t.team} ${t.ours.join("/")} vs ${t.ecnl.join("/")}`).join("; "))});
   return 0;
+}
+
+// Coverage check (Graham, Nov 28): tell the owner once per new gap in data/coverage.json (scripts/coverage.py):
+// an MLS NEXT data file we don't read, or a known big event with no games in our data. Remembered in the
+// shared store (cov:seen), so prod and UAT never both send it; prod goes first, UAT only after 15 minutes
+// (until prod has this code). Tapping it opens Admin (Coverage).
+export async function coverageAlert(env, now) {
+  const r = await env.ASSETS.fetch(new Request("https://assets.local/data/coverage.json"));
+  if (!r.ok) return 0;
+  const cov = await r.json(), gaps = cov.gaps || [];
+  const seen = await env.USERS.get("cov:seen", "json") || {};
+  const before = JSON.stringify(seen);
+  const day = Math.floor(now / (24 * HOUR));   // "last seen" by day, so the store is written at most daily when nothing changes
+  for (const g of gaps) { seen[g.k] = seen[g.k] || {at: now}; seen[g.k].last = day; }
+  for (const k of Object.keys(seen)) if (day - (seen[k].last || 0) > 30) delete seen[k];
+  const fresh = gaps.filter(g => !seen[g.k].sent && (site(env) === "live" || now - seen[g.k].at > 15 * 60 * 1000));
+  let n = 0;
+  if (fresh.length) {
+    const owner = await env.USERS.get("cfg:owner");
+    if (owner) {
+      const t = fresh.length === 1 ? "Coverage gap" : `${fresh.length} coverage gaps`;
+      const b = fresh.slice(0, 3).map(g => g.t).join(" · ") + (fresh.length > 3 ? ` · and ${fresh.length - 3} more` : "");
+      n = await notifyOwner(env, owner, t, b);
+    }
+    for (const g of fresh) seen[g.k].sent = now;   // once per gap, even if no device took it
+    LOG && LOG.keep("coverage", {sent: n, gaps: fresh.map(g => g.t).slice(0, 20)});
+  }
+  if (JSON.stringify(seen) !== before) await env.USERS.put("cov:seen", JSON.stringify(seen));
+  return n;
 }
 
 // "In 2 hours" when the reminder goes out on time; the real time left when quiet hours held it back
