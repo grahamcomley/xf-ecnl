@@ -1,0 +1,63 @@
+{
+ "checked": "2026-11-28T20:51:39Z",
+ "pages": 60,
+ "failed": [
+  "https://www.mlssoccer.com/mlsnext/schedule/all/cookie-settings: HTTP Error 404: Not Found",
+  "https://www.mlssoccer.com/mlsnext/events/cookie-settings: HTTP Error 404: Not Found",
+  "https://www.mlssoccer.com/mlsnext/academy-division/cookie-settings: HTTP Error 404: Not Found",
+  "https://www.mlssoccer.com/mlsnext/schedule/homegrown-division/cookie-settings: HTTP Error 404: Not Found",
+  "https://www.mlssoccer.com/mlsnext/schedule/academy_division/cookie-settings: HTTP Error 404: Not Found",
+  "https://www.mlssoccer.com/mlsnext/tournaments/fest/cookie-settings: HTTP Error 404: Not Found",
+  "https://www.mlssoccer.com/mlsnext/tournaments/flex/cookie-settings: HTTP Error 404: Not Found",
+  "https://www.mlssoccer.com/mlsnext/tournaments/cup/cookie-settings: HTTP Error 404: Not Found",
+  "https://www.mlssoccer.com/mlsnext/tournaments/cup/qualifiers/schedule/cookie-settings: HTTP Error 404: Not Found",
+  "https://www.mlssoccer.com/mlsnext/standings/cookie-settings: HTTP Error 404: Not Found"
+ ],
+ "files": {
+  "mls-next-2-academy-division-26-27": {
+   "pages": [
+    "/mlsnext/schedule/academy_division/index"
+   ],
+   "first": "2026-11-28",
+   "last": "2026-11-28"
+  },
+  "mls-next-cup-qualifier-roseville-regional": {
+   "pages": [
+    "/mlsnext/tournaments/cup/qualifiers/standings/roseville_regional"
+   ],
+   "first": "2026-11-28",
+   "last": "2026-11-28"
+  },
+  "mls-next-cup-qualifier-southeast-regional": {
+   "pages": [
+    "/mlsnext/tournaments/cup/qualifiers/standings/southeast_regional"
+   ],
+   "first": "2026-11-28",
+   "last": "2026-11-28"
+  },
+  "mls-next-cup-qualifier-utah-regional": {
+   "pages": [
+    "/mlsnext/tournaments/cup/qualifiers/schedule/index",
+    "/mlsnext/tournaments/cup/qualifiers/standings/utah_regional"
+   ],
+   "first": "2026-11-28",
+   "last": "2026-11-28"
+  },
+  "mls-next-fest-allstate-homegrown-division": {
+   "pages": [
+    "/mlsnext/tournaments/fest/schedule-and-standings"
+   ],
+   "first": "2026-11-28",
+   "last": "2026-11-28"
+  },
+  "mls-next-league-26-27": {
+   "pages": [
+    "/mlsnext/schedule/all/",
+    "/mlsnext/schedule/homegrown-division/",
+    "/mlsnext/schedule/u13/"
+   ],
+   "first": "2026-11-28",
+   "last": "2026-11-28"
+  }
+ }
+}
