@@ -1,8 +1,9 @@
-# Source check 2026-11-28 19:58 UTC
+# Source check 2026-11-28 20:39 UTC
 
-Crawl delay used per site: https://mls-assist.theintelligenceplatform.com 10s
+Crawl delay used per site: https://www.mlssoccer.com 10s
 
 | Page | Allowed | Status | Size | Type | Saved as · title |
 |---|---|---|---|---|---|
-| https://mls-assist.theintelligenceplatform.com/data/standings/mls-next-fest-allstate-homegrown-division.json | yes | 200 | 2038 KB | application/json | 00_mls-assist.theintelligenceplatform.com.json ·  |
-| https://mls-assist.theintelligenceplatform.com/data/standings/mls-next-fest-academy-division.json | yes | 200 | 0 KB | application/json | 01_mls-assist.theintelligenceplatform.com.json ·  |
+| https://www.mlssoccer.com/mlsnext/schedule/all | yes | 200 | 122 KB | text/html | 00_www.mlssoccer.com.html · MLS NEXT Schedule &amp; Scores |
+| https://www.mlssoccer.com/mlsnext/academy-division/events | yes | 200 | 123 KB | text/html | 01_www.mlssoccer.com.html · MLS NEXT - The Official Site of MLS NEXT |
+| https://www.mlssoccer.com/mlsnext/events/index | yes | 200 | 136 KB | text/html | 02_www.mlssoccer.com.html · MLS NEXT - The Official Site of MLS NEXT |
