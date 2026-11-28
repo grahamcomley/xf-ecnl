@@ -1,7 +1,8 @@
-# Source check 2026-11-28 19:15 UTC
+# Source check 2026-11-28 19:19 UTC
 
-Crawl delay used per site: https://www.modular11.com 10s
+Crawl delay used per site: https://mls-assist.theintelligenceplatform.com 10s
 
 | Page | Allowed | Status | Size | Type | Saved as · title |
 |---|---|---|---|---|---|
-| https://www.modular11.com/assets/js/main.min.js?v=1.1795687405750 | yes (no robots.txt) | 200 | 1128 KB | text/javascript | 00_www.modular11.com.html · [\n\rs]*(.*)[\n\rs]* |
+| https://mls-assist.theintelligenceplatform.com/data/standings/mls-next-league-26-27.json | yes | 200 | 5112 KB | application/json | 00_mls-assist.theintelligenceplatform.com.json ·  |
+| https://mls-assist.theintelligenceplatform.com/data/standings/mls-next-2-academy-division-26-27.json | yes | 200 | 6417 KB | application/json | 01_mls-assist.theintelligenceplatform.com.json ·  |
