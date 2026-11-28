@@ -1,7 +1,8 @@
-# Source check 2026-11-28 19:57 UTC
+# Source check 2026-11-28 19:58 UTC
 
-Crawl delay used per site: https://www.mlssoccer.com 10s
+Crawl delay used per site: https://mls-assist.theintelligenceplatform.com 10s
 
 | Page | Allowed | Status | Size | Type | Saved as · title |
 |---|---|---|---|---|---|
-| https://www.mlssoccer.com/mlsnext/tournaments/fest/schedule-and-standings | yes | 200 | 115 KB | text/html | 00_www.mlssoccer.com.html · MLS NEXT Fest Tournament |
+| https://mls-assist.theintelligenceplatform.com/data/standings/mls-next-fest-allstate-homegrown-division.json | yes | 200 | 2038 KB | application/json | 00_mls-assist.theintelligenceplatform.com.json ·  |
+| https://mls-assist.theintelligenceplatform.com/data/standings/mls-next-fest-academy-division.json | yes | 200 | 0 KB | application/json | 01_mls-assist.theintelligenceplatform.com.json ·  |
