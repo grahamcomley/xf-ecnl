@@ -582,6 +582,19 @@ async function driftAlert(env, st, now) {
 // an MLS NEXT data file we don't read, or a known big event with no games in our data. Remembered in the
 // shared store (cov:seen), so prod and UAT never both send it; prod goes first, UAT only after 15 minutes
 // (until prod has this code). Tapping it opens Admin (Coverage).
+// The owner's coverage alert in plain words (Graham, Nov 28): what's wrong first, then what's just being
+// watched, every item named (short names, no cut-off list), and what it means.
+export function coverageText(gaps) {
+  const nm = g => g.n || g.t, it = g => g.w ? `${nm(g)} (${g.w})` : nm(g);
+  const list = xs => xs.length <= 4 ? xs.map(it).join(", ") : xs.slice(0, 3).map(it).join(", ") + ` and ${xs.length - 3} others`;
+  const miss = gaps.filter(g => g.sev === "urgent"), unread = gaps.filter(g => g.sev === "unread"), watch = gaps.filter(g => g.sev === "watch");
+  const parts = [], head = [];
+  if (miss.length) { head.push(`${miss.length} event${miss.length === 1 ? "" : "s"} missing games`); parts.push(`Missing games: ${list(miss)}.`); }
+  if (unread.length) { head.push(`${unread.length} new MLS NEXT source${unread.length === 1 ? "" : "s"}`); parts.push(`Not read yet: ${list(unread)}.`); }
+  if (watch.length) { head.push(`${watch.length} to watch`); parts.push(`No schedule posted yet: ${list(watch)}. Nothing to do unless it's still empty 3 weeks out.`); }
+  if (miss.length || unread.length) parts.push("Open Admin › Coverage.");
+  return {t: "Coverage: " + head.join(" · "), b: parts.join(" ")};
+}
 export async function coverageAlert(env, now) {
   const r = await env.ASSETS.fetch(new Request("https://assets.local/data/coverage.json"));
   if (!r.ok) return 0;
@@ -596,8 +609,7 @@ export async function coverageAlert(env, now) {
   if (fresh.length) {
     const owner = await env.USERS.get("cfg:owner");
     if (owner) {
-      const t = fresh.length === 1 ? "Coverage gap" : `${fresh.length} coverage gaps`;
-      const b = fresh.slice(0, 3).map(g => g.t).join(" · ") + (fresh.length > 3 ? ` · and ${fresh.length - 3} more` : "");
+      const {t, b} = coverageText(fresh);
       n = await notifyOwner(env, owner, t, b);
     }
     for (const g of fresh) seen[g.k].sent = now;   // once per gap, even if no device took it
