@@ -1,0 +1,22 @@
+name: Coverage check (daily MLS NEXT source scan)
+# Reads MLS NEXT's schedule/tournament pages on mlssoccer.com once a day and lists every MLS NEXT data
+# file they link to (data/coverage_found.json). The data run compares that with what we read
+# (scripts/coverage.py). Polite: a few seconds between pages, at most 60 pages, robots.txt respected.
+on:
+  schedule:
+    - cron: "41 13 * * *"   # 5:41 AM Pacific
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  discover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: python scripts/coverage.py --discover
+      - run: |
+          git config user.name "xf-ecnl-bot"; git config user.email "actions@users.noreply.github.com"
+          git add data/coverage_found.json && (git diff --cached --quiet || (git commit -m "Coverage check: MLS NEXT data files" && git pull --rebase && git push))

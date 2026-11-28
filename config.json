@@ -2018,5 +2018,172 @@
   "Valor Soccer": {
    "code": "VAL"
   }
- }
+ },
+ "coverage_events_help": "Big events from the leagues' published calendars, checked by scripts/coverage.py: from 120 days out they must have games in our data (venues = words in the field name). Source: https://www.mlssoccer.com/news/2026-27-mls-next-schedule-key-dates-to-know (checked 2026-11-28). ECNL events come from the ECNL catalog automatically.",
+ "coverage_events": [
+  {
+   "name": "MLS NEXT Fest",
+   "league": "MLS NEXT",
+   "start": "2026-12-02",
+   "end": "2026-12-13",
+   "where": "Mesa, AZ",
+   "venues": [
+    "Arizona Athletic Grounds",
+    "Red Mountain",
+    "Scottsdale Sports Complex",
+    "Bell 94",
+    "Reata",
+    "Lehi"
+   ]
+  },
+  {
+   "name": "MLS NEXT Cup Qualifier \u00b7 Utah Regional",
+   "league": "MLS NEXT",
+   "start": "2026-10-09",
+   "end": "2026-10-12",
+   "where": "Epic Sports Park, Provo, UT",
+   "venues": [
+    "Epic"
+   ]
+  },
+  {
+   "name": "MLS NEXT Cup Qualifier \u00b7 Roseville Regional",
+   "league": "MLS NEXT",
+   "start": "2026-10-30",
+   "end": "2026-11-01",
+   "where": "Placer Valley Soccer Complex, Roseville, CA",
+   "venues": [
+    "Placer Valley"
+   ]
+  },
+  {
+   "name": "MLS NEXT Cup Qualifier \u00b7 Southeast Regional",
+   "league": "MLS NEXT",
+   "start": "2026-11-20",
+   "end": "2026-11-23",
+   "where": "Bryant Park, Browns Summit, NC",
+   "venues": [
+    "Bryant Park",
+    "Truist"
+   ]
+  },
+  {
+   "name": "MLS NEXT Cup Qualifier \u00b7 Scottsdale Regional (U13-U14)",
+   "league": "MLS NEXT",
+   "start": "2027-02-26",
+   "end": "2027-03-01",
+   "where": "Scottsdale, AZ",
+   "venues": [
+    "Scottsdale Sports Complex",
+    "Bell 94",
+    "Reata"
+   ]
+  },
+  {
+   "name": "MLS NEXT Cup Qualifier \u00b7 Florida Regional",
+   "league": "MLS NEXT",
+   "start": "2027-03-05",
+   "end": "2027-03-08",
+   "where": "Premier Sports Campus, Lakewood Ranch, FL",
+   "venues": [
+    "Premier Sports Campus"
+   ]
+  },
+  {
+   "name": "MLS NEXT Cup Qualifier \u00b7 Scottsdale Regional (U15-U19)",
+   "league": "MLS NEXT",
+   "start": "2027-03-26",
+   "end": "2027-03-29",
+   "where": "Scottsdale, AZ",
+   "venues": [
+    "Scottsdale Sports Complex",
+    "Bell 94",
+    "Reata"
+   ]
+  },
+  {
+   "name": "Generation adidas Cup",
+   "league": "MLS NEXT",
+   "start": "2027-03-25",
+   "end": "2027-04-02",
+   "where": "IMG Academy, Bradenton, FL",
+   "venues": [
+    "IMG"
+   ]
+  },
+  {
+   "name": "MLS NEXT Cup Qualifier \u00b7 Ohio Regional",
+   "league": "MLS NEXT",
+   "start": "2027-04-09",
+   "end": "2027-04-12",
+   "where": "Voice of America, West Chester, OH",
+   "venues": [
+    "Voice of America"
+   ]
+  },
+  {
+   "name": "MLS NEXT Cup Qualifier \u00b7 Mesa Regional",
+   "league": "MLS NEXT",
+   "start": "2027-04-23",
+   "end": "2027-04-26",
+   "where": "Arizona Athletic Grounds, Mesa, AZ",
+   "venues": [
+    "Arizona Athletic Grounds"
+   ]
+  },
+  {
+   "name": "MLS NEXT Cup Qualifier \u00b7 New Jersey Regional",
+   "league": "MLS NEXT",
+   "start": "2027-04-23",
+   "end": "2027-04-26",
+   "where": "Tuckahoe Turf Farms, Hammonton, NJ",
+   "venues": [
+    "Tuckahoe"
+   ]
+  },
+  {
+   "name": "MLS NEXT Cup Qualifier \u00b7 Kansas Regional",
+   "league": "MLS NEXT",
+   "start": "2027-04-23",
+   "end": "2027-04-26",
+   "where": "Kansas City, KS/MO",
+   "venues": [
+    "Compass Mineral",
+    "Central Bank"
+   ]
+  },
+  {
+   "name": "MLS NEXT Cup Qualifier \u00b7 Hammonton Regional",
+   "league": "MLS NEXT",
+   "start": "2027-04-30",
+   "end": "2027-05-03",
+   "where": "Tuckahoe Turf Farms, Hammonton, NJ",
+   "venues": [
+    "Tuckahoe"
+   ]
+  },
+  {
+   "name": "MLS NEXT Flex",
+   "league": "MLS NEXT",
+   "start": "2027-04-29",
+   "end": "2027-05-04",
+   "where": "National Training Center, Atlanta, GA",
+   "venues": [
+    "National Training Center",
+    "Blank"
+   ]
+  },
+  {
+   "name": "MLS NEXT Cup",
+   "league": "MLS NEXT",
+   "start": "2027-06-05",
+   "end": "2027-06-13",
+   "where": "Cincinnati, OH",
+   "venues": [
+    "Voice of America",
+    "Warren County",
+    "TQL"
+   ]
+  }
+ ]
 }

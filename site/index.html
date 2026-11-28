@@ -12,7 +12,7 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Sideline">
 <title>Sideline Standings</title>
-<meta name="app-version" content="v1.88">
+<meta name="app-version" content="v1.89">
 <meta name="apple-itunes-app" content="app-id=6833709358">
 <style>
 /* Dark theme. Every text/background pair below is checked for WCAG AA contrast (tests/contrast.py). */
@@ -48,6 +48,7 @@ details.evrow>summary{list-style:none;cursor:pointer;padding:10px;position:relat
 .grow.tap{cursor:pointer}.grow.ours{background:var(--me);border-radius:8px;border-bottom-color:transparent}
 .gt{font-size:11px;color:var(--mut);white-space:nowrap}.gl{text-align:right}.gr{text-align:left}.gl,.gr{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}.gm{text-align:center;font-size:12px}.gtag{font-size:9px;font-weight:800;letter-spacing:.5px;border-radius:5px;padding:1px 4px;border:1px solid var(--line2);color:var(--mut)}.gtag.exact,.gtag.called,.gtag.bigger{color:var(--up);border-color:#1f5f3a}.gtag.missed{color:var(--dn);border-color:#7f1d1d}
 .keytag{font-size:9px;font-weight:800;letter-spacing:.6px;color:var(--mut);border:1px solid var(--line2);border-radius:5px;padding:1px 4px}
+.covr{padding:7px 0;border-bottom:1px solid var(--line);font-size:14px;overflow-wrap:anywhere}.covr:last-of-type{border-bottom:0}
 .gm .res{width:18px;height:18px;font-size:10px}
 .gs{text-align:center;white-space:nowrap;font-variant-numeric:tabular-nums;min-width:42px}
 .gs.res{font-weight:800;color:var(--ink)}.gs.pred{color:var(--mut)}.gs.vs{color:var(--mut);font-size:12px}
@@ -1199,6 +1200,22 @@ function usageHtml(u) {
     ${line("Top taps", S.taps.length ? S.taps.map(([k, v]) => `${esc(k)} ${v}`).join(" · ") : "-")}`)(u.signups) : ""}
     <p class="mut" style="font-size:12px;margin:8px 0 0">Prod numbers, fresh each time you open Admin</p>`;
 }
+// Admin > Coverage (scripts/coverage.py): gaps first (needs attention, then watching, each A-Z), then the
+// big-event calendar and upcoming ECNL events with how many games we have, each closed.
+function covHtml(cov) {
+  const az = (a, b) => a.t.localeCompare(b.t);
+  const need = cov.gaps.filter(g => g.sev !== "watch").sort(az), watch = cov.gaps.filter(g => g.sev === "watch").sort(az);
+  const tag = g => g.sev === "unread" ? "NOT READ" : g.sev === "urgent" ? "MISSING" : "WATCH";
+  const row = g => `<div class="covr"><span class="keytag">${tag(g)}</span> ${esc(g.t)}<span class="ddsub" style="display:block;white-space:normal">${esc(g.d || "")}</span></div>`;
+  const tbl = rows => rows.length ? `<table class="adm"><tr><th>Event</th><th class="n">Games</th></tr>${rows.map(r => `<tr><td>${esc(r.name)}<span class="ddsub" style="display:block;white-space:normal">${esc(r.start)} · ${esc(r.when)}</span></td><td class="n">${r.games}</td></tr>`).join("")}</table>` : "<p class='mut'>None in the next 120 days.</p>";
+  const inner = (t, body) => `<details class="inner"><summary>${t}</summary>${body}</details>`;
+  const when = t => t ? new Date(t).toLocaleString(undefined, {month: "short", day: "numeric", hour: "numeric", minute: "2-digit"}) : "not yet";
+  return (need.length ? `<div class="ddsub" style="margin:2px 0 4px">Needs attention</div>${need.map(row).join("")}` : "<p class='mut'>Nothing missing right now.</p>")
+    + (watch.length ? `<div class="ddsub" style="margin:10px 0 4px">Watching (no games posted yet)</div>${watch.map(row).join("")}` : "")
+    + inner(`MLS NEXT big events · ${cov.events.length}`, tbl(cov.events))
+    + inner(`ECNL events, next 120 days · ${cov.ecnl.length}`, tbl(cov.ecnl))
+    + `<p class="mut" style="font-size:12px;margin:8px 0 0">Checked ${esc(when(cov.checked))} · MLS NEXT pages scanned ${esc(when(cov.found_checked))} (${cov.found_files} data files linked, ${cov.read.length} read)</p>`;
+}
 async function drawAdmin(b) {
   if (!(ME && ME.admin)) { b.innerHTML = "<div class='pgin'><p class='mut'>Not available.</p></div>"; return; }
   b.innerHTML = "<div class='pgin'><p class='mut'>Loading…</p></div>";
@@ -1208,6 +1225,7 @@ async function drawAdmin(b) {
     const ck = await api("GET", "/api/admin/clerk").catch(() => ({saved: false}));
     const rv = await api("GET", "/api/admin/reviewer").catch(() => ({}));
     const us = await usageP;
+    const cov = await fetch("data/coverage.json?t=" + Date.now()).then(r => r.ok ? r.json() : null).catch(() => null);
     const week = Date.now() - 7 * 864e5;
     if (!pageIs("admin")) return;
     const active = d.users.filter(u => u.seen > week).length, saved = d.users.reduce((n, u) => n + u.teams, 0);
@@ -1230,6 +1248,7 @@ async function drawAdmin(b) {
       ${fold("people", "People", `${d.total} signed up · ${active} active this week`, `<table class="adm"><tr><th>Email</th><th class="n">Teams</th><th class="n">Last on</th><th class="n">Joined</th></tr>
         ${d.users.map(u => `<tr><td>${esc(u.email || "(no email)")}</td><td class="n">${u.teams}</td><td class="n">${ago(u.seen)}</td><td class="n">${day(u.created)}</td></tr>`).join("")}</table>`, false)}
       ${d.top.length ? fold("top", "Most followed", `${d.top.length} team${d.top.length === 1 ? "" : "s"}`, `<table class="adm"><tr><th>Team</th><th class="n">People</th></tr>${d.top.map(t => { const x = teamByKey(t.k); return `<tr><td>${x ? esc(x.a.split(" (")[0] + " · " + x.s) + `<span class="ddsub" style="display:block;white-space:normal">${esc(x.c)}</span>` : esc(t.k)}</td><td class="n">${t.n}</td></tr>`; }).join("")}</table>`, false) : ""}
+      ${cov ? fold("coverage", "Coverage", (() => { const a = cov.gaps.filter(g => g.sev !== "watch").length, w = cov.gaps.length - a; return a ? `${a} need${a === 1 ? "s" : ""} attention${w ? ` · ${w} watching` : ""}` : w ? `All covered now · ${w} watching` : "All covered"; })(), covHtml(cov), false) : ""}
       ${fold("setup", "Setup", (() => { const n = [ak.saved, wk.saved, ck.saved, rv.email].filter(x => !x).length; return n ? `Keys and logins · ${n} needed` : "Keys and logins · all saved"; })(), `
         <details class="fold sub" data-fold="s_apns" ${(ADM_OPEN.s_apns ?? !ak.saved) ? "open" : ""}><summary><span>Apple push key<span class="ddsub">${ak.saved ? `Saved · ${day(ak.at)}${ak.chk && !ak.chk.ok ? " · not working" : ""}` : "Needed"}</span></span>${icon("chev")}</summary><div class="foldin" style="font-size:13px"><div class="mut" style="margin-top:2px">${ak.saved ? `Saved (Key ID ${esc(ak.kid)}, ${day(ak.at)}). ${ak.chk ? (ak.chk.ok ? "Connection to Apple checked: working." : `Connection to Apple: not working yet (${esc(String(ak.chk.status))} ${esc(ak.chk.reason || "")}).`) : "Connection check runs within 5 minutes."} Paste a new one only to replace it.` : "Needed before the app can get alerts. Paste the contents of the .p8 file and its Key ID."}</div>
           <textarea id="apnsp8" rows="4" placeholder="-----BEGIN PRIVATE KEY-----" style="width:100%;margin-top:8px;background:var(--card2);color:var(--ink);border:1px solid var(--line2);border-radius:8px;padding:8px;font:12px ui-monospace,monospace"></textarea>

@@ -94,6 +94,13 @@ jobs:
         continue-on-error: true
         run: python scripts/alerts.py
 
+      # Coverage check (Graham, Nov 28): known big events with no games, MLS NEXT data files we don't read.
+      # Reports only (site/data/coverage.json -> Admin > Coverage; the server tells Graham once per new gap).
+      - name: Coverage check
+        if: steps.plan.outputs.mode != 'publish' && steps.fetch.outcome == 'success'
+        continue-on-error: true
+        run: python scripts/coverage.py
+
       # Two copies of the page: UAT = the latest page (main branch); live = the page last promoted
       # (live branch). Both get the same fresh data.
       - name: Build the live copy and stamp both page versions

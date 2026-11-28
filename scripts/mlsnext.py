@@ -40,6 +40,11 @@ FEST_ZIP = {"Arizona Athletic Grounds": "85212", "Scottsdale Sports Complex": "8
             "Reata Sports Complex": "85260", "Lehi Sports Park": "85201", "Red Mountain": "85207"}
 
 
+# Every MLS NEXT data file we read (the coverage check flags any other file MLS NEXT's pages link to).
+SOURCES = [SEASON, ACADEMY, FEST]
+SOURCE_PATTERNS = []   # regexes for file families read automatically
+
+
 def _max_age(season):
     if season == FEST:
         today = datetime.now(timezone.utc).date().isoformat()
