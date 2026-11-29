@@ -2414,61 +2414,6 @@
   ]
  },
  {
-  "conf": "u13b-4342-40683",
-  "name": "ECNL RL Boys North Atlantic",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 133261,
-    "team": "FC DELCO",
-    "ours": [
-     11,
-     20
-    ],
-    "ecnl": [
-     10,
-     17
-    ]
-   },
-   {
-    "id": 135002,
-    "team": "Philadelphia Ukrainian Nationals",
-    "ours": [
-     11,
-     15
-    ],
-    "ecnl": [
-     10,
-     12
-    ]
-   },
-   {
-    "id": 126585,
-    "team": "PSA Monmouth",
-    "ours": [
-     11,
-     6
-    ],
-    "ecnl": [
-     10,
-     6
-    ]
-   },
-   {
-    "id": 134955,
-    "team": "Match Fit Surf",
-    "ours": [
-     10,
-     0
-    ],
-    "ecnl": [
-     9,
-     0
-    ]
-   }
-  ]
- },
- {
   "conf": "u13b-4343-41489",
   "name": "ECNL RL Boys Mountain",
   "ours": [
@@ -3818,61 +3763,6 @@
    134954,
    135480,
    92201
-  ]
- },
- {
-  "conf": "u14b-4342-40684",
-  "name": "ECNL RL Boys North Atlantic",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 111508,
-    "team": "FC DELCO",
-    "ours": [
-     11,
-     31
-    ],
-    "ecnl": [
-     10,
-     28
-    ]
-   },
-   {
-    "id": 134991,
-    "team": "Philadelphia Ukrainian Nationals",
-    "ours": [
-     11,
-     14
-    ],
-    "ecnl": [
-     10,
-     11
-    ]
-   },
-   {
-    "id": 112982,
-    "team": "PSA Monmouth",
-    "ours": [
-     11,
-     5
-    ],
-    "ecnl": [
-     10,
-     5
-    ]
-   },
-   {
-    "id": 134954,
-    "team": "Match Fit Surf",
-    "ours": [
-     12,
-     0
-    ],
-    "ecnl": [
-     11,
-     0
-    ]
-   }
   ]
  },
  {
@@ -15170,45 +15060,14 @@
    134021
   ],
   "ecnl": [
-   117926,
    64302,
+   117926,
    71229,
    40112,
    68048,
-   134021,
    136455,
-   95378
-  ]
- },
- {
-  "conf": "u15g-4310-41920",
-  "name": "ECNL RL Girls Northeast",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 64302,
-    "team": "Force FC (NY)",
-    "ours": [
-     1,
-     3
-    ],
-    "ecnl": [
-     0,
-     0
-    ]
-   },
-   {
-    "id": 134021,
-    "team": "PDA SCP",
-    "ours": [
-     1,
-     0
-    ],
-    "ecnl": [
-     0,
-     0
-    ]
-   }
+   95378,
+   134021
   ]
  },
  {
@@ -16853,45 +16712,14 @@
    76102
   ],
   "ecnl": [
+   134023,
    108807,
-   76102,
    82233,
    40111,
    68047,
-   134023,
    136456,
-   82384
-  ]
- },
- {
-  "conf": "u16g-4310-41921",
-  "name": "ECNL RL Girls Northeast",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 76102,
-    "team": "Force FC (NY)",
-    "ours": [
-     1,
-     0
-    ],
-    "ecnl": [
-     0,
-     0
-    ]
-   },
-   {
-    "id": 134023,
-    "team": "PDA SCP",
-    "ours": [
-     1,
-     3
-    ],
-    "ecnl": [
-     0,
-     0
-    ]
-   }
+   82384,
+   76102
   ]
  },
  {
@@ -18529,45 +18357,14 @@
    76104
   ],
   "ecnl": [
-   68038,
    134024,
+   68038,
    99615,
-   76104,
    66868,
    40103,
    136457,
-   82383
-  ]
- },
- {
-  "conf": "u17g-4310-41922",
-  "name": "ECNL RL Girls Northeast",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 134024,
-    "team": "PDA SCP",
-    "ours": [
-     1,
-     3
-    ],
-    "ecnl": [
-     0,
-     0
-    ]
-   },
-   {
-    "id": 76104,
-    "team": "Force FC (NY)",
-    "ours": [
-     1,
-     0
-    ],
-    "ecnl": [
-     0,
-     0
-    ]
-   }
+   82383,
+   76104
   ]
  },
  {
@@ -20157,8 +19954,8 @@
    131750,
    101036,
    132850,
-   101122,
    113105,
+   101122,
    132822,
    60364,
    112920,
@@ -20182,37 +19979,6 @@
    110915,
    93276,
    88038
-  ]
- },
- {
-  "conf": "u19g-4307-41213",
-  "name": "ECNL RL Girls NorCal",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 113105,
-    "team": "Alameda Soccer Club Islanders",
-    "ours": [
-     9,
-     22
-    ],
-    "ecnl": [
-     8,
-     19
-    ]
-   },
-   {
-    "id": 84600,
-    "team": "Association FC",
-    "ours": [
-     9,
-     0
-    ],
-    "ecnl": [
-     8,
-     0
-    ]
-   }
   ]
  },
  {
@@ -20282,44 +20048,13 @@
    76105
   ],
   "ecnl": [
+   134026,
    99616,
-   76105,
    62014,
    68037,
-   134026,
    136458,
-   82382
-  ]
- },
- {
-  "conf": "u19g-4310-41923",
-  "name": "ECNL RL Girls Northeast",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 76105,
-    "team": "Force FC (NY)",
-    "ours": [
-     1,
-     0
-    ],
-    "ecnl": [
-     0,
-     0
-    ]
-   },
-   {
-    "id": 134026,
-    "team": "PDA SCP",
-    "ours": [
-     1,
-     3
-    ],
-    "ecnl": [
-     0,
-     0
-    ]
-   }
+   82382,
+   76105
   ]
  },
  {
