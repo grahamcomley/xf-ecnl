@@ -1392,8 +1392,8 @@
   "ours": [
    55365,
    134249,
-   135335,
    133135,
+   135335,
    135004,
    129554,
    133364,
@@ -1416,6 +1416,37 @@
    134944,
    133135,
    135004
+  ]
+ },
+ {
+  "conf": "u12b-4366-40821",
+  "name": "Pre-ECNL Boys North Atlantic",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 133135,
+    "team": "STA Pre-ECNL B2014/15",
+    "ours": [
+     11,
+     23
+    ],
+    "ecnl": [
+     10,
+     20
+    ]
+   },
+   {
+    "id": 131026,
+    "team": "Baltimore Celtic Pre-ECNL B2014/15",
+    "ours": [
+     8,
+     5
+    ],
+    "ecnl": [
+     7,
+     5
+    ]
+   }
   ]
  },
  {
@@ -1448,6 +1479,37 @@
    133143,
    135473,
    134132
+  ]
+ },
+ {
+  "conf": "u12b-4366-41039",
+  "name": "Pre-ECNL Boys North Atlantic",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 133143,
+    "team": "STA Pre-ECNL B2014/15 ll",
+    "ours": [
+     10,
+     22
+    ],
+    "ecnl": [
+     9,
+     19
+    ]
+   },
+   {
+    "id": 136570,
+    "team": "Baltimore Celtic Pre-ECNL 2014/2015 Green",
+    "ours": [
+     8,
+     10
+    ],
+    "ecnl": [
+     7,
+     10
+    ]
+   }
   ]
  },
  {
@@ -2361,8 +2423,8 @@
    133153,
    129985,
    133036,
-   113951,
    135565,
+   113951,
    131589,
    133320
   ],
@@ -2375,6 +2437,37 @@
    131589,
    133320,
    134280
+  ]
+ },
+ {
+  "conf": "u13b-4341-40707",
+  "name": "ECNL RL Boys Northeast",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 113951,
+    "team": "West-Mont United",
+    "ours": [
+     7,
+     8
+    ],
+    "ecnl": [
+     6,
+     8
+    ]
+   },
+   {
+    "id": 135565,
+    "team": "FC Copa Academy",
+    "ours": [
+     7,
+     9
+    ],
+    "ecnl": [
+     6,
+     6
+    ]
+   }
   ]
  },
  {
@@ -10577,8 +10670,8 @@
    135965,
    118443,
    134820,
-   132533,
-   131798
+   131798,
+   132533
   ],
   "ecnl": [
    134406,
@@ -10590,6 +10683,37 @@
    132533,
    131798,
    118444
+  ]
+ },
+ {
+  "conf": "u11g-4376-41059",
+  "name": "Pre-ECNL Girls New England",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 132533,
+    "team": "Connecticut FC United Pre",
+    "ours": [
+     8,
+     1
+    ],
+    "ecnl": [
+     7,
+     1
+    ]
+   },
+   {
+    "id": 131798,
+    "team": "Scorpions SC Pre-ECNL G2015/16",
+    "ours": [
+     8,
+     3
+    ],
+    "ecnl": [
+     7,
+     0
+    ]
+   }
   ]
  },
  {
@@ -14706,6 +14830,49 @@
    135466,
    51717,
    136385
+  ]
+ },
+ {
+  "conf": "u15g-4299-40763",
+  "name": "ECNL RL Girls Frontier",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 135552,
+    "team": "Arkansas Rising",
+    "ours": [
+     15,
+     39
+    ],
+    "ecnl": [
+     13,
+     33
+    ]
+   },
+   {
+    "id": 132679,
+    "team": "FC Tulsa Academy",
+    "ours": [
+     13,
+     27
+    ],
+    "ecnl": [
+     12,
+     27
+    ]
+   },
+   {
+    "id": 135466,
+    "team": "Sporting Springfield",
+    "ours": [
+     12,
+     14
+    ],
+    "ecnl": [
+     11,
+     14
+    ]
+   }
   ]
  },
  {
