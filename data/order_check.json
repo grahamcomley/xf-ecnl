@@ -351,6 +351,37 @@
   ]
  },
  {
+  "conf": "u11b-4361-41036",
+  "name": "Pre-ECNL Boys Heartland",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 137306,
+    "team": "Sporting Nebraska FC Pre-ECNL 2015/16",
+    "ours": [
+     6,
+     10
+    ],
+    "ecnl": [
+     5,
+     9
+    ]
+   },
+   {
+    "id": 131229,
+    "team": "VSA Rush Pre-ECNL B2015/16",
+    "ours": [
+     5,
+     7
+    ],
+    "ecnl": [
+     4,
+     6
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u11b-4362-40814",
   "name": "Pre-ECNL Boys Lake Michigan",
   "ours": [
@@ -1177,17 +1208,48 @@
   ]
  },
  {
+  "conf": "u12b-4360-40811",
+  "name": "Pre-ECNL Boys Frontier",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 131368,
+    "team": "FC Tulsa Academy Pre-ECNL B2014/15",
+    "ours": [
+     13,
+     34
+    ],
+    "ecnl": [
+     12,
+     31
+    ]
+   },
+   {
+    "id": 135399,
+    "team": "OK Energy FC Frontier Pre-ECNL B2014/15 White",
+    "ours": [
+     12,
+     11
+    ],
+    "ecnl": [
+     11,
+     11
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u12b-4361-40812",
   "name": "Pre-ECNL Boys Heartland",
   "ours": [
    131673,
    132708,
    114760,
-   137305,
    117722,
+   137305,
+   136354,
    132397,
    131358,
-   136354,
    134511,
    131230,
    117748,
@@ -1209,20 +1271,51 @@
   ]
  },
  {
+  "conf": "u12b-4361-40812",
+  "name": "Pre-ECNL Boys Heartland",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 137305,
+    "team": "Sporting Nebraska FC Pre-ECNL 2014/15",
+    "ours": [
+     6,
+     9
+    ],
+    "ecnl": [
+     5,
+     9
+    ]
+   },
+   {
+    "id": 136354,
+    "team": "Union KC Soccer Club Navy Pre-ECNL B2014/15",
+    "ours": [
+     9,
+     12
+    ],
+    "ecnl": [
+     8,
+     9
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u12b-4361-41045",
   "name": "Pre-ECNL Boys Heartland",
   "ours": [
    131238,
+   132341,
    132712,
    131359,
    136355,
-   132341,
    137153,
    131946,
    131232,
    133995,
-   136413,
-   134514
+   134514,
+   136413
   ],
   "ecnl": [
    131238,
@@ -1236,6 +1329,49 @@
    136355,
    133995,
    134514
+  ]
+ },
+ {
+  "conf": "u12b-4361-41045",
+  "name": "Pre-ECNL Boys Heartland",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 132341,
+    "team": "Gretna Elite Academy Pre-ECNL B2014/15 II",
+    "ours": [
+     5,
+     12
+    ],
+    "ecnl": [
+     3,
+     6
+    ]
+   },
+   {
+    "id": 136355,
+    "team": "Union KC Soccer Club Red Pre-ECNL B2014/15",
+    "ours": [
+     7,
+     12
+    ],
+    "ecnl": [
+     6,
+     12
+    ]
+   },
+   {
+    "id": 136413,
+    "team": "FC Wichita Navy Pre-ECNL B2014/15",
+    "ours": [
+     6,
+     3
+    ],
+    "ecnl": [
+     5,
+     3
+    ]
+   }
   ]
  },
  {
@@ -2180,8 +2316,8 @@
    132705,
    131360,
    131945,
-   136335,
    136411,
+   136335,
    136333,
    117047,
    133985
@@ -2197,6 +2333,37 @@
    132705,
    131945,
    136335
+  ]
+ },
+ {
+  "conf": "u13b-4336-40653",
+  "name": "ECNL RL Boys Heartland",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 136411,
+    "team": "FC Wichita",
+    "ours": [
+     9,
+     10
+    ],
+    "ecnl": [
+     8,
+     7
+    ]
+   },
+   {
+    "id": 136333,
+    "team": "Union KC Soccer Club Navy",
+    "ours": [
+     9,
+     6
+    ],
+    "ecnl": [
+     8,
+     6
+    ]
+   }
   ]
  },
  {
@@ -3562,6 +3729,37 @@
   ]
  },
  {
+  "conf": "u14b-4336-40654",
+  "name": "ECNL RL Boys Heartland",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 136337,
+    "team": "Union KC Soccer Club Navy",
+    "ours": [
+     9,
+     15
+    ],
+    "ecnl": [
+     8,
+     15
+    ]
+   },
+   {
+    "id": 136408,
+    "team": "FC Wichita",
+    "ours": [
+     9,
+     15
+    ],
+    "ecnl": [
+     8,
+     12
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u14b-4336-40648",
   "name": "ECNL RL Boys Heartland",
   "ours": [
@@ -4535,8 +4733,8 @@
   "ours": [
    131678,
    94442,
-   132389,
    131215,
+   132389,
    134705,
    136138
   ],
@@ -4548,6 +4746,15 @@
    136138,
    131215
   ]
+ },
+ {
+  "conf": "u15b-4275-40457",
+  "name": "ECNL Boys Heartland",
+  "kind": "adjusted",
+  "teams": {
+   "132389": 3,
+   "131215": -3
+  }
  },
  {
   "conf": "u15b-4275-40451",
@@ -19555,14 +19762,14 @@
    58541,
    131277,
    129337,
-   59553,
    59502,
    68973,
+   59553,
    59850,
+   47082,
    134483,
    39582,
    94982,
-   47082,
    132696,
    110465,
    58634
@@ -19584,6 +19791,37 @@
    68973,
    39582,
    132696
+  ]
+ },
+ {
+  "conf": "u19g-4272-40610",
+  "name": "ECNL Girls Texas",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 59553,
+    "team": "Sting Black",
+    "ours": [
+     12,
+     16
+    ],
+    "ecnl": [
+     11,
+     16
+    ]
+   },
+   {
+    "id": 47082,
+    "team": "DKSC",
+    "ours": [
+     12,
+     13
+    ],
+    "ecnl": [
+     11,
+     10
+    ]
+   }
   ]
  },
  {
@@ -20404,6 +20642,37 @@
    81272,
    68999,
    131269
+  ]
+ },
+ {
+  "conf": "u19g-4317-41393",
+  "name": "ECNL RL Girls Texas",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 68999,
+    "team": "Sting Black",
+    "ours": [
+     10,
+     21
+    ],
+    "ecnl": [
+     9,
+     18
+    ]
+   },
+   {
+    "id": 81272,
+    "team": "DKSC",
+    "ours": [
+     10,
+     0
+    ],
+    "ecnl": [
+     9,
+     0
+    ]
+   }
   ]
  },
  {
