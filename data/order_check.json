@@ -351,37 +351,6 @@
   ]
  },
  {
-  "conf": "u11b-4361-41036",
-  "name": "Pre-ECNL Boys Heartland",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 137306,
-    "team": "Sporting Nebraska FC Pre-ECNL 2015/16",
-    "ours": [
-     6,
-     10
-    ],
-    "ecnl": [
-     5,
-     9
-    ]
-   },
-   {
-    "id": 131229,
-    "team": "VSA Rush Pre-ECNL B2015/16",
-    "ours": [
-     5,
-     7
-    ],
-    "ecnl": [
-     4,
-     6
-    ]
-   }
-  ]
- },
- {
   "conf": "u11b-4362-40814",
   "name": "Pre-ECNL Boys Lake Michigan",
   "ours": [
@@ -1208,37 +1177,6 @@
   ]
  },
  {
-  "conf": "u12b-4360-40811",
-  "name": "Pre-ECNL Boys Frontier",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 131368,
-    "team": "FC Tulsa Academy Pre-ECNL B2014/15",
-    "ours": [
-     13,
-     34
-    ],
-    "ecnl": [
-     12,
-     31
-    ]
-   },
-   {
-    "id": 135399,
-    "team": "OK Energy FC Frontier Pre-ECNL B2014/15 White",
-    "ours": [
-     12,
-     11
-    ],
-    "ecnl": [
-     11,
-     11
-    ]
-   }
-  ]
- },
- {
   "conf": "u12b-4361-40812",
   "name": "Pre-ECNL Boys Heartland",
   "ours": [
@@ -1259,46 +1197,15 @@
    131673,
    132708,
    114760,
-   137305,
    117722,
-   132397,
-   131358,
+   137305,
    136354,
+   131358,
    117748,
    134511,
    131230,
-   136412
-  ]
- },
- {
-  "conf": "u12b-4361-40812",
-  "name": "Pre-ECNL Boys Heartland",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 137305,
-    "team": "Sporting Nebraska FC Pre-ECNL 2014/15",
-    "ours": [
-     6,
-     9
-    ],
-    "ecnl": [
-     5,
-     9
-    ]
-   },
-   {
-    "id": 136354,
-    "team": "Union KC Soccer Club Navy Pre-ECNL B2014/15",
-    "ours": [
-     9,
-     12
-    ],
-    "ecnl": [
-     8,
-     9
-    ]
-   }
+   136412,
+   132397
   ]
  },
  {
@@ -1319,59 +1226,16 @@
   ],
   "ecnl": [
    131238,
+   132341,
    132712,
    131359,
    137153,
    131946,
    131232,
+   134514,
    136413,
-   132341,
    136355,
-   133995,
-   134514
-  ]
- },
- {
-  "conf": "u12b-4361-41045",
-  "name": "Pre-ECNL Boys Heartland",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 132341,
-    "team": "Gretna Elite Academy Pre-ECNL B2014/15 II",
-    "ours": [
-     5,
-     12
-    ],
-    "ecnl": [
-     3,
-     6
-    ]
-   },
-   {
-    "id": 136355,
-    "team": "Union KC Soccer Club Red Pre-ECNL B2014/15",
-    "ours": [
-     7,
-     12
-    ],
-    "ecnl": [
-     6,
-     12
-    ]
-   },
-   {
-    "id": 136413,
-    "team": "FC Wichita Navy Pre-ECNL B2014/15",
-    "ours": [
-     6,
-     3
-    ],
-    "ecnl": [
-     5,
-     3
-    ]
-   }
+   133995
   ]
  },
  {
@@ -1581,40 +1445,9 @@
    135132,
    134945,
    126583,
-   133143,
    135473,
+   133143,
    134132
-  ]
- },
- {
-  "conf": "u12b-4366-41039",
-  "name": "Pre-ECNL Boys North Atlantic",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 133143,
-    "team": "STA Pre-ECNL B2014/15 ll",
-    "ours": [
-     11,
-     22
-    ],
-    "ecnl": [
-     10,
-     22
-    ]
-   },
-   {
-    "id": 132136,
-    "team": "World Class FC Pre-ECNL B2014/15 ll",
-    "ours": [
-     10,
-     18
-    ],
-    "ecnl": [
-     9,
-     15
-    ]
-   }
   ]
  },
  {
@@ -2358,43 +2191,12 @@
    131239,
    131360,
    136411,
-   136333,
    117047,
    133985,
    132705,
    131945,
-   136335
-  ]
- },
- {
-  "conf": "u13b-4336-40653",
-  "name": "ECNL RL Boys Heartland",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 136411,
-    "team": "FC Wichita",
-    "ours": [
-     9,
-     10
-    ],
-    "ecnl": [
-     8,
-     7
-    ]
-   },
-   {
-    "id": 136333,
-    "team": "Union KC Soccer Club Navy",
-    "ours": [
-     9,
-     6
-    ],
-    "ecnl": [
-     8,
-     6
-    ]
-   }
+   136335,
+   136333
   ]
  },
  {
@@ -2701,17 +2503,26 @@
    135345
   ],
   "ecnl": [
-   132029,
    131187,
    131291,
    132028,
-   133014,
    112979,
    134676,
    132375,
+   132029,
    135345,
-   132526
+   132526,
+   133014
   ]
+ },
+ {
+  "conf": "u13b-4345-40611",
+  "name": "ECNL RL Boys Carolinas",
+  "kind": "adjusted",
+  "teams": {
+   "132029": -36,
+   "133014": -11
+  }
  },
  {
   "conf": "u13b-4346-41000",
@@ -3749,45 +3560,14 @@
   "ecnl": [
    132805,
    131241,
-   136337,
    136408,
    116978,
    114055,
    117042,
    132546,
+   136337,
    116241,
    136338
-  ]
- },
- {
-  "conf": "u14b-4336-40654",
-  "name": "ECNL RL Boys Heartland",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 136337,
-    "team": "Union KC Soccer Club Navy",
-    "ours": [
-     9,
-     15
-    ],
-    "ecnl": [
-     8,
-     15
-    ]
-   },
-   {
-    "id": 136408,
-    "team": "FC Wichita",
-    "ours": [
-     9,
-     15
-    ],
-    "ecnl": [
-     8,
-     12
-    ]
-   }
   ]
  },
  {
@@ -4085,16 +3865,25 @@
   ],
   "ecnl": [
    112371,
-   112370,
    132349,
-   133015,
    131294,
    134677,
    114748,
    95056,
    135346,
-   131185
+   112370,
+   131185,
+   133015
   ]
+ },
+ {
+  "conf": "u14b-4345-40612",
+  "name": "ECNL RL Boys Carolinas",
+  "kind": "adjusted",
+  "teams": {
+   "112370": -34,
+   "133015": -18
+  }
  },
  {
   "conf": "u14b-4346-41007",
@@ -4432,37 +4221,6 @@
    133634,
    133692,
    131699
-  ]
- },
- {
-  "conf": "u14b-4354-41629",
-  "name": "ECNL RL Boys Southern Cal",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 133692,
-    "team": "LAFC So Cal ECNL RL S.Cal B2012/13 GOLD",
-    "ours": [
-     10,
-     17
-    ],
-    "ecnl": [
-     9,
-     14
-    ]
-   },
-   {
-    "id": 134590,
-    "team": "Rebels SC ECNL RL SoCal B2012/13 White",
-    "ours": [
-     8,
-     9
-    ],
-    "ecnl": [
-     7,
-     9
-    ]
-   }
   ]
  },
  {
@@ -4808,15 +4566,6 @@
    136138,
    131215
   ]
- },
- {
-  "conf": "u15b-4275-40457",
-  "name": "ECNL Boys Heartland",
-  "kind": "adjusted",
-  "teams": {
-   "132389": 3,
-   "131215": -3
-  }
  },
  {
   "conf": "u15b-4275-40451",
@@ -8154,44 +7903,13 @@
   "ecnl": [
    130578,
    83052,
-   130402,
+   133887,
    130476,
+   130402,
    81005,
    96317,
    70532,
-   136431,
-   133887
-  ]
- },
- {
-  "conf": "u17b-4324-41510",
-  "name": "ECNL RL Boys GLA",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 130578,
-    "team": "Canton Force",
-    "ours": [
-     2,
-     4
-    ],
-    "ecnl": [
-     1,
-     1
-    ]
-   },
-   {
-    "id": 130476,
-    "team": "Cuyahoga Valley Soccer Academy",
-    "ours": [
-     1,
-     0
-    ],
-    "ecnl": [
-     0,
-     0
-    ]
-   }
+   136431
   ]
  },
  {
@@ -9645,8 +9363,8 @@
    83051
   ],
   "ecnl": [
-   130577,
    130477,
+   130577,
    81004,
    133886,
    96318,
@@ -9654,37 +9372,6 @@
    130401,
    136430,
    83051
-  ]
- },
- {
-  "conf": "u19b-4324-41511",
-  "name": "ECNL RL Boys GLA",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 130577,
-    "team": "Canton Force",
-    "ours": [
-     2,
-     3
-    ],
-    "ecnl": [
-     1,
-     3
-    ]
-   },
-   {
-    "id": 130477,
-    "team": "Cuyahoga Valley Soccer Academy",
-    "ours": [
-     1,
-     3
-    ],
-    "ecnl": [
-     0,
-     0
-    ]
-   }
   ]
  },
  {
@@ -18354,37 +18041,6 @@
   ]
  },
  {
-  "conf": "u17g-4300-40777",
-  "name": "ECNL RL Girls Golden State",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 44311,
-    "team": "Pleasanton RAGE",
-    "ours": [
-     14,
-     13
-    ],
-    "ecnl": [
-     13,
-     10
-    ]
-   },
-   {
-    "id": 88764,
-    "team": "COSC",
-    "ours": [
-     10,
-     3
-    ],
-    "ecnl": [
-     9,
-     3
-    ]
-   }
-  ]
- },
- {
   "conf": "u17g-4301-41620",
   "name": "ECNL RL Girls GLA",
   "ours": [
@@ -19935,72 +19591,17 @@
    58541,
    131277,
    129337,
-   59553,
    59502,
+   59553,
    59850,
-   134483,
-   94982,
    47082,
+   94982,
    110465,
    58634,
    68973,
+   134483,
    39582,
    132696
-  ]
- },
- {
-  "conf": "u19g-4272-40610",
-  "name": "ECNL Girls Texas",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 59562,
-    "team": "SOLAR SC",
-    "ours": [
-     12,
-     33
-    ],
-    "ecnl": [
-     11,
-     30
-    ]
-   },
-   {
-    "id": 58541,
-    "team": "FC Dallas Youth",
-    "ours": [
-     13,
-     31
-    ],
-    "ecnl": [
-     12,
-     31
-    ]
-   },
-   {
-    "id": 59553,
-    "team": "Sting Black",
-    "ours": [
-     12,
-     16
-    ],
-    "ecnl": [
-     11,
-     16
-    ]
-   },
-   {
-    "id": 47082,
-    "team": "DKSC",
-    "ours": [
-     12,
-     13
-    ],
-    "ecnl": [
-     11,
-     10
-    ]
-   }
   ]
  },
  {
@@ -20821,37 +20422,6 @@
    81272,
    68999,
    131269
-  ]
- },
- {
-  "conf": "u19g-4317-41393",
-  "name": "ECNL RL Girls Texas",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 68999,
-    "team": "Sting Black",
-    "ours": [
-     10,
-     21
-    ],
-    "ecnl": [
-     9,
-     18
-    ]
-   },
-   {
-    "id": 81272,
-    "team": "DKSC",
-    "ours": [
-     10,
-     0
-    ],
-    "ecnl": [
-     9,
-     0
-    ]
-   }
   ]
  },
  {
