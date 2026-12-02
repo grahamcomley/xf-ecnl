@@ -9572,9 +9572,9 @@
   "conf": "u19b-4324-41511",
   "name": "ECNL RL Boys GLA",
   "ours": [
+   130477,
    130577,
    130401,
-   130477,
    133886,
    136430,
    70533,
@@ -9592,6 +9592,37 @@
    130401,
    136430,
    83051
+  ]
+ },
+ {
+  "conf": "u19b-4324-41511",
+  "name": "ECNL RL Boys GLA",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 130577,
+    "team": "Canton Force",
+    "ours": [
+     2,
+     3
+    ],
+    "ecnl": [
+     1,
+     3
+    ]
+   },
+   {
+    "id": 130477,
+    "team": "Cuyahoga Valley Soccer Academy",
+    "ours": [
+     1,
+     3
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   }
   ]
  },
  {
