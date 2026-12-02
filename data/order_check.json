@@ -10499,8 +10499,8 @@
    135144,
    131577,
    117747,
-   131815,
    135145,
+   131815,
    135146,
    136265,
    113548,
@@ -10520,6 +10520,49 @@
    131417,
    114759,
    136878
+  ]
+ },
+ {
+  "conf": "u11g-4373-41055",
+  "name": "Pre-ECNL Girls Heartland",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 135145,
+    "team": "SLSG Green Academy I Pre-ECNL G2015/16",
+    "ours": [
+     10,
+     18
+    ],
+    "ecnl": [
+     8,
+     12
+    ]
+   },
+   {
+    "id": 113548,
+    "team": "Sporting Iowa Pre-ECNL G2015/16",
+    "ours": [
+     10,
+     6
+    ],
+    "ecnl": [
+     9,
+     6
+    ]
+   },
+   {
+    "id": 131417,
+    "team": "AFA Fillies PRE-ECNL G2015/16",
+    "ours": [
+     9,
+     0
+    ],
+    "ecnl": [
+     8,
+     0
+    ]
+   }
   ]
  },
  {
