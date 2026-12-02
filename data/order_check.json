@@ -19954,6 +19954,30 @@
   "kind": "points",
   "teams": [
    {
+    "id": 59562,
+    "team": "SOLAR SC",
+    "ours": [
+     12,
+     33
+    ],
+    "ecnl": [
+     11,
+     30
+    ]
+   },
+   {
+    "id": 58541,
+    "team": "FC Dallas Youth",
+    "ours": [
+     13,
+     31
+    ],
+    "ecnl": [
+     12,
+     31
+    ]
+   },
+   {
     "id": 59553,
     "team": "Sting Black",
     "ours": [
