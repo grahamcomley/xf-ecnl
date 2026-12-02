@@ -270882,6 +270882,51 @@
     0.186
    ],
    "pick": "H"
+  },
+  "1155702": {
+   "date": "2027-03-13",
+   "home": "West Side Alliance Pre-ECNL G2015/16 White",
+   "away": "Arkansas Comets FC Pre-ECNL G2015/16",
+   "p": [
+    0.295,
+    0.17,
+    0.534
+   ],
+   "pick": "A",
+   "s": [
+    2,
+    3
+   ]
+  },
+  "1155704": {
+   "date": "2027-03-13",
+   "home": "Kansas City Surf Blue Pre-ECNL G2015/16",
+   "away": "FC Tulsa Academy Pre-ECNL G2015/16 II",
+   "p": [
+    0.361,
+    0.22,
+    0.419
+   ],
+   "pick": "A",
+   "s": [
+    1,
+    2
+   ]
+  },
+  "1155703": {
+   "date": "2027-03-14",
+   "home": "West Side Alliance Pre-ECNL G2015/16 White",
+   "away": "Sporting Springfield Pre-ECNL G2015/16",
+   "p": [
+    0.53,
+    0.161,
+    0.309
+   ],
+   "pick": "H",
+   "s": [
+    3,
+    2
+   ]
   }
  },
  "u11g-4372-41908": {
@@ -280027,6 +280072,186 @@
     0.64
    ],
    "pick": "A"
+  },
+  "1155690": {
+   "date": "2027-02-06",
+   "home": "Broken Arrow Soccer Club Pre-ECNL G2014/15",
+   "away": "FC Tulsa Academy Pre-ECNL G2014/15",
+   "p": [
+    0.002,
+    0.006,
+    0.993
+   ],
+   "pick": "A",
+   "s": [
+    0,
+    7
+   ]
+  },
+  "1155691": {
+   "date": "2027-02-06",
+   "home": "Broken Arrow Soccer Club Pre-ECNL G2014/15",
+   "away": "FC Tulsa Academy Pre-ECNL G2014/15 II",
+   "p": [
+    0.196,
+    0.166,
+    0.638
+   ],
+   "pick": "A",
+   "s": [
+    1,
+    2
+   ]
+  },
+  "1155692": {
+   "date": "2027-02-20",
+   "home": "Kansas City Surf Pre-ECNL G2014/15",
+   "away": "Broken Arrow Soccer Club Pre-ECNL G2014/15",
+   "p": [
+    0.389,
+    0.192,
+    0.419
+   ],
+   "pick": "A",
+   "s": [
+    1,
+    2
+   ]
+  },
+  "1155693": {
+   "date": "2027-02-20",
+   "home": "Kansas City Surf Blue Pre-ECNL G2014/15",
+   "away": "Broken Arrow Soccer Club Pre-ECNL G2014/15",
+   "p": [
+    0.948,
+    0.037,
+    0.015
+   ],
+   "pick": "H",
+   "s": [
+    4,
+    0
+   ]
+  },
+  "1155694": {
+   "date": "2027-02-28",
+   "home": "Broken Arrow Soccer Club Pre-ECNL G2014/15",
+   "away": "Sporting Springfield Pre-ECNL G2014/15",
+   "p": [
+    0.123,
+    0.156,
+    0.722
+   ],
+   "pick": "A",
+   "s": [
+    1,
+    2
+   ]
+  },
+  "1155695": {
+   "date": "2027-03-13",
+   "home": "West Side Alliance Pre-ECNL G2014/15 White",
+   "away": "Arkansas Comets FC Pre-ECNL G2014/15",
+   "p": [
+    0.546,
+    0.219,
+    0.235
+   ],
+   "pick": "H",
+   "s": [
+    2,
+    1
+   ]
+  },
+  "1155696": {
+   "date": "2027-03-13",
+   "home": "West Side Alliance Pre-ECNL G2014/15 Navy",
+   "away": "Arkansas Comets FC Pre-ECNL G2014/15",
+   "p": [
+    0.316,
+    0.254,
+    0.43
+   ],
+   "pick": "A",
+   "s": [
+    0,
+    1
+   ]
+  },
+  "1155697": {
+   "date": "2027-03-14",
+   "home": "Broken Arrow Soccer Club Pre-ECNL G2014/15",
+   "away": "Arkansas Comets FC Pre-ECNL G2014/15",
+   "p": [
+    0.066,
+    0.104,
+    0.83
+   ],
+   "pick": "A",
+   "s": [
+    0,
+    3
+   ]
+  },
+  "1155698": {
+   "date": "2027-03-14",
+   "home": "West Side Alliance Pre-ECNL G2014/15 White",
+   "away": "Sporting Springfield Pre-ECNL G2014/15",
+   "p": [
+    0.648,
+    0.195,
+    0.157
+   ],
+   "pick": "H",
+   "s": [
+    2,
+    0
+   ]
+  },
+  "1155699": {
+   "date": "2027-03-14",
+   "home": "West Side Alliance Pre-ECNL G2014/15 Navy",
+   "away": "Sporting Springfield Pre-ECNL G2014/15",
+   "p": [
+    0.413,
+    0.265,
+    0.322
+   ],
+   "pick": "H",
+   "s": [
+    1,
+    0
+   ]
+  },
+  "1155700": {
+   "date": "2027-04-03",
+   "home": "FC Wichita Red Pre-ECNL G2014/15",
+   "away": "Broken Arrow Soccer Club Pre-ECNL G2014/15",
+   "p": [
+    0.994,
+    0.004,
+    0.001
+   ],
+   "pick": "H",
+   "s": [
+    7,
+    0
+   ]
+  },
+  "1155701": {
+   "date": "2027-04-03",
+   "home": "FC Wichita Navy Pre-ECNL G2014/15",
+   "away": "Broken Arrow Soccer Club Pre-ECNL G2014/15",
+   "p": [
+    0.751,
+    0.122,
+    0.127
+   ],
+   "pick": "H",
+   "s": [
+    3,
+    1
+   ]
   }
  },
  "u12g-4372-41906": {
