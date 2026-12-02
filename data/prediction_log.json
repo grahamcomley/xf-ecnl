@@ -34377,7 +34377,23 @@
    "pick": "A"
   }
  },
- "u16b-4357-41697": {},
+ "u16b-4357-41697": {
+  "1155709": {
+   "date": "2026-12-05",
+   "home": "Prince William Courage ECNL RL B2010/11",
+   "away": "Richmond United ECNL RL B2010/11 Blue",
+   "p": [
+    0.158,
+    0.183,
+    0.659
+   ],
+   "pick": "A",
+   "s": [
+    1,
+    2
+   ]
+  }
+ },
  "u16b-4357-41691": {
   "1117201": {
    "date": "2026-11-08",
@@ -34425,6 +34441,36 @@
    ],
    "result": "D",
    "score": "2-2"
+  },
+  "1155706": {
+   "date": "2026-12-05",
+   "home": "VA Reign FC ECNL RL B2010/11",
+   "away": "Arlington Soccer Association ECNL RL B2010/11",
+   "p": [
+    0.493,
+    0.218,
+    0.29
+   ],
+   "pick": "H",
+   "s": [
+    2,
+    1
+   ]
+  },
+  "1155709": {
+   "date": "2026-12-05",
+   "home": "Prince William Courage ECNL RL B2010/11",
+   "away": "Richmond United ECNL RL B2010/11 Blue",
+   "p": [
+    0.158,
+    0.183,
+    0.659
+   ],
+   "pick": "A",
+   "s": [
+    1,
+    2
+   ]
   }
  },
  "u16b-4358-40734": {
@@ -96704,7 +96750,23 @@
    "pick": "H"
   }
  },
- "u17b-4357-41698": {},
+ "u17b-4357-41698": {
+  "1155710": {
+   "date": "2026-12-05",
+   "home": "Villarreal Virginia Academy ECNL RL B2009/10",
+   "away": "Beach FC (VA) ECNL RL B2009/10",
+   "p": [
+    0.703,
+    0.17,
+    0.127
+   ],
+   "pick": "H",
+   "s": [
+    2,
+    0
+   ]
+  }
+ },
  "u17b-4357-41692": {
   "1117273": {
    "date": "2026-11-08",
@@ -96752,6 +96814,36 @@
    ],
    "result": "D",
    "score": "0-0"
+  },
+  "1155707": {
+   "date": "2026-12-05",
+   "home": "VA Reign FC ELITE ECNL RL B2009/10",
+   "away": "Arlington Soccer Association ECNL RL B2009/10",
+   "p": [
+    0.471,
+    0.256,
+    0.273
+   ],
+   "pick": "H",
+   "s": [
+    1,
+    0
+   ]
+  },
+  "1155710": {
+   "date": "2026-12-05",
+   "home": "Villarreal Virginia Academy ECNL RL B2009/10",
+   "away": "Beach FC (VA) ECNL RL B2009/10",
+   "p": [
+    0.703,
+    0.17,
+    0.127
+   ],
+   "pick": "H",
+   "s": [
+    2,
+    0
+   ]
   }
  },
  "u17b-4358-40735": {
@@ -102173,7 +102265,9 @@
     0.15,
     0.149
    ],
-   "pick": "H"
+   "pick": "H",
+   "result": "H",
+   "score": "3-0"
   }
  },
  "u11b-4362-40814": {
@@ -161471,7 +161565,9 @@
     0.151,
     0.752
    ],
-   "pick": "A"
+   "pick": "A",
+   "result": "A",
+   "score": "0-8"
   },
   "1110259": {
    "date": "2026-10-24",
@@ -234499,7 +234595,23 @@
    "pick": "A"
   }
  },
- "u15b-4357-41696": {},
+ "u15b-4357-41696": {
+  "1155708": {
+   "date": "2026-12-05",
+   "home": "Virginia United ECNL RL B2011/12",
+   "away": "Vienna Youth Soccer ECNL RL B2011/12",
+   "p": [
+    0.762,
+    0.14,
+    0.098
+   ],
+   "pick": "H",
+   "s": [
+    2,
+    0
+   ]
+  }
+ },
  "u15b-4357-41690": {
   "1117129": {
    "date": "2026-11-08",
@@ -234547,6 +234659,21 @@
    ],
    "result": "A",
    "score": "1-2"
+  },
+  "1155705": {
+   "date": "2026-12-05",
+   "home": "VA Reign FC ECNL RL B2011/12",
+   "away": "Arlington Soccer Association ECNL RL B2011/12",
+   "p": [
+    0.612,
+    0.182,
+    0.206
+   ],
+   "pick": "H",
+   "s": [
+    2,
+    1
+   ]
   }
  },
  "u15b-4358-40733": {
@@ -268183,7 +268310,38 @@
    "pick": "H"
   }
  },
- "u19b-4357-41699": {},
+ "u19b-4357-41699": {
+  "1155711": {
+   "date": "2026-12-05",
+   "home": "Prince William Courage ECNL RL B2008/09",
+   "away": "Richmond United ECNL RL B2008/09 Blue",
+   "p": [
+    0.29,
+    0.232,
+    0.478
+   ],
+   "pick": "A",
+   "s": [
+    1,
+    2
+   ]
+  },
+  "1155712": {
+   "date": "2026-12-05",
+   "home": "Great Falls Reston Soccer Club ECNL RL B2008/09",
+   "away": "VSA ECNL RL B2008/09",
+   "p": [
+    0.448,
+    0.226,
+    0.326
+   ],
+   "pick": "H",
+   "s": [
+    2,
+    1
+   ]
+  }
+ },
  "u19b-4357-41693": {
   "1117345": {
    "date": "2026-11-08",
@@ -268214,6 +268372,36 @@
    ],
    "result": "H",
    "score": "3-1"
+  },
+  "1155711": {
+   "date": "2026-12-05",
+   "home": "Prince William Courage ECNL RL B2008/09",
+   "away": "Richmond United ECNL RL B2008/09 Blue",
+   "p": [
+    0.29,
+    0.232,
+    0.478
+   ],
+   "pick": "A",
+   "s": [
+    1,
+    2
+   ]
+  },
+  "1155712": {
+   "date": "2026-12-05",
+   "home": "Great Falls Reston Soccer Club ECNL RL B2008/09",
+   "away": "VSA ECNL RL B2008/09",
+   "p": [
+    0.448,
+    0.226,
+    0.326
+   ],
+   "pick": "H",
+   "s": [
+    2,
+    1
+   ]
   }
  },
  "u19b-4358-40736": {
