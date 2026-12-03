@@ -5004,6 +5004,37 @@
   ]
  },
  {
+  "conf": "u15b-4287-41624",
+  "name": "ECNL Boys Southwest",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 133556,
+    "team": "CDA Slammers FC",
+    "ours": [
+     12,
+     19
+    ],
+    "ecnl": [
+     11,
+     16
+    ]
+   },
+   {
+    "id": 94916,
+    "team": "West Coast FC",
+    "ours": [
+     8,
+     6
+    ],
+    "ecnl": [
+     7,
+     6
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u15b-4288-40547",
   "name": "ECNL Boys Texas",
   "ours": [
@@ -7310,9 +7341,9 @@
    132990,
    133637,
    133690,
-   131704,
    133565,
    131019,
+   131704,
    132404,
    134586,
    135616,
@@ -7341,6 +7372,37 @@
    132520,
    66498,
    113076
+  ]
+ },
+ {
+  "conf": "u16b-4354-41631",
+  "name": "ECNL RL Boys Southern Cal",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 82209,
+    "team": "LA Breakers Red",
+    "ours": [
+     8,
+     24
+    ],
+    "ecnl": [
+     7,
+     21
+    ]
+   },
+   {
+    "id": 131704,
+    "team": "Legends FC - Del Mar",
+    "ours": [
+     9,
+     15
+    ],
+    "ecnl": [
+     8,
+     15
+    ]
+   }
   ]
  },
  {
@@ -12058,6 +12120,49 @@
   ]
  },
  {
+  "conf": "u13g-4297-40988",
+  "name": "ECNL RL Girls Florida",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 133359,
+    "team": "Florida Premier FC",
+    "ours": [
+     11,
+     27
+    ],
+    "ecnl": [
+     10,
+     24
+    ]
+   },
+   {
+    "id": 133867,
+    "team": "Fishhawk Premier FC",
+    "ours": [
+     11,
+     22
+    ],
+    "ecnl": [
+     10,
+     19
+    ]
+   },
+   {
+    "id": 132155,
+    "team": "Sporting SA TLH",
+    "ours": [
+     8,
+     5
+    ],
+    "ecnl": [
+     6,
+     5
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u13g-4298-40755",
   "name": "ECNL RL Girls Far West",
   "ours": [
@@ -13499,9 +13604,9 @@
    131938,
    112540,
    132554,
+   130880,
    116313,
    134044,
-   130880,
    134510,
    134115
   ],
@@ -13516,6 +13621,15 @@
    134115,
    112540
   ]
+ },
+ {
+  "conf": "u14g-4303-40780",
+  "name": "ECNL RL Girls Gulf Coast",
+  "kind": "adjusted",
+  "teams": {
+   "112540": 3,
+   "130880": -3
+  }
  },
  {
   "conf": "u14g-4304-40792",
@@ -13999,6 +14113,37 @@
    113060,
    131028,
    133031
+  ]
+ },
+ {
+  "conf": "u14g-4315-41748",
+  "name": "ECNL RL Girls Southern Cal",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 132480,
+    "team": "San Diego Surf ECNL RL S.Cal G2012/13",
+    "ours": [
+     7,
+     10
+    ],
+    "ecnl": [
+     6,
+     7
+    ]
+   },
+   {
+    "id": 113060,
+    "team": "LV Heat Surf ECNL RL SoCal G2012/13",
+    "ours": [
+     8,
+     0
+    ],
+    "ecnl": [
+     7,
+     0
+    ]
+   }
   ]
  },
  {
@@ -16642,9 +16787,9 @@
    111201,
    136911,
    110986,
+   44314,
    87983,
    94954,
-   44314,
    93733,
    82657,
    135719
@@ -16662,6 +16807,37 @@
    82271,
    110986,
    82657
+  ]
+ },
+ {
+  "conf": "u16g-4300-40776",
+  "name": "ECNL RL Girls Golden State",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 110986,
+    "team": "Davis Legacy",
+    "ours": [
+     16,
+     22
+    ],
+    "ecnl": [
+     15,
+     22
+    ]
+   },
+   {
+    "id": 44314,
+    "team": "Pleasanton RAGE",
+    "ours": [
+     16,
+     19
+    ],
+    "ecnl": [
+     15,
+     16
+    ]
+   }
   ]
  },
  {
@@ -16760,6 +16936,37 @@
    132558,
    112535,
    130874
+  ]
+ },
+ {
+  "conf": "u16g-4303-40782",
+  "name": "ECNL RL Girls Gulf Coast",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 130874,
+    "team": "LA Elite SP",
+    "ours": [
+     6,
+     15
+    ],
+    "ecnl": [
+     5,
+     12
+    ]
+   },
+   {
+    "id": 112535,
+    "team": "Alabama FC Huntsville",
+    "ours": [
+     14,
+     0
+    ],
+    "ecnl": [
+     13,
+     0
+    ]
+   }
   ]
  },
  {
@@ -18426,6 +18633,37 @@
   ]
  },
  {
+  "conf": "u17g-4303-40783",
+  "name": "ECNL RL Girls Gulf Coast",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 112532,
+    "team": "Alabama FC Huntsville",
+    "ours": [
+     14,
+     16
+    ],
+    "ecnl": [
+     13,
+     16
+    ]
+   },
+   {
+    "id": 130881,
+    "team": "LA Elite SP",
+    "ours": [
+     6,
+     6
+    ],
+    "ecnl": [
+     5,
+     3
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u17g-4304-40795",
   "name": "ECNL RL Girls Heartland",
   "ours": [
@@ -19855,9 +20093,9 @@
   "conf": "u19g-4272-40610",
   "name": "ECNL Girls Texas",
   "ours": [
-   59562,
    58631,
    58541,
+   59562,
    131277,
    129337,
    59502,
@@ -19890,6 +20128,15 @@
    39582,
    132696
   ]
+ },
+ {
+  "conf": "u19g-4272-40610",
+  "name": "ECNL Girls Texas",
+  "kind": "adjusted",
+  "teams": {
+   "59562": 3,
+   "58541": -3
+  }
  },
  {
   "conf": "u19g-4296-40754",
