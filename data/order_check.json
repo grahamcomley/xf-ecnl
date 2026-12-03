@@ -15246,37 +15246,6 @@
   ]
  },
  {
-  "conf": "u15g-4304-40787",
-  "name": "ECNL RL Girls Heartland",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 134853,
-    "team": "St. Louis Scott Gallagher IL",
-    "ours": [
-     15,
-     36
-    ],
-    "ecnl": [
-     14,
-     35
-    ]
-   },
-   {
-    "id": 134852,
-    "team": "St. Louis Scott Gallagher MO",
-    "ours": [
-     15,
-     31
-    ],
-    "ecnl": [
-     14,
-     30
-    ]
-   }
-  ]
- },
- {
   "conf": "u15g-4305-40799",
   "name": "ECNL RL Girls Mid-America",
   "ours": [
@@ -16799,45 +16768,14 @@
    114749,
    111201,
    136911,
+   44314,
    87983,
    94954,
-   44314,
    93733,
    135719,
    82271,
    110986,
    82657
-  ]
- },
- {
-  "conf": "u16g-4300-40776",
-  "name": "ECNL RL Girls Golden State",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 110986,
-    "team": "Davis Legacy",
-    "ours": [
-     16,
-     22
-    ],
-    "ecnl": [
-     15,
-     22
-    ]
-   },
-   {
-    "id": 44314,
-    "team": "Pleasanton RAGE",
-    "ours": [
-     16,
-     19
-    ],
-    "ecnl": [
-     15,
-     16
-    ]
-   }
   ]
  },
  {
@@ -16939,37 +16877,6 @@
   ]
  },
  {
-  "conf": "u16g-4303-40782",
-  "name": "ECNL RL Girls Gulf Coast",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 130874,
-    "team": "LA Elite SP",
-    "ours": [
-     6,
-     15
-    ],
-    "ecnl": [
-     5,
-     12
-    ]
-   },
-   {
-    "id": 112535,
-    "team": "Alabama FC Huntsville",
-    "ours": [
-     14,
-     0
-    ],
-    "ecnl": [
-     13,
-     0
-    ]
-   }
-  ]
- },
- {
   "conf": "u16g-4304-40794",
   "name": "ECNL RL Girls Heartland",
   "ours": [
@@ -16987,37 +16894,6 @@
    132722,
    137132,
    81716
-  ]
- },
- {
-  "conf": "u16g-4304-40788",
-  "name": "ECNL RL Girls Heartland",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 134857,
-    "team": "St. Louis Scott Gallagher MO",
-    "ours": [
-     15,
-     23
-    ],
-    "ecnl": [
-     14,
-     20
-    ]
-   },
-   {
-    "id": 134856,
-    "team": "St. Louis Scott Gallagher IL",
-    "ours": [
-     15,
-     20
-    ],
-    "ecnl": [
-     14,
-     20
-    ]
-   }
   ]
  },
  {
@@ -18633,37 +18509,6 @@
   ]
  },
  {
-  "conf": "u17g-4303-40783",
-  "name": "ECNL RL Girls Gulf Coast",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 112532,
-    "team": "Alabama FC Huntsville",
-    "ours": [
-     14,
-     16
-    ],
-    "ecnl": [
-     13,
-     16
-    ]
-   },
-   {
-    "id": 130881,
-    "team": "LA Elite SP",
-    "ours": [
-     6,
-     6
-    ],
-    "ecnl": [
-     5,
-     3
-    ]
-   }
-  ]
- },
- {
   "conf": "u17g-4304-40795",
   "name": "ECNL RL Girls Heartland",
   "ours": [
@@ -18701,37 +18546,6 @@
    136110,
    61180,
    59749
-  ]
- },
- {
-  "conf": "u17g-4304-40789",
-  "name": "ECNL RL Girls Heartland",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 134874,
-    "team": "St. Louis Scott Gallagher MO",
-    "ours": [
-     15,
-     32
-    ],
-    "ecnl": [
-     14,
-     32
-    ]
-   },
-   {
-    "id": 134871,
-    "team": "St. Louis Scott Gallagher IL",
-    "ours": [
-     15,
-     31
-    ],
-    "ecnl": [
-     14,
-     28
-    ]
-   }
   ]
  },
  {
@@ -20142,9 +19956,9 @@
    58634
   ],
   "ecnl": [
-   59562,
    58631,
    58541,
+   59562,
    131277,
    129337,
    59502,
@@ -20159,15 +19973,6 @@
    39582,
    132696
   ]
- },
- {
-  "conf": "u19g-4272-40610",
-  "name": "ECNL Girls Texas",
-  "kind": "adjusted",
-  "teams": {
-   "59562": 3,
-   "58541": -3
-  }
  },
  {
   "conf": "u19g-4296-40754",
