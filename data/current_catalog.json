@@ -2429,6 +2429,24 @@
    "gender": null,
    "start": "2027-01-10",
    "end": "2027-01-10"
+  },
+  {
+   "event_id": 4513,
+   "name": "Pre-ECNL Boys STXCL 2027 Spring",
+   "org_id": 22,
+   "org_season_id": 87,
+   "gender": "m",
+   "start": "2027-01-01",
+   "end": "2027-01-31"
+  },
+  {
+   "event_id": 4514,
+   "name": "Pre-ECNL Boys STXCL 2027 Spring",
+   "org_id": 22,
+   "org_season_id": 87,
+   "gender": "m",
+   "start": "2027-01-01",
+   "end": "2027-07-31"
   }
  ]
 }
