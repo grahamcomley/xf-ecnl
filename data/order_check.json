@@ -184,6 +184,64 @@
   ]
  },
  {
+  "conf": "u11b-4331-42116",
+  "name": "Pre-ECNL Boys STXCL",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 128222,
+    "team": "San Antonio FC Pre-ECNL STXCL B2015/16",
+    "ours": [
+     9,
+     7
+    ],
+    "ecnl": [
+     8,
+     6
+    ]
+   }
+  ]
+ },
+ {
+  "conf": "u11b-4331-42118",
+  "name": "Pre-ECNL Boys STXCL",
+  "ours": [
+   133236,
+   133232,
+   131659,
+   132706,
+   131186,
+   132331
+  ],
+  "ecnl": [
+   133236,
+   131659,
+   133232,
+   132706,
+   131186,
+   132331
+  ]
+ },
+ {
+  "conf": "u11b-4331-42118",
+  "name": "Pre-ECNL Boys STXCL",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 131659,
+    "team": "San Antonio City SC Pre-ECNL STXCL B2015/16 Red",
+    "ours": [
+     9,
+     10
+    ],
+    "ecnl": [
+     8,
+     9
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u11b-4331-42122",
   "name": "Pre-ECNL Boys STXCL",
   "ours": [
