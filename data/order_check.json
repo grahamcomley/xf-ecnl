@@ -184,64 +184,6 @@
   ]
  },
  {
-  "conf": "u11b-4331-42116",
-  "name": "Pre-ECNL Boys STXCL",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 128222,
-    "team": "San Antonio FC Pre-ECNL STXCL B2015/16",
-    "ours": [
-     9,
-     7
-    ],
-    "ecnl": [
-     8,
-     6
-    ]
-   }
-  ]
- },
- {
-  "conf": "u11b-4331-42118",
-  "name": "Pre-ECNL Boys STXCL",
-  "ours": [
-   133236,
-   133232,
-   131659,
-   132706,
-   131186,
-   132331
-  ],
-  "ecnl": [
-   133236,
-   131659,
-   133232,
-   132706,
-   131186,
-   132331
-  ]
- },
- {
-  "conf": "u11b-4331-42118",
-  "name": "Pre-ECNL Boys STXCL",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 131659,
-    "team": "San Antonio City SC Pre-ECNL STXCL B2015/16 Red",
-    "ours": [
-     9,
-     10
-    ],
-    "ecnl": [
-     8,
-     9
-    ]
-   }
-  ]
- },
- {
   "conf": "u11b-4331-42122",
   "name": "Pre-ECNL Boys STXCL",
   "ours": [
@@ -395,48 +337,17 @@
    131672,
    132807,
    137089,
-   137306,
    131229,
+   137306,
    134516,
-   131237,
    132396,
+   131237,
    136415,
    128295,
    131947,
    133998,
    136352,
    136353
-  ]
- },
- {
-  "conf": "u11b-4361-41036",
-  "name": "Pre-ECNL Boys Heartland",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 131229,
-    "team": "VSA Rush Pre-ECNL B2015/16",
-    "ours": [
-     6,
-     10
-    ],
-    "ecnl": [
-     5,
-     7
-    ]
-   },
-   {
-    "id": 131237,
-    "team": "Southwest MO Rush Pre-ECNL B2015/16",
-    "ours": [
-     6,
-     3
-    ],
-    "ecnl": [
-     5,
-     3
-    ]
-   }
   ]
  },
  {
@@ -629,15 +540,23 @@
    135623
   ],
   "ecnl": [
-   133700,
    108482,
    133546,
    119666,
    134061,
-   135623,
+   133700,
    107128,
-   133212
+   133212,
+   135623
   ]
+ },
+ {
+  "conf": "u11b-4370-41049",
+  "name": "Pre-ECNL Boys Southern Cal",
+  "kind": "adjusted",
+  "teams": {
+   "133700": -24
+  }
  },
  {
   "conf": "u11b-4370-41047",
@@ -2592,16 +2511,16 @@
    135345
   ],
   "ecnl": [
+   132029,
    131187,
    131291,
    132028,
    112979,
    134676,
    132375,
-   132029,
-   135345,
+   133014,
    132526,
-   133014
+   135345
   ]
  },
  {
@@ -2609,9 +2528,39 @@
   "name": "ECNL RL Boys Carolinas",
   "kind": "adjusted",
   "teams": {
-   "132029": -36,
    "133014": -11
   }
+ },
+ {
+  "conf": "u13b-4345-40611",
+  "name": "ECNL RL Boys Carolinas",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 132029,
+    "team": "NCFC Youth Elite",
+    "ours": [
+     12,
+     36
+    ],
+    "ecnl": [
+     13,
+     37
+    ]
+   },
+   {
+    "id": 132375,
+    "team": "Catawba Valley YSA",
+    "ours": [
+     12,
+     7
+    ],
+    "ecnl": [
+     13,
+     8
+    ]
+   }
+  ]
  },
  {
   "conf": "u13b-4346-41000",
@@ -2760,7 +2709,6 @@
    115945,
    135940,
    111502,
-   132756,
    117406,
    134754,
    131768,
@@ -2768,38 +2716,8 @@
    132776,
    131318,
    111157,
-   133065
-  ]
- },
- {
-  "conf": "u13b-4351-41151",
-  "name": "ECNL RL Boys NorCal",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 127642,
-    "team": "CVFA",
-    "ours": [
-     9,
-     20
-    ],
-    "ecnl": [
-     8,
-     17
-    ]
-   },
-   {
-    "id": 132756,
-    "team": "Turlock Academica Jrs",
-    "ours": [
-     10,
-     8
-    ],
-    "ecnl": [
-     9,
-     8
-    ]
-   }
+   133065,
+   132756
   ]
  },
  {
@@ -4994,44 +4912,13 @@
    69638,
    133556,
    132455,
-   94646,
-   132185,
    94964,
    94916,
    131700,
    131409,
-   130986
-  ]
- },
- {
-  "conf": "u15b-4287-41624",
-  "name": "ECNL Boys Southwest",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 133556,
-    "team": "CDA Slammers FC",
-    "ours": [
-     12,
-     19
-    ],
-    "ecnl": [
-     11,
-     16
-    ]
-   },
-   {
-    "id": 94916,
-    "team": "West Coast FC",
-    "ours": [
-     8,
-     6
-    ],
-    "ecnl": [
-     7,
-     6
-    ]
-   }
+   130986,
+   132185,
+   94646
   ]
  },
  {
@@ -5126,43 +5013,12 @@
    130580,
    133890,
    94415,
-   130404,
    130474,
+   130404,
    81007,
    87825,
    94414,
    136433
-  ]
- },
- {
-  "conf": "u15b-4324-41508",
-  "name": "ECNL RL Boys GLA",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 130580,
-    "team": "Canton Force",
-    "ours": [
-     2,
-     6
-    ],
-    "ecnl": [
-     1,
-     3
-    ]
-   },
-   {
-    "id": 130474,
-    "team": "Cuyahoga Valley Soccer Academy",
-    "ours": [
-     1,
-     0
-    ],
-    "ecnl": [
-     0,
-     0
-    ]
-   }
   ]
  },
  {
@@ -6629,43 +6485,12 @@
    130403,
    83053,
    130579,
-   133889,
    130475,
+   133889,
    81006,
    96296,
    82928,
    136432
-  ]
- },
- {
-  "conf": "u16b-4324-41509",
-  "name": "ECNL RL Boys GLA",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 130475,
-    "team": "Cuyahoga Valley Soccer Academy",
-    "ours": [
-     1,
-     0
-    ],
-    "ecnl": [
-     0,
-     0
-    ]
-   },
-   {
-    "id": 130579,
-    "team": "Canton Force",
-    "ours": [
-     2,
-     3
-    ],
-    "ecnl": [
-     1,
-     0
-    ]
-   }
   ]
  },
  {
@@ -7360,9 +7185,9 @@
    132990,
    133637,
    133690,
-   131704,
    133565,
    131019,
+   131704,
    132404,
    134586,
    135616,
@@ -7372,37 +7197,6 @@
    132520,
    66498,
    113076
-  ]
- },
- {
-  "conf": "u16b-4354-41631",
-  "name": "ECNL RL Boys Southern Cal",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 82209,
-    "team": "LA Breakers Red",
-    "ours": [
-     8,
-     24
-    ],
-    "ecnl": [
-     7,
-     21
-    ]
-   },
-   {
-    "id": 131704,
-    "team": "Legends FC - Del Mar",
-    "ours": [
-     9,
-     15
-    ],
-    "ecnl": [
-     8,
-     15
-    ]
-   }
   ]
  },
  {
@@ -10755,8 +10549,8 @@
    135144,
    131577,
    117747,
-   131815,
    135145,
+   131815,
    135146,
    136265,
    113548,
@@ -10764,49 +10558,6 @@
    131417,
    114759,
    136878
-  ]
- },
- {
-  "conf": "u11g-4373-41055",
-  "name": "Pre-ECNL Girls Heartland",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 135145,
-    "team": "SLSG Green Academy I Pre-ECNL G2015/16",
-    "ours": [
-     10,
-     18
-    ],
-    "ecnl": [
-     8,
-     12
-    ]
-   },
-   {
-    "id": 113548,
-    "team": "Sporting Iowa Pre-ECNL G2015/16",
-    "ours": [
-     10,
-     6
-    ],
-    "ecnl": [
-     9,
-     6
-    ]
-   },
-   {
-    "id": 131417,
-    "team": "AFA Fillies PRE-ECNL G2015/16",
-    "ours": [
-     9,
-     0
-    ],
-    "ecnl": [
-     8,
-     0
-    ]
-   }
   ]
  },
  {
@@ -12117,49 +11868,6 @@
    132715,
    131066,
    113717
-  ]
- },
- {
-  "conf": "u13g-4297-40988",
-  "name": "ECNL RL Girls Florida",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 133359,
-    "team": "Florida Premier FC",
-    "ours": [
-     11,
-     27
-    ],
-    "ecnl": [
-     10,
-     24
-    ]
-   },
-   {
-    "id": 133867,
-    "team": "Fishhawk Premier FC",
-    "ours": [
-     11,
-     22
-    ],
-    "ecnl": [
-     10,
-     19
-    ]
-   },
-   {
-    "id": 132155,
-    "team": "Sporting SA TLH",
-    "ours": [
-     8,
-     5
-    ],
-    "ecnl": [
-     6,
-     5
-    ]
-   }
   ]
  },
  {
@@ -13614,22 +13322,13 @@
    134539,
    131938,
    132554,
+   130880,
    116313,
    134044,
-   130880,
    134510,
    134115,
    112540
   ]
- },
- {
-  "conf": "u14g-4303-40780",
-  "name": "ECNL RL Girls Gulf Coast",
-  "kind": "adjusted",
-  "teams": {
-   "112540": 3,
-   "130880": -3
-  }
  },
  {
   "conf": "u14g-4304-40792",
@@ -14113,37 +13812,6 @@
    113060,
    131028,
    133031
-  ]
- },
- {
-  "conf": "u14g-4315-41748",
-  "name": "ECNL RL Girls Southern Cal",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 132480,
-    "team": "San Diego Surf ECNL RL S.Cal G2012/13",
-    "ours": [
-     7,
-     10
-    ],
-    "ecnl": [
-     6,
-     7
-    ]
-   },
-   {
-    "id": 113060,
-    "team": "LV Heat Surf ECNL RL SoCal G2012/13",
-    "ours": [
-     8,
-     0
-    ],
-    "ecnl": [
-     7,
-     0
-    ]
-   }
   ]
  },
  {
