@@ -2532,37 +2532,6 @@
   }
  },
  {
-  "conf": "u13b-4345-40611",
-  "name": "ECNL RL Boys Carolinas",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 132029,
-    "team": "NCFC Youth Elite",
-    "ours": [
-     12,
-     36
-    ],
-    "ecnl": [
-     13,
-     37
-    ]
-   },
-   {
-    "id": 132375,
-    "team": "Catawba Valley YSA",
-    "ours": [
-     12,
-     7
-    ],
-    "ecnl": [
-     13,
-     8
-    ]
-   }
-  ]
- },
- {
   "conf": "u13b-4346-41000",
   "name": "ECNL RL Boys Florida",
   "ours": [
