@@ -15012,6 +15012,37 @@
   ]
  },
  {
+  "conf": "u15g-4304-40787",
+  "name": "ECNL RL Girls Heartland",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 134853,
+    "team": "St. Louis Scott Gallagher IL",
+    "ours": [
+     15,
+     36
+    ],
+    "ecnl": [
+     14,
+     35
+    ]
+   },
+   {
+    "id": 134852,
+    "team": "St. Louis Scott Gallagher MO",
+    "ours": [
+     15,
+     31
+    ],
+    "ecnl": [
+     14,
+     30
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u15g-4305-40799",
   "name": "ECNL RL Girls Mid-America",
   "ours": [
