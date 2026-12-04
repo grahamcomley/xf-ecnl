@@ -10530,6 +10530,37 @@
   ]
  },
  {
+  "conf": "u11g-4373-41055",
+  "name": "Pre-ECNL Girls Heartland",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 135144,
+    "team": "SLSG Navy Academy I Pre-ECNL G2015/16",
+    "ours": [
+     10,
+     27
+    ],
+    "ecnl": [
+     9,
+     24
+    ]
+   },
+   {
+    "id": 131417,
+    "team": "AFA Fillies PRE-ECNL G2015/16",
+    "ours": [
+     10,
+     0
+    ],
+    "ecnl": [
+     9,
+     0
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u11g-4374-41527",
   "name": "Pre-ECNL Girls Lake Michigan",
   "ours": [
