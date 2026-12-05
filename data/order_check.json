@@ -1500,6 +1500,18 @@
     ]
    },
    {
+    "id": 131282,
+    "team": "RISE SC Pre-ECNL STXCL B2014/15 Sky",
+    "ours": [
+     10,
+     11
+    ],
+    "ecnl": [
+     9,
+     10
+    ]
+   },
+   {
     "id": 87502,
     "team": "AHFC Central Pre-ECNL STXCL B2014/15",
     "ours": [
@@ -1703,6 +1715,18 @@
     "ecnl": [
      9,
      17
+    ]
+   },
+   {
+    "id": 131197,
+    "team": "FC Westlake Pre-ECNL STXCL B2014/15 White",
+    "ours": [
+     9,
+     15
+    ],
+    "ecnl": [
+     8,
+     14
     ]
    },
    {
@@ -12342,6 +12366,37 @@
    131545,
    112807,
    134909
+  ]
+ },
+ {
+  "conf": "u19b-4343-40676",
+  "name": "ECNL RL Boys Mountain",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 132417,
+    "team": "La Roca FC",
+    "ours": [
+     15,
+     18
+    ],
+    "ecnl": [
+     14,
+     15
+    ]
+   },
+   {
+    "id": 134909,
+    "team": "NM Rapids SC",
+    "ours": [
+     1,
+     0
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   }
   ]
  },
  {
