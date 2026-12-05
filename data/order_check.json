@@ -2854,6 +2854,37 @@
   ]
  },
  {
+  "conf": "u13b-4336-40653",
+  "name": "ECNL RL Boys Heartland",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 132543,
+    "team": "Kansas City Surf",
+    "ours": [
+     10,
+     27
+    ],
+    "ecnl": [
+     9,
+     24
+    ]
+   },
+   {
+    "id": 136335,
+    "team": "Union KC Soccer Club Red",
+    "ours": [
+     10,
+     9
+    ],
+    "ecnl": [
+     9,
+     9
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u13b-4336-40647",
   "name": "ECNL RL Boys Heartland",
   "ours": [
