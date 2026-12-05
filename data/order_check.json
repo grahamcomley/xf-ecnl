@@ -1090,9 +1090,9 @@
    90639,
    130163,
    92595,
+   133960,
    134568,
    111917,
-   133960,
    131342,
    90643,
    136718,
@@ -1113,6 +1113,37 @@
    137740,
    131475,
    130163
+  ]
+ },
+ {
+  "conf": "u11b-4385-41168",
+  "name": "Pre-ECNL Boys Northwest",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 133960,
+    "team": "Seattle United Pre",
+    "ours": [
+     8,
+     15
+    ],
+    "ecnl": [
+     7,
+     12
+    ]
+   },
+   {
+    "id": 131475,
+    "team": "Valor Soccer - Pre-ECNL B2015/16",
+    "ours": [
+     9,
+     0
+    ],
+    "ecnl": [
+     8,
+     0
+    ]
+   }
   ]
  },
  {
@@ -2830,6 +2861,37 @@
    136410,
    131674,
    131213
+  ]
+ },
+ {
+  "conf": "u13b-4275-41396",
+  "name": "ECNL Boys Heartland",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 131944,
+    "team": "Missouri Rush",
+    "ours": [
+     11,
+     7
+    ],
+    "ecnl": [
+     10,
+     4
+    ]
+   },
+   {
+    "id": 136140,
+    "team": "Sporting Nebraska FC",
+    "ours": [
+     12,
+     1
+    ],
+    "ecnl": [
+     11,
+     1
+    ]
+   }
   ]
  },
  {
@@ -5108,8 +5170,8 @@
    132805,
    131241,
    132546,
-   136337,
    136408,
+   136337,
    116978,
    116241,
    114055,
@@ -5127,6 +5189,37 @@
    136337,
    116241,
    136338
+  ]
+ },
+ {
+  "conf": "u14b-4336-40654",
+  "name": "ECNL RL Boys Heartland",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 132805,
+    "team": "Toca Fusion Elite",
+    "ours": [
+     10,
+     30
+    ],
+    "ecnl": [
+     9,
+     27
+    ]
+   },
+   {
+    "id": 136337,
+    "team": "Union KC Soccer Club Navy",
+    "ours": [
+     10,
+     15
+    ],
+    "ecnl": [
+     9,
+     15
+    ]
+   }
   ]
  },
  {
@@ -6347,11 +6440,30 @@
   ]
  },
  {
+  "conf": "u15b-4275-40457",
+  "name": "ECNL Boys Heartland",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 136138,
+    "team": "Sporting Nebraska FC",
+    "ours": [
+     11,
+     5
+    ],
+    "ecnl": [
+     10,
+     5
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u15b-4275-40451",
   "name": "ECNL Boys Heartland",
   "ours": [
-   112787,
    114373,
+   112787,
    136339,
    136409,
    82020,
@@ -6364,6 +6476,25 @@
    114373,
    112787,
    136339
+  ]
+ },
+ {
+  "conf": "u15b-4275-40451",
+  "name": "ECNL Boys Heartland",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 114373,
+    "team": "Missouri Rush",
+    "ours": [
+     1,
+     3
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   }
   ]
  },
  {
@@ -7098,16 +7229,16 @@
   "conf": "u15b-4336-40655",
   "name": "ECNL RL Boys Heartland",
   "ours": [
+   132547,
    116240,
    116979,
    82872,
    131242,
-   132547,
    132804,
    136340,
-   136341,
    136406,
-   117048
+   117048,
+   136341
   ],
   "ecnl": [
    136406,
@@ -7130,6 +7261,18 @@
    {
     "id": 116240,
     "team": "Kansas City Athletics",
+    "ours": [
+     1,
+     3
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   },
+   {
+    "id": 132547,
+    "team": "Kansas City Surf",
     "ours": [
      1,
      3
@@ -7169,6 +7312,18 @@
     "ours": [
      1,
      1
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   },
+   {
+    "id": 136341,
+    "team": "Union KC Soccer Club Red",
+    "ours": [
+     1,
+     0
     ],
     "ecnl": [
      0,
@@ -9910,6 +10065,37 @@
   ]
  },
  {
+  "conf": "u16b-4355-40722",
+  "name": "ECNL RL Boys Southeast",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 134180,
+    "team": "NTH NASA",
+    "ours": [
+     19,
+     40
+    ],
+    "ecnl": [
+     18,
+     37
+    ]
+   },
+   {
+    "id": 129035,
+    "team": "South Carolina Surf",
+    "ours": [
+     15,
+     10
+    ],
+    "ecnl": [
+     14,
+     10
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u16b-4356-40746",
   "name": "ECNL RL Boys Texas",
   "ours": [
@@ -10666,13 +10852,13 @@
   "name": "ECNL RL Boys GLA",
   "ours": [
    59528,
+   70141,
+   81035,
    130377,
    131148,
    68980,
    69458,
-   70141,
    71185,
-   81035,
    94774,
    130710
   ],
@@ -10687,6 +10873,37 @@
    94774,
    68980,
    130710
+  ]
+ },
+ {
+  "conf": "u17b-4324-41515",
+  "name": "ECNL RL Boys GLA",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 70141,
+    "team": "Columbus Force",
+    "ours": [
+     1,
+     1
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   },
+   {
+    "id": 81035,
+    "team": "FC Pride Elite",
+    "ours": [
+     1,
+     1
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   }
   ]
  },
  {
@@ -13719,6 +13936,65 @@
   ]
  },
  {
+  "conf": "u11g-4384-41165",
+  "name": "Pre-ECNL Girls Northwest",
+  "ours": [
+   91523,
+   90630,
+   133962,
+   110037,
+   111918,
+   131340,
+   136720,
+   134530,
+   90632,
+   131385
+  ],
+  "ecnl": [
+   91523,
+   90630,
+   133962,
+   110037,
+   111918,
+   131340,
+   134530,
+   90632,
+   136720,
+   131385
+  ]
+ },
+ {
+  "conf": "u11g-4384-41165",
+  "name": "Pre-ECNL Girls Northwest",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 90632,
+    "team": "Eastside FC Pre-ECNL G2015/16 II",
+    "ours": [
+     7,
+     4
+    ],
+    "ecnl": [
+     6,
+     4
+    ]
+   },
+   {
+    "id": 136720,
+    "team": "Seattle United Pre Copa",
+    "ours": [
+     7,
+     6
+    ],
+    "ecnl": [
+     6,
+     3
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u11g-4386-41064",
   "name": "Pre-ECNL Girls Colorado",
   "ours": [
@@ -14335,8 +14611,8 @@
    133346,
    113227,
    113238,
-   114075,
    132003,
+   114075,
    114108,
    133931,
    134093
@@ -14358,6 +14634,18 @@
   "kind": "points",
   "teams": [
    {
+    "id": 113227,
+    "team": "Athletic Club Florida Pre-ECNL G2014/15",
+    "ours": [
+     6,
+     13
+    ],
+    "ecnl": [
+     5,
+     13
+    ]
+   },
+   {
     "id": 113238,
     "team": "Athletic Club Florida Miami Pre-ECNL G2014/15",
     "ours": [
@@ -14367,6 +14655,18 @@
     "ecnl": [
      6,
      12
+    ]
+   },
+   {
+    "id": 132003,
+    "team": "Team Boca Pre-ECNL G2014/15",
+    "ours": [
+     7,
+     13
+    ],
+    "ecnl": [
+     6,
+     10
     ]
    },
    {
@@ -17693,9 +17993,9 @@
    132743,
    97738,
    95036,
+   129433,
    131209,
    133013,
-   129433,
    121231,
    69419
   ],
@@ -17717,6 +18017,37 @@
    129371,
    129433,
    121231
+  ]
+ },
+ {
+  "conf": "u15g-4260-41144",
+  "name": "ECNL RL Girls STXCL",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 131209,
+    "team": "FC Westlake ECNL RL STXCL G2011/12",
+    "ours": [
+     13,
+     9
+    ],
+    "ecnl": [
+     12,
+     9
+    ]
+   },
+   {
+    "id": 129433,
+    "team": "Challenge East ECNL RL STXCL G2011/12",
+    "ours": [
+     13,
+     11
+    ],
+    "ecnl": [
+     12,
+     8
+    ]
+   }
   ]
  },
  {
