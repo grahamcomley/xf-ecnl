@@ -868,11 +868,11 @@
    132105,
    135942,
    136827,
-   132103,
    137382,
+   132103,
    111266,
-   114813,
-   132095
+   132095,
+   114813
   ],
   "ecnl": [
    114814,
@@ -884,6 +884,37 @@
    111266,
    132095,
    114813
+  ]
+ },
+ {
+  "conf": "u11b-4380-41013",
+  "name": "Pre-ECNL Boys Florida",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 132103,
+    "team": "Sporting SA JAX Pre-ECNL 2 B2015/16",
+    "ours": [
+     6,
+     6
+    ],
+    "ecnl": [
+     5,
+     6
+    ]
+   },
+   {
+    "id": 132095,
+    "team": "Sporting SA GNV Pre-ECNL B2015/16",
+    "ours": [
+     6,
+     3
+    ],
+    "ecnl": [
+     5,
+     0
+    ]
+   }
   ]
  },
  {
@@ -2054,8 +2085,8 @@
   "ours": [
    112570,
    114711,
-   114265,
    137414,
+   114265,
    114712,
    134687,
    133326,
@@ -2072,6 +2103,37 @@
    134949,
    137377,
    134687
+  ]
+ },
+ {
+  "conf": "u12b-4380-41579",
+  "name": "Pre-ECNL Boys Florida",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 114265,
+    "team": "Cape Coral SA Pre-ECNL B2014/15",
+    "ours": [
+     7,
+     12
+    ],
+    "ecnl": [
+     6,
+     12
+    ]
+   },
+   {
+    "id": 137414,
+    "team": "Lee County Premier PRE-ECNL B2014/15",
+    "ours": [
+     8,
+     16
+    ],
+    "ecnl": [
+     7,
+     13
+    ]
+   }
   ]
  },
  {
@@ -2801,8 +2863,8 @@
    99191,
    131730,
    125866,
-   104729,
    125796,
+   104729,
    132006
   ],
   "ecnl": [
@@ -2823,6 +2885,68 @@
    109540,
    131240,
    114289
+  ]
+ },
+ {
+  "conf": "u13b-4283-40509",
+  "name": "ECNL Boys Northern Cal",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 99191,
+    "team": "River Islands Surf",
+    "ours": [
+     10,
+     9
+    ],
+    "ecnl": [
+     9,
+     8
+    ]
+   },
+   {
+    "id": 125796,
+    "team": "Santa Clara Sporting",
+    "ours": [
+     9,
+     5
+    ],
+    "ecnl": [
+     8,
+     4
+    ]
+   }
+  ]
+ },
+ {
+  "conf": "u13b-4284-40521",
+  "name": "ECNL Boys Northwest",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 90858,
+    "team": "Eastside FC",
+    "ours": [
+     9,
+     15
+    ],
+    "ecnl": [
+     8,
+     14
+    ]
+   },
+   {
+    "id": 94143,
+    "team": "WA Premier",
+    "ours": [
+     9,
+     13
+    ],
+    "ecnl": [
+     8,
+     12
+    ]
+   }
   ]
  },
  {
@@ -3277,6 +3401,30 @@
     ]
    },
    {
+    "id": 113142,
+    "team": "World Class FC",
+    "ours": [
+     7,
+     16
+    ],
+    "ecnl": [
+     6,
+     13
+    ]
+   },
+   {
+    "id": 91704,
+    "team": "Pipeline SC",
+    "ours": [
+     11,
+     21
+    ],
+    "ecnl": [
+     10,
+     21
+    ]
+   },
+   {
     "id": 135002,
     "team": "Philadelphia Ukrainian Nationals",
     "ours": [
@@ -3393,8 +3541,8 @@
   "name": "ECNL RL Boys Carolinas",
   "ours": [
    132029,
-   131187,
    131291,
+   131187,
    132028,
    132526,
    133014,
@@ -3429,6 +3577,30 @@
   "name": "ECNL RL Boys Carolinas",
   "kind": "points",
   "teams": [
+   {
+    "id": 131187,
+    "team": "Charlotte SA Blue",
+    "ours": [
+     13,
+     31
+    ],
+    "ecnl": [
+     12,
+     31
+    ]
+   },
+   {
+    "id": 131291,
+    "team": "Charlotte SA White",
+    "ours": [
+     13,
+     34
+    ],
+    "ecnl": [
+     12,
+     31
+    ]
+   },
    {
     "id": 134676,
     "team": "Wilmington Hammerheads",
@@ -4754,6 +4926,18 @@
     ]
    },
    {
+    "id": 135480,
+    "team": "Penn Fusion Soccer Academy",
+    "ours": [
+     11,
+     25
+    ],
+    "ecnl": [
+     10,
+     22
+    ]
+   },
+   {
     "id": 92201,
     "team": "Pipeline SC",
     "ours": [
@@ -4763,6 +4947,18 @@
     "ecnl": [
      9,
      16
+    ]
+   },
+   {
+    "id": 134954,
+    "team": "Match Fit Surf",
+    "ours": [
+     13,
+     0
+    ],
+    "ecnl": [
+     12,
+     0
     ]
    }
   ]
@@ -13206,6 +13402,37 @@
   ]
  },
  {
+  "conf": "u12g-4381-41017",
+  "name": "Pre-ECNL Girls Florida",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 113742,
+    "team": "Florida Premier FC PRE-ECNL G2014/15",
+    "ours": [
+     8,
+     21
+    ],
+    "ecnl": [
+     7,
+     18
+    ]
+   },
+   {
+    "id": 113639,
+    "team": "Sporting SA JAX Pre-ECNL G2014/15",
+    "ours": [
+     7,
+     13
+    ],
+    "ecnl": [
+     6,
+     13
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u12g-4384-41166",
   "name": "Pre-ECNL Girls Northwest",
   "ours": [
@@ -13746,6 +13973,37 @@
    134720,
    88815,
    115590
+  ]
+ },
+ {
+  "conf": "u13g-4299-40761",
+  "name": "ECNL RL Girls Frontier",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 136387,
+    "team": "FC Wichita Red",
+    "ours": [
+     13,
+     39
+    ],
+    "ecnl": [
+     12,
+     36
+    ]
+   },
+   {
+    "id": 115590,
+    "team": "OK Energy FC Frontier",
+    "ours": [
+     14,
+     18
+    ],
+    "ecnl": [
+     13,
+     18
+    ]
+   }
   ]
  },
  {
