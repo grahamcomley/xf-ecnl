@@ -8401,6 +8401,30 @@
      11,
      19
     ]
+   },
+   {
+    "id": 134711,
+    "team": "Arkansas Comets FC",
+    "ours": [
+     18,
+     11
+    ],
+    "ecnl": [
+     17,
+     11
+    ]
+   },
+   {
+    "id": 97465,
+    "team": "Kernow Storm FC",
+    "ours": [
+     14,
+     3
+    ],
+    "ecnl": [
+     13,
+     0
+    ]
    }
   ]
  },
