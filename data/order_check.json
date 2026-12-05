@@ -12948,6 +12948,37 @@
   ]
  },
  {
+  "conf": "u14g-4264-41607",
+  "name": "ECNL Girls Midwest",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 134178,
+    "team": "Michigan Hawks",
+    "ours": [
+     10,
+     28
+    ],
+    "ecnl": [
+     9,
+     25
+    ]
+   },
+   {
+    "id": 115103,
+    "team": "Nationals SC",
+    "ours": [
+     10,
+     17
+    ],
+    "ecnl": [
+     9,
+     17
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u14g-4265-40564",
   "name": "ECNL Girls New England",
   "ours": [
