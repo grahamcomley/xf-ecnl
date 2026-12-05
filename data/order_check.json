@@ -14637,12 +14637,12 @@
   "ours": [
    130711,
    70140,
+   94773,
    59530,
    130376,
    131146,
-   61244,
    69459,
-   94773,
+   61244,
    81038,
    71184
   ],
@@ -14691,6 +14691,30 @@
    {
     "id": 81038,
     "team": "FC Pride Elite",
+    "ours": [
+     1,
+     0
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   },
+   {
+    "id": 94773,
+    "team": "Ohio Galaxies FC",
+    "ours": [
+     1,
+     3
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   },
+   {
+    "id": 61244,
+    "team": "Ohio Premier",
     "ours": [
      1,
      0
@@ -15172,6 +15196,65 @@
   ]
  },
  {
+  "conf": "u19b-4346-41011",
+  "name": "ECNL RL Boys Florida",
+  "ours": [
+   132916,
+   113728,
+   133919,
+   50555,
+   134347,
+   80299,
+   94041,
+   70410,
+   59545,
+   48701
+  ],
+  "ecnl": [
+   132916,
+   113728,
+   133919,
+   50555,
+   80299,
+   94041,
+   134347,
+   59545,
+   70410,
+   48701
+  ]
+ },
+ {
+  "conf": "u19b-4346-41011",
+  "name": "ECNL RL Boys Florida",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 134347,
+    "team": "AC Florida Tropical",
+    "ours": [
+     8,
+     10
+    ],
+    "ecnl": [
+     7,
+     7
+    ]
+   },
+   {
+    "id": 59545,
+    "team": "Athletic Club Florida",
+    "ours": [
+     6,
+     4
+    ],
+    "ecnl": [
+     5,
+     4
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u19b-4346-41005",
   "name": "ECNL RL Boys Florida",
   "ours": [
@@ -15616,6 +15699,37 @@
    80328,
    57747,
    69593
+  ]
+ },
+ {
+  "conf": "u19b-4356-40748",
+  "name": "ECNL RL Boys Texas",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 80328,
+    "team": "HTX S",
+    "ours": [
+     13,
+     28
+    ],
+    "ecnl": [
+     12,
+     25
+    ]
+   },
+   {
+    "id": 131650,
+    "team": "San Antonio City SC",
+    "ours": [
+     11,
+     4
+    ],
+    "ecnl": [
+     10,
+     4
+    ]
+   }
   ]
  },
  {
@@ -16272,37 +16386,6 @@
    133130,
    130069,
    133493
-  ]
- },
- {
-  "conf": "u11g-4384-41165",
-  "name": "Pre-ECNL Girls Northwest",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 110037,
-    "team": "XF Pre-ECNL G2015/16 2",
-    "ours": [
-     8,
-     15
-    ],
-    "ecnl": [
-     7,
-     12
-    ]
-   },
-   {
-    "id": 131385,
-    "team": "Snohomish United Pre-ECNL G2015/16",
-    "ours": [
-     7,
-     0
-    ],
-    "ecnl": [
-     6,
-     0
-    ]
-   }
   ]
  },
  {
@@ -17606,6 +17689,61 @@
     "ecnl": [
      6,
      0
+    ]
+   }
+  ]
+ },
+ {
+  "conf": "u13g-4297-40994",
+  "name": "ECNL RL Girls Florida",
+  "ours": [
+   134076,
+   113237,
+   133345,
+   132225,
+   113521,
+   131115,
+   112572,
+   114103
+  ],
+  "ecnl": [
+   113237,
+   134076,
+   133345,
+   132225,
+   113521,
+   131115,
+   112572,
+   114103
+  ]
+ },
+ {
+  "conf": "u13g-4297-40994",
+  "name": "ECNL RL Girls Florida",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 113237,
+    "team": "Athletic Club Florida Miami",
+    "ours": [
+     8,
+     22
+    ],
+    "ecnl": [
+     7,
+     21
+    ]
+   },
+   {
+    "id": 131115,
+    "team": "Team Boca",
+    "ours": [
+     9,
+     8
+    ],
+    "ecnl": [
+     8,
+     7
     ]
    }
   ]
