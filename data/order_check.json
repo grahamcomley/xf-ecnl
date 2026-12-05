@@ -5001,8 +5001,8 @@
   "name": "ECNL RL Boys GLA",
   "ours": [
    130580,
-   133890,
    136433,
+   133890,
    81007,
    87825,
    94414,
@@ -5020,6 +5020,37 @@
    87825,
    94414,
    136433
+  ]
+ },
+ {
+  "conf": "u15b-4324-41508",
+  "name": "ECNL RL Boys GLA",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 133890,
+    "team": "Liverpool FC-IA Michigan Central",
+    "ours": [
+     2,
+     3
+    ],
+    "ecnl": [
+     1,
+     3
+    ]
+   },
+   {
+    "id": 136433,
+    "team": "T3FC West",
+    "ours": [
+     1,
+     3
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   }
   ]
  },
  {
@@ -10781,6 +10812,37 @@
    133348,
    134100,
    114074
+  ]
+ },
+ {
+  "conf": "u11g-4381-41018",
+  "name": "Pre-ECNL Girls Florida",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 113239,
+    "team": "Athletic Club Florida Miami Pre-ECNL G2015/16",
+    "ours": [
+     8,
+     11
+    ],
+    "ecnl": [
+     7,
+     8
+    ]
+   },
+   {
+    "id": 134100,
+    "team": "ACF Sunrise Pre-ECNL G2015/16",
+    "ours": [
+     8,
+     1
+    ],
+    "ecnl": [
+     7,
+     1
+    ]
+   }
   ]
  },
  {
