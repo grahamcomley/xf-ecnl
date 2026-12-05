@@ -3037,63 +3037,6 @@
   ]
  },
  {
-  "conf": "u13b-4284-40521",
-  "name": "ECNL Boys Northwest",
-  "ours": [
-   104617,
-   99133,
-   90858,
-   101929,
-   94143,
-   92623,
-   135009,
-   111548,
-   131399
-  ],
-  "ecnl": [
-   104617,
-   99133,
-   90858,
-   101929,
-   94143,
-   92623,
-   111548,
-   135009,
-   131399
-  ]
- },
- {
-  "conf": "u13b-4284-40521",
-  "name": "ECNL Boys Northwest",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 135009,
-    "team": "3RSC",
-    "ours": [
-     9,
-     8
-    ],
-    "ecnl": [
-     8,
-     5
-    ]
-   },
-   {
-    "id": 131399,
-    "team": "Snohomish United",
-    "ours": [
-     10,
-     3
-    ],
-    "ecnl": [
-     9,
-     3
-    ]
-   }
-  ]
- },
- {
   "conf": "u13b-4286-40533",
   "name": "ECNL Boys Southeast",
   "ours": [
@@ -4682,6 +4625,37 @@
    96070,
    115484,
    96283
+  ]
+ },
+ {
+  "conf": "u14b-4273-40438",
+  "name": "ECNL Boys Far West",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 97348,
+    "team": "Idaho Rush",
+    "ours": [
+     12,
+     14
+    ],
+    "ecnl": [
+     11,
+     11
+    ]
+   },
+   {
+    "id": 115484,
+    "team": "Boise Timbers",
+    "ours": [
+     12,
+     3
+    ],
+    "ecnl": [
+     11,
+     3
+    ]
+   }
   ]
  },
  {
@@ -9823,9 +9797,9 @@
    117049,
    116980,
    132548,
-   131284,
    132688,
    136343,
+   131284,
    136404,
    136344,
    82868,
@@ -9903,6 +9877,30 @@
     "ours": [
      1,
      3
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   },
+   {
+    "id": 132688,
+    "team": "Toca Fusion Elite",
+    "ours": [
+     1,
+     1
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   },
+   {
+    "id": 136343,
+    "team": "Union KC Soccer Club Navy",
+    "ours": [
+     1,
+     1
     ],
     "ecnl": [
      0,
@@ -11937,8 +11935,8 @@
    130377,
    131148,
    69458,
-   71185,
-   130710
+   130710,
+   71185
   ],
   "ecnl": [
    59528,
@@ -11958,6 +11956,30 @@
   "name": "ECNL RL Boys GLA",
   "kind": "points",
   "teams": [
+   {
+    "id": 59528,
+    "team": "Louisville City Academy",
+    "ours": [
+     2,
+     6
+    ],
+    "ecnl": [
+     1,
+     3
+    ]
+   },
+   {
+    "id": 71185,
+    "team": "Cincinnati Elite FC",
+    "ours": [
+     1,
+     0
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   },
    {
     "id": 70141,
     "team": "Columbus Force",
@@ -13238,6 +13260,25 @@
   }
  },
  {
+  "conf": "u17b-4357-41698",
+  "name": "ECNL RL Boys Virginia",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 47979,
+    "team": "Villarreal Virginia Academy",
+    "ours": [
+     9,
+     27
+    ],
+    "ecnl": [
+     8,
+     24
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u17b-4357-41692",
   "name": "ECNL RL Boys Virginia",
   "ours": [
@@ -13278,6 +13319,18 @@
     "ecnl": [
      8,
      22
+    ]
+   },
+   {
+    "id": 135534,
+    "team": "Beach FC (VA)",
+    "ours": [
+     10,
+     20
+    ],
+    "ecnl": [
+     9,
+     20
     ]
    },
    {
@@ -13536,6 +13589,18 @@
      10,
      20
     ]
+   },
+   {
+    "id": 136135,
+    "team": "Sporting Nebraska FC",
+    "ours": [
+     11,
+     18
+    ],
+    "ecnl": [
+     10,
+     15
+    ]
    }
   ]
  },
@@ -13543,12 +13608,12 @@
   "conf": "u19b-4275-40454",
   "name": "ECNL Boys Heartland",
   "ours": [
-   114370,
    136348,
    136400,
    67849,
    81346,
-   116973
+   116973,
+   114370
   ],
   "ecnl": [
    136400,
@@ -13564,6 +13629,18 @@
   "name": "ECNL Boys Heartland",
   "kind": "points",
   "teams": [
+   {
+    "id": 114370,
+    "team": "Missouri Rush",
+    "ours": [
+     1,
+     0
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   },
    {
     "id": 116973,
     "team": "St. Louis Stars SC",
@@ -14020,11 +14097,11 @@
   "ours": [
    116983,
    132551,
+   132553,
+   136349,
    116237,
    117051,
    131293,
-   132553,
-   136349,
    136401,
    136350,
    82869
@@ -14040,6 +14117,37 @@
    131293,
    132553,
    136349
+  ]
+ },
+ {
+  "conf": "u19b-4336-40658",
+  "name": "ECNL RL Boys Heartland",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 132553,
+    "team": "Toca Fusion Elite",
+    "ours": [
+     1,
+     1
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   },
+   {
+    "id": 136349,
+    "team": "Union KC Soccer Club Navy",
+    "ours": [
+     1,
+     1
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   }
   ]
  },
  {
