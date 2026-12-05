@@ -1362,7 +1362,7 @@
     "team": "RISE SC Pre-ECNL STXCL B2014/15 Volt",
     "ours": [
      10,
-     12
+     15
     ],
     "ecnl": [
      9,
@@ -1541,26 +1541,6 @@
  {
   "conf": "u12b-4331-42117",
   "name": "Pre-ECNL Boys STXCL",
-  "ours": [
-   133221,
-   133222,
-   131196,
-   131661,
-   132709,
-   132663
-  ],
-  "ecnl": [
-   133221,
-   133222,
-   131196,
-   132709,
-   131661,
-   132663
-  ]
- },
- {
-  "conf": "u12b-4331-42117",
-  "name": "Pre-ECNL Boys STXCL",
   "kind": "points",
   "teams": [
    {
@@ -1616,7 +1596,7 @@
     "team": "San Antonio City SC Pre-ECNL STXCL B2014/15 Gold",
     "ours": [
      10,
-     14
+     11
     ],
     "ecnl": [
      9,
@@ -2229,6 +2209,25 @@
   ]
  },
  {
+  "conf": "u12b-4370-41050",
+  "name": "Pre-ECNL Boys Southern Cal",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 134447,
+    "team": "Eagles SC Eagles SC Pre-ECNL B2014/15 White II",
+    "ours": [
+     10,
+     11
+    ],
+    "ecnl": [
+     9,
+     10
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u12b-4370-41052",
   "name": "Pre-ECNL Boys Southern Cal",
   "ours": [
@@ -2237,8 +2236,8 @@
    132231,
    135286,
    135289,
-   79155,
    133125,
+   79155,
    133589,
    131521
   ],
@@ -2252,6 +2251,25 @@
    131521,
    135289,
    133589
+  ]
+ },
+ {
+  "conf": "u12b-4370-41052",
+  "name": "Pre-ECNL Boys Southern Cal",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 79155,
+    "team": "LA Breakers Pre-ECNL B2014/15 Red II",
+    "ours": [
+     8,
+     9
+    ],
+    "ecnl": [
+     7,
+     8
+    ]
+   }
   ]
  },
  {
@@ -3279,14 +3297,14 @@
   "name": "ECNL RL Boys Heartland",
   "ours": [
    132543,
-   131239,
    132705,
+   131239,
    131360,
    131945,
    136411,
    136335,
-   136333,
    117047,
+   136333,
    133985
   ],
   "ecnl": [
@@ -3320,6 +3338,18 @@
     ]
    },
    {
+    "id": 132705,
+    "team": "Toca Fusion Elite",
+    "ours": [
+     10,
+     24
+    ],
+    "ecnl": [
+     9,
+     21
+    ]
+   },
+   {
     "id": 136335,
     "team": "Union KC Soccer Club Red",
     "ours": [
@@ -3329,6 +3359,18 @@
     "ecnl": [
      9,
      9
+    ]
+   },
+   {
+    "id": 136333,
+    "team": "Union KC Soccer Club Navy",
+    "ours": [
+     10,
+     6
+    ],
+    "ecnl": [
+     9,
+     6
     ]
    }
   ]
@@ -3462,9 +3504,9 @@
   "ours": [
    114951,
    133947,
-   111796,
    134451,
    133731,
+   111796,
    136445,
    133339,
    117925,
@@ -3484,6 +3526,37 @@
    134086,
    134451,
    134228
+  ]
+ },
+ {
+  "conf": "u13b-4341-42027",
+  "name": "ECNL RL Boys Northeast",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 133947,
+    "team": "Western United Pioneers FC",
+    "ours": [
+     9,
+     24
+    ],
+    "ecnl": [
+     8,
+     21
+    ]
+   },
+   {
+    "id": 111796,
+    "team": "Brentwood SC",
+    "ours": [
+     12,
+     22
+    ],
+    "ecnl": [
+     11,
+     22
+    ]
+   }
   ]
  },
  {
@@ -3899,6 +3972,37 @@
    107345,
    75537,
    135728
+  ]
+ },
+ {
+  "conf": "u13b-4347-40629",
+  "name": "ECNL RL Boys Frontier",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 134709,
+    "team": "Arkansas Comets FC",
+    "ours": [
+     17,
+     13
+    ],
+    "ecnl": [
+     16,
+     10
+    ]
+   },
+   {
+    "id": 135753,
+    "team": "Kernow Storm FC",
+    "ours": [
+     15,
+     0
+    ],
+    "ecnl": [
+     14,
+     0
+    ]
+   }
   ]
  },
  {
@@ -5453,6 +5557,30 @@
     "ecnl": [
      12,
      16
+    ]
+   },
+   {
+    "id": 134677,
+    "team": "Wilmington Hammerheads",
+    "ours": [
+     13,
+     15
+    ],
+    "ecnl": [
+     12,
+     12
+    ]
+   },
+   {
+    "id": 135346,
+    "team": "Villarreal Force Academy",
+    "ours": [
+     11,
+     1
+    ],
+    "ecnl": [
+     10,
+     1
     ]
    }
   ]
@@ -16238,10 +16366,10 @@
    112345,
    131303,
    132376,
+   134664,
    131165,
    112346,
    132053,
-   134664,
    95058,
    129055
   ],
@@ -16262,6 +16390,30 @@
   "name": "ECNL RL Girls Carolinas",
   "kind": "points",
   "teams": [
+   {
+    "id": 131165,
+    "team": "Charlotte SA Blue",
+    "ours": [
+     8,
+     9
+    ],
+    "ecnl": [
+     7,
+     9
+    ]
+   },
+   {
+    "id": 134664,
+    "team": "Wilmington Hammerheads",
+    "ours": [
+     7,
+     8
+    ],
+    "ecnl": [
+     6,
+     5
+    ]
+   },
    {
     "id": 132053,
     "team": "Catawba Valley YSA",
@@ -17869,6 +18021,37 @@
    132060,
    134665,
    94851
+  ]
+ },
+ {
+  "conf": "u15g-4296-40751",
+  "name": "ECNL RL Girls Carolinas",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 131166,
+    "team": "Charlotte SA Blue",
+    "ours": [
+     9,
+     25
+    ],
+    "ecnl": [
+     8,
+     22
+    ]
+   },
+   {
+    "id": 134665,
+    "team": "Wilmington Hammerheads",
+    "ours": [
+     8,
+     0
+    ],
+    "ecnl": [
+     7,
+     0
+    ]
+   }
   ]
  },
  {
