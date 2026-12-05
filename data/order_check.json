@@ -5069,6 +5069,37 @@
   ]
  },
  {
+  "conf": "u14b-4275-41397",
+  "name": "ECNL Boys Heartland",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 114374,
+    "team": "Missouri Rush",
+    "ours": [
+     11,
+     20
+    ],
+    "ecnl": [
+     10,
+     17
+    ]
+   },
+   {
+    "id": 136139,
+    "team": "Sporting Nebraska FC",
+    "ours": [
+     12,
+     1
+    ],
+    "ecnl": [
+     11,
+     1
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u14b-4277-40462",
   "name": "ECNL Boys Mid-Atlantic",
   "kind": "points",
@@ -7798,14 +7829,14 @@
   "name": "ECNL RL Boys Heartland",
   "ours": [
    132547,
+   132804,
    116240,
    116979,
    82872,
    131242,
-   132804,
-   136340,
    136406,
    117048,
+   136340,
    136341
   ],
   "ecnl": [
@@ -7880,6 +7911,30 @@
     "ours": [
      1,
      1
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   },
+   {
+    "id": 132804,
+    "team": "Toca Fusion Elite",
+    "ours": [
+     1,
+     3
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   },
+   {
+    "id": 136340,
+    "team": "Union KC Soccer Club Navy",
+    "ours": [
+     1,
+     0
     ],
     "ecnl": [
      0,
@@ -21929,6 +21984,30 @@
   "name": "ECNL RL Girls Carolinas",
   "kind": "points",
   "teams": [
+   {
+    "id": 131168,
+    "team": "Charlotte SA Blue",
+    "ours": [
+     9,
+     24
+    ],
+    "ecnl": [
+     8,
+     21
+    ]
+   },
+   {
+    "id": 134666,
+    "team": "Wilmington Hammerheads",
+    "ours": [
+     8,
+     3
+    ],
+    "ecnl": [
+     7,
+     3
+    ]
+   },
    {
     "id": 132348,
     "team": "Catawba Valley YSA",
