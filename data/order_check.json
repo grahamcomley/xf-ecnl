@@ -5375,6 +5375,30 @@
     ]
    },
    {
+    "id": 134271,
+    "team": "Potomac Soccer Association",
+    "ours": [
+     11,
+     20
+    ],
+    "ecnl": [
+     10,
+     17
+    ]
+   },
+   {
+    "id": 131790,
+    "team": "PDA",
+    "ours": [
+     12,
+     9
+    ],
+    "ecnl": [
+     11,
+     9
+    ]
+   },
+   {
     "id": 134954,
     "team": "Match Fit Surf",
     "ours": [
@@ -14818,8 +14842,8 @@
    132374,
    132025,
    112977,
-   129056,
    132334,
+   129056,
    134663
   ],
   "ecnl": [
@@ -14849,6 +14873,30 @@
     "ecnl": [
      7,
      18
+    ]
+   },
+   {
+    "id": 129056,
+    "team": "South Carolina Surf",
+    "ours": [
+     7,
+     1
+    ],
+    "ecnl": [
+     6,
+     1
+    ]
+   },
+   {
+    "id": 132334,
+    "team": "Catawba Valley YSA",
+    "ours": [
+     8,
+     3
+    ],
+    "ecnl": [
+     7,
+     0
     ]
    },
    {
@@ -18038,6 +18086,30 @@
     "ecnl": [
      8,
      22
+    ]
+   },
+   {
+    "id": 129054,
+    "team": "South Carolina Surf",
+    "ours": [
+     8,
+     6
+    ],
+    "ecnl": [
+     7,
+     3
+    ]
+   },
+   {
+    "id": 132060,
+    "team": "Catawba Valley YSA",
+    "ours": [
+     7,
+     1
+    ],
+    "ecnl": [
+     6,
+     1
     ]
    },
    {
