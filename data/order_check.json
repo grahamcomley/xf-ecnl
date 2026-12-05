@@ -3920,14 +3920,6 @@
  {
   "conf": "u13b-4345-40611",
   "name": "ECNL RL Boys Carolinas",
-  "kind": "adjusted",
-  "teams": {
-   "133014": -11
-  }
- },
- {
-  "conf": "u13b-4345-40611",
-  "name": "ECNL RL Boys Carolinas",
   "kind": "points",
   "teams": [
    {
@@ -3955,6 +3947,18 @@
     ]
    },
    {
+    "id": 132028,
+    "team": "NCFC Youth Premier",
+    "ours": [
+     11,
+     25
+    ],
+    "ecnl": [
+     10,
+     22
+    ]
+   },
+   {
     "id": 134676,
     "team": "Wilmington Hammerheads",
     "ours": [
@@ -3964,6 +3968,18 @@
     "ecnl": [
      12,
      8
+    ]
+   },
+   {
+    "id": 133014,
+    "team": "Jacksonville Hammerheads FC",
+    "ours": [
+     12,
+     11
+    ],
+    "ecnl": [
+     11,
+     0
     ]
    },
    {
@@ -4855,14 +4871,33 @@
   ]
  },
  {
+  "conf": "u14b-4280-40486",
+  "name": "ECNL Boys Mountain",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 98264,
+    "team": "El Paso Locomotive",
+    "ours": [
+     1,
+     0
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u14b-4280-40480",
   "name": "ECNL Boys Mountain",
   "ours": [
    133047,
    133169,
    132858,
-   134421,
    99090,
+   134421,
    112022
   ],
   "ecnl": [
@@ -4872,6 +4907,25 @@
    99090,
    133047,
    112022
+  ]
+ },
+ {
+  "conf": "u14b-4280-40480",
+  "name": "ECNL Boys Mountain",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 99090,
+    "team": "Avalanche",
+    "ours": [
+     9,
+     12
+    ],
+    "ecnl": [
+     8,
+     9
+    ]
+   }
   ]
  },
  {
@@ -9623,15 +9677,34 @@
   ]
  },
  {
+  "conf": "u16b-4341-40704",
+  "name": "ECNL RL Boys Northeast",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 133333,
+    "team": "WNY Flash Binghamton",
+    "ours": [
+     1,
+     3
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u16b-4341-40698",
   "name": "ECNL RL Boys Northeast",
   "ours": [
    111792,
    114954,
    134215,
-   136448,
    137891,
-   96586
+   96586,
+   136448
   ],
   "ecnl": [
    111792,
@@ -9640,6 +9713,25 @@
    134215,
    136448,
    114954
+  ]
+ },
+ {
+  "conf": "u16b-4341-40698",
+  "name": "ECNL RL Boys Northeast",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 136448,
+    "team": "PSA North",
+    "ours": [
+     1,
+     0
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   }
   ]
  },
  {
@@ -11415,6 +11507,37 @@
   ]
  },
  {
+  "conf": "u17b-4343-40675",
+  "name": "ECNL RL Boys Mountain",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 113620,
+    "team": "Utah Avalanche",
+    "ours": [
+     15,
+     38
+    ],
+    "ecnl": [
+     14,
+     35
+    ]
+   },
+   {
+    "id": 116014,
+    "team": "El Paso Locomotive",
+    "ours": [
+     3,
+     0
+    ],
+    "ecnl": [
+     2,
+     0
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u17b-4345-40615",
   "name": "ECNL RL Boys Carolinas",
   "ours": [
@@ -12642,16 +12765,16 @@
   "conf": "u19b-4336-40658",
   "name": "ECNL RL Boys Heartland",
   "ours": [
+   132551,
    116237,
    116983,
    117051,
    131293,
-   132551,
    132553,
    136349,
-   136350,
    136401,
-   82869
+   82869,
+   136350
   ],
   "ecnl": [
    136401,
@@ -12664,6 +12787,37 @@
    132553,
    136349,
    136350
+  ]
+ },
+ {
+  "conf": "u19b-4336-40658",
+  "name": "ECNL RL Boys Heartland",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 132551,
+    "team": "Kansas City Surf",
+    "ours": [
+     1,
+     3
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   },
+   {
+    "id": 136350,
+    "team": "Union KC Soccer Club Red",
+    "ours": [
+     1,
+     0
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   }
   ]
  },
  {
@@ -24917,6 +25071,37 @@
    81272,
    68999,
    131269
+  ]
+ },
+ {
+  "conf": "u19g-4317-41393",
+  "name": "ECNL RL Girls Texas",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 48676,
+    "team": "Sting Royal",
+    "ours": [
+     11,
+     19
+    ],
+    "ecnl": [
+     10,
+     16
+    ]
+   },
+   {
+    "id": 81272,
+    "team": "DKSC",
+    "ours": [
+     11,
+     0
+    ],
+    "ecnl": [
+     10,
+     0
+    ]
+   }
   ]
  },
  {
