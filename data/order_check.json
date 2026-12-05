@@ -20197,6 +20197,37 @@
   ]
  },
  {
+  "conf": "u19g-4296-40754",
+  "name": "ECNL RL Girls Carolinas",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 129051,
+    "team": "South Carolina Surf",
+    "ours": [
+     8,
+     5
+    ],
+    "ecnl": [
+     7,
+     4
+    ]
+   },
+   {
+    "id": 132335,
+    "team": "Catawba Valley YSA",
+    "ours": [
+     9,
+     4
+    ],
+    "ecnl": [
+     8,
+     3
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u19g-4297-40999",
   "name": "ECNL RL Girls Florida",
   "ours": [
