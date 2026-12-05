@@ -1118,6 +1118,81 @@
   ]
  },
  {
+  "conf": "u12b-4331-42129",
+  "name": "Pre-ECNL Boys STXCL",
+  "ours": [
+   133747,
+   128327,
+   127569,
+   131278,
+   129398,
+   129645
+  ],
+  "ecnl": [
+   128327,
+   133747,
+   127569,
+   131278,
+   129398,
+   129645
+  ]
+ },
+ {
+  "conf": "u12b-4331-42129",
+  "name": "Pre-ECNL Boys STXCL",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 128327,
+    "team": "SG1 Pre-ECNL STXCL B2014/15",
+    "ours": [
+     10,
+     21
+    ],
+    "ecnl": [
+     9,
+     20
+    ]
+   },
+   {
+    "id": 133747,
+    "team": "HTX N Pre-ECNL STXCL B2014/15 I",
+    "ours": [
+     10,
+     23
+    ],
+    "ecnl": [
+     9,
+     20
+    ]
+   },
+   {
+    "id": 127569,
+    "team": "AHFC Pre-ECNL STXCL B2014/15",
+    "ours": [
+     10,
+     16
+    ],
+    "ecnl": [
+     9,
+     13
+    ]
+   },
+   {
+    "id": 129398,
+    "team": "Challenge United East Pre-ECNL STXCL B2014/15",
+    "ours": [
+     10,
+     8
+    ],
+    "ecnl": [
+     9,
+     8
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u12b-4331-42132",
   "name": "Pre-ECNL Boys STXCL",
   "ours": [
@@ -1208,6 +1283,81 @@
     "ecnl": [
      0,
      0
+    ]
+   }
+  ]
+ },
+ {
+  "conf": "u12b-4331-42117",
+  "name": "Pre-ECNL Boys STXCL",
+  "ours": [
+   133221,
+   133222,
+   131196,
+   131661,
+   132709,
+   132663
+  ],
+  "ecnl": [
+   133221,
+   133222,
+   131196,
+   132709,
+   131661,
+   132663
+  ]
+ },
+ {
+  "conf": "u12b-4331-42117",
+  "name": "Pre-ECNL Boys STXCL",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 133222,
+    "team": "Lonestar ATX NE Pre-ECNL STXCL B2014/15 Red B",
+    "ours": [
+     10,
+     22
+    ],
+    "ecnl": [
+     9,
+     21
+    ]
+   },
+   {
+    "id": 131196,
+    "team": "FC Westlake Pre-ECNL STXCL B2014/15 Blue",
+    "ours": [
+     10,
+     17
+    ],
+    "ecnl": [
+     9,
+     14
+    ]
+   },
+   {
+    "id": 132709,
+    "team": "San Antonio FC Pre-ECNL STXCL B2014/15",
+    "ours": [
+     10,
+     12
+    ],
+    "ecnl": [
+     9,
+     12
+    ]
+   },
+   {
+    "id": 132663,
+    "team": "Pflugerville FC Pre-ECNL STXCL B2014/15 Green",
+    "ours": [
+     9,
+     3
+    ],
+    "ecnl": [
+     8,
+     3
     ]
    }
   ]
@@ -7294,9 +7444,9 @@
   "name": "ECNL RL Boys GLA",
   "ours": [
    130403,
+   136432,
    83053,
    130579,
-   136432,
    81006,
    82928,
    96296,
@@ -7313,6 +7463,37 @@
    96296,
    82928,
    136432
+  ]
+ },
+ {
+  "conf": "u16b-4324-41509",
+  "name": "ECNL RL Boys GLA",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 136432,
+    "team": "T3FC West",
+    "ours": [
+     1,
+     3
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   },
+   {
+    "id": 133889,
+    "team": "Liverpool FC IA Michigan Central",
+    "ours": [
+     2,
+     0
+    ],
+    "ecnl": [
+     1,
+     0
+    ]
+   }
   ]
  },
  {
@@ -22784,8 +22965,8 @@
    5641,
    6069,
    5824,
-   6187,
    5744,
+   6187,
    9721,
    6105,
    5706,
@@ -22805,8 +22986,8 @@
    5641,
    6069,
    5824,
-   6187,
    5744,
+   6187,
    9721,
    6105,
    5706,
