@@ -1783,8 +1783,8 @@
    114162,
    135252,
    133920,
-   111915,
    114367,
+   111915,
    132923,
    137025,
    133921,
@@ -1825,6 +1825,30 @@
     "ecnl": [
      9,
      16
+    ]
+   },
+   {
+    "id": 114367,
+    "team": "Doral Soccer Club Pre-ECNL B2014/15",
+    "ours": [
+     8,
+     16
+    ],
+    "ecnl": [
+     7,
+     13
+    ]
+   },
+   {
+    "id": 137025,
+    "team": "South Miami United FC Pre-ECNL B2014/15 Black",
+    "ours": [
+     7,
+     9
+    ],
+    "ecnl": [
+     6,
+     9
     ]
    },
    {
@@ -4407,6 +4431,37 @@
    "112370": -34,
    "133015": -18
   }
+ },
+ {
+  "conf": "u14b-4345-40612",
+  "name": "ECNL RL Boys Carolinas",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 131185,
+    "team": "Charlotte SA Blue",
+    "ours": [
+     13,
+     29
+    ],
+    "ecnl": [
+     12,
+     28
+    ]
+   },
+   {
+    "id": 131294,
+    "team": "Charlotte SA White",
+    "ours": [
+     13,
+     17
+    ],
+    "ecnl": [
+     12,
+     16
+    ]
+   }
+  ]
  },
  {
   "conf": "u14b-4346-41007",
