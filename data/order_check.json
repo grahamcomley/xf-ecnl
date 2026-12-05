@@ -2432,8 +2432,8 @@
    131791,
    131023,
    115027,
-   126585,
    135476,
+   126585,
    134955
   ],
   "ecnl": [
@@ -2451,6 +2451,37 @@
    134955,
    133261,
    126585
+  ]
+ },
+ {
+  "conf": "u13b-4342-40683",
+  "name": "ECNL RL Boys North Atlantic",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 135476,
+    "team": "Penn Fusion Soccer Academy",
+    "ours": [
+     11,
+     7
+    ],
+    "ecnl": [
+     10,
+     4
+    ]
+   },
+   {
+    "id": 134955,
+    "team": "Match Fit Surf",
+    "ours": [
+     11,
+     0
+    ],
+    "ecnl": [
+     10,
+     0
+    ]
+   }
   ]
  },
  {
