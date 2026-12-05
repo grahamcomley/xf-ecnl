@@ -792,6 +792,37 @@
   ]
  },
  {
+  "conf": "u11b-4380-41015",
+  "name": "Pre-ECNL Boys Florida",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 132449,
+    "team": "Wellington SC Pre-ECNL B2015/16",
+    "ours": [
+     8,
+     20
+    ],
+    "ecnl": [
+     7,
+     17
+    ]
+   },
+   {
+    "id": 137416,
+    "team": "PSL Hurricanes FC Pre-ECNL B2015/16",
+    "ours": [
+     5,
+     0
+    ],
+    "ecnl": [
+     4,
+     0
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u11b-4380-41013",
   "name": "Pre-ECNL Boys Florida",
   "ours": [
@@ -2086,6 +2117,71 @@
   ]
  },
  {
+  "conf": "u13b-4277-40461",
+  "name": "ECNL Boys Mid-Atlantic",
+  "ours": [
+   131386,
+   134210,
+   133051,
+   133818,
+   132354,
+   132030,
+   132527,
+   135510,
+   112978,
+   131411,
+   132394,
+   135351,
+   134669
+  ],
+  "ecnl": [
+   131386,
+   134210,
+   133051,
+   133818,
+   132354,
+   132030,
+   112978,
+   132527,
+   135510,
+   131411,
+   132394,
+   135351,
+   134669
+  ]
+ },
+ {
+  "conf": "u13b-4277-40461",
+  "name": "ECNL Boys Mid-Atlantic",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 131386,
+    "team": "Charlotte SA Academy",
+    "ours": [
+     10,
+     27
+    ],
+    "ecnl": [
+     9,
+     24
+    ]
+   },
+   {
+    "id": 112978,
+    "team": "NC Fusion",
+    "ours": [
+     8,
+     9
+    ],
+    "ecnl": [
+     7,
+     9
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u13b-4279-40473",
   "name": "ECNL Boys Midwest",
   "ours": [
@@ -2644,6 +2740,30 @@
   "name": "ECNL RL Boys North Atlantic",
   "kind": "points",
   "teams": [
+   {
+    "id": 133144,
+    "team": "STA",
+    "ours": [
+     12,
+     30
+    ],
+    "ecnl": [
+     11,
+     27
+    ]
+   },
+   {
+    "id": 135002,
+    "team": "Philadelphia Ukrainian Nationals",
+    "ours": [
+     12,
+     15
+    ],
+    "ecnl": [
+     11,
+     15
+    ]
+   },
    {
     "id": 135476,
     "team": "Penn Fusion Soccer Academy",
@@ -9797,10 +9917,10 @@
    130477,
    130577,
    130401,
+   81004,
    133886,
    136430,
    70533,
-   81004,
    96318,
    83051
   ],
@@ -9814,6 +9934,37 @@
    130401,
    136430,
    83051
+  ]
+ },
+ {
+  "conf": "u19b-4324-41511",
+  "name": "ECNL RL Boys GLA",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 81004,
+    "team": "GTFC Impact",
+    "ours": [
+     1,
+     1
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   },
+   {
+    "id": 130401,
+    "team": "Pacesetter Soccer Club",
+    "ours": [
+     1,
+     1
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   }
   ]
  },
  {
