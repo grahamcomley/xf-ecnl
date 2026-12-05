@@ -5423,6 +5423,18 @@
      0,
      0
     ]
+   },
+   {
+    "id": 134897,
+    "team": "NM Rapids SC",
+    "ours": [
+     1,
+     1
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
    }
   ]
  },
@@ -5451,6 +5463,18 @@
   "name": "ECNL Boys Mountain",
   "kind": "points",
   "teams": [
+   {
+    "id": 133169,
+    "team": "La Roca FC",
+    "ours": [
+     9,
+     14
+    ],
+    "ecnl": [
+     8,
+     13
+    ]
+   },
    {
     "id": 99090,
     "team": "Avalanche",
