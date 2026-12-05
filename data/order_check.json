@@ -4005,6 +4005,37 @@
   ]
  },
  {
+  "conf": "u13b-4343-40671",
+  "name": "ECNL RL Boys Mountain",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 132423,
+    "team": "La Roca FC",
+    "ours": [
+     13,
+     26
+    ],
+    "ecnl": [
+     12,
+     23
+    ]
+   },
+   {
+    "id": 134901,
+    "team": "NM Rapids SC",
+    "ours": [
+     1,
+     0
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u13b-4344-40623",
   "name": "ECNL RL Boys Far West League Cup",
   "ours": [
@@ -5920,8 +5951,7 @@
   "name": "ECNL RL Boys Carolinas",
   "kind": "adjusted",
   "teams": {
-   "112370": -34,
-   "133015": -18
+   "112370": -34
   }
  },
  {
@@ -5929,6 +5959,18 @@
   "name": "ECNL RL Boys Carolinas",
   "kind": "points",
   "teams": [
+   {
+    "id": 112371,
+    "team": "NCFC Youth Premier",
+    "ours": [
+     11,
+     30
+    ],
+    "ecnl": [
+     10,
+     27
+    ]
+   },
    {
     "id": 131185,
     "team": "Charlotte SA Blue",
@@ -5975,6 +6017,18 @@
     "ecnl": [
      10,
      1
+    ]
+   },
+   {
+    "id": 133015,
+    "team": "Jacksonville Hammerheads FC",
+    "ours": [
+     12,
+     18
+    ],
+    "ecnl": [
+     11,
+     0
     ]
    }
   ]
@@ -19344,6 +19398,30 @@
      15,
      39
     ]
+   },
+   {
+    "id": 136385,
+    "team": "FC Wichita Red",
+    "ours": [
+     15,
+     27
+    ],
+    "ecnl": [
+     14,
+     26
+    ]
+   },
+   {
+    "id": 114860,
+    "team": "OK Energy FC Frontier",
+    "ours": [
+     15,
+     27
+    ],
+    "ecnl": [
+     14,
+     26
+    ]
    }
   ]
  },
@@ -24628,6 +24706,37 @@
    134483,
    39582,
    132696
+  ]
+ },
+ {
+  "conf": "u19g-4272-40610",
+  "name": "ECNL Girls Texas",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 68973,
+    "team": "Sting Royal",
+    "ours": [
+     13,
+     18
+    ],
+    "ecnl": [
+     12,
+     17
+    ]
+   },
+   {
+    "id": 47082,
+    "team": "DKSC",
+    "ours": [
+     13,
+     14
+    ],
+    "ecnl": [
+     12,
+     13
+    ]
+   }
   ]
  },
  {
