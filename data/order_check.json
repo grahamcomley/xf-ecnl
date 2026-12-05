@@ -3262,9 +3262,9 @@
    91703,
    115685,
    134194,
+   134254,
    135474,
    133136,
-   134254,
    112981,
    113141,
    134992,
@@ -3285,6 +3285,37 @@
    131025,
    134943,
    134194
+  ]
+ },
+ {
+  "conf": "u13b-4282-40503",
+  "name": "ECNL Boys North Atlantic",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 133136,
+    "team": "STA",
+    "ours": [
+     11,
+     20
+    ],
+    "ecnl": [
+     10,
+     20
+    ]
+   },
+   {
+    "id": 134254,
+    "team": "Potomac Soccer Association",
+    "ours": [
+     10,
+     21
+    ],
+    "ecnl": [
+     9,
+     18
+    ]
+   }
   ]
  },
  {
@@ -6439,8 +6470,8 @@
    111043,
    129727,
    110028,
-   70751,
    96481,
+   70751,
    111934,
    111933,
    95937,
@@ -6478,6 +6509,18 @@
   "kind": "points",
   "teams": [
    {
+    "id": 111043,
+    "team": "Sting",
+    "ours": [
+     9,
+     24
+    ],
+    "ecnl": [
+     8,
+     24
+    ]
+   },
+   {
     "id": 110028,
     "team": "Houstonians FC",
     "ours": [
@@ -6487,6 +6530,18 @@
     "ecnl": [
      10,
      22
+    ]
+   },
+   {
+    "id": 96481,
+    "team": "FC Dallas Youth",
+    "ours": [
+     13,
+     28
+    ],
+    "ecnl": [
+     12,
+     25
     ]
    },
    {
@@ -6807,6 +6862,18 @@
   "kind": "points",
   "teams": [
    {
+    "id": 131678,
+    "team": "Gretna Elite Academy",
+    "ours": [
+     11,
+     29
+    ],
+    "ecnl": [
+     10,
+     26
+    ]
+   },
+   {
     "id": 136138,
     "team": "Sporting Nebraska FC",
     "ours": [
@@ -6825,11 +6892,11 @@
   "name": "ECNL Boys Heartland",
   "ours": [
    114373,
-   112787,
    136339,
    136409,
    82020,
-   95651
+   95651,
+   112787
   ],
   "ecnl": [
    136409,
@@ -6851,6 +6918,18 @@
     "ours": [
      1,
      3
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   },
+   {
+    "id": 112787,
+    "team": "St. Louis Stars SC",
+    "ours": [
+     1,
+     0
     ],
     "ecnl": [
      0,
@@ -11422,12 +11501,12 @@
   "name": "ECNL RL Boys GLA",
   "ours": [
    136431,
+   96317,
    81005,
    130578,
    130402,
    83052,
    70532,
-   96317,
    130476,
    133887
   ],
@@ -11473,6 +11552,18 @@
     ]
    },
    {
+    "id": 96317,
+    "team": "Manta",
+    "ours": [
+     1,
+     3
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   },
+   {
     "id": 136431,
     "team": "T3FC West",
     "ours": [
@@ -11487,6 +11578,18 @@
    {
     "id": 133887,
     "team": "Liverpool FC IA Michigan Central",
+    "ours": [
+     2,
+     0
+    ],
+    "ecnl": [
+     1,
+     0
+    ]
+   },
+   {
+    "id": 130476,
+    "team": "Cuyahoga Valley Soccer Academy",
     "ours": [
      2,
      0
@@ -20930,6 +21033,37 @@
   ]
  },
  {
+  "conf": "u16g-4264-40560",
+  "name": "ECNL Girls Midwest",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 134153,
+    "team": "Michigan Hawks",
+    "ours": [
+     13,
+     34
+    ],
+    "ecnl": [
+     12,
+     31
+    ]
+   },
+   {
+    "id": 134413,
+    "team": "MN Thunder Academy",
+    "ours": [
+     5,
+     0
+    ],
+    "ecnl": [
+     4,
+     0
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u16g-4265-40566",
   "name": "ECNL Girls New England",
   "ours": [
@@ -21330,6 +21464,30 @@
   "name": "ECNL RL Girls Frontier",
   "kind": "points",
   "teams": [
+   {
+    "id": 67454,
+    "team": "West Side Alliance OKC",
+    "ours": [
+     13,
+     15
+    ],
+    "ecnl": [
+     12,
+     14
+    ]
+   },
+   {
+    "id": 135731,
+    "team": "Broken Arrow Soccer Club",
+    "ours": [
+     16,
+     7
+    ],
+    "ecnl": [
+     15,
+     6
+    ]
+   },
    {
     "id": 136393,
     "team": "FC Wichita Navy",
@@ -21927,6 +22085,37 @@
    67147,
    82290,
    81529
+  ]
+ },
+ {
+  "conf": "u16g-4311-41486",
+  "name": "ECNL RL Girls Northwest",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 110530,
+    "team": "Whatcom FC Rangers -",
+    "ours": [
+     1,
+     1
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   },
+   {
+    "id": 101016,
+    "team": "Northwest United",
+    "ours": [
+     1,
+     1
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   }
   ]
  },
  {
@@ -23119,10 +23308,10 @@
   "ours": [
    114210,
    113217,
-   113118,
    130587,
    130626,
-   106543
+   106543,
+   113118
   ],
   "ecnl": [
    114210,
@@ -23131,6 +23320,37 @@
    106543,
    130587,
    113118
+  ]
+ },
+ {
+  "conf": "u17g-4301-41620",
+  "name": "ECNL RL Girls GLA",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 114210,
+    "team": "Steel City FC",
+    "ours": [
+     3,
+     9
+    ],
+    "ecnl": [
+     2,
+     6
+    ]
+   },
+   {
+    "id": 113118,
+    "team": "Manta",
+    "ours": [
+     1,
+     0
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   }
   ]
  },
  {
