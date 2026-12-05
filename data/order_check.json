@@ -1496,8 +1496,8 @@
    128327,
    127569,
    131278,
-   129398,
-   129645
+   129645,
+   129398
   ],
   "ecnl": [
    128327,
@@ -1517,8 +1517,8 @@
     "id": 128327,
     "team": "SG1 Pre-ECNL STXCL B2014/15",
     "ours": [
-     10,
-     21
+     11,
+     24
     ],
     "ecnl": [
      9,
@@ -1529,8 +1529,8 @@
     "id": 133747,
     "team": "HTX N Pre-ECNL STXCL B2014/15 I",
     "ours": [
-     10,
-     23
+     11,
+     26
     ],
     "ecnl": [
      9,
@@ -1565,7 +1565,7 @@
     "id": 129398,
     "team": "Challenge United East Pre-ECNL STXCL B2014/15",
     "ours": [
-     10,
+     11,
      8
     ],
     "ecnl": [
@@ -1577,8 +1577,8 @@
     "id": 129645,
     "team": "Houstonians FC Pre-ECNL STXCL B2014/15",
     "ours": [
-     10,
-     7
+     11,
+     8
     ],
     "ecnl": [
      9,
@@ -1794,8 +1794,8 @@
     "id": 133221,
     "team": "Lonestar ATX NE Pre-ECNL STXCL B2014/15 Red A",
     "ours": [
-     9,
-     25
+     10,
+     28
     ],
     "ecnl": [
      8,
@@ -1806,8 +1806,8 @@
     "id": 133222,
     "team": "Lonestar ATX NE Pre-ECNL STXCL B2014/15 Red B",
     "ours": [
-     10,
-     22
+     11,
+     23
     ],
     "ecnl": [
      9,
@@ -1842,7 +1842,7 @@
     "id": 131661,
     "team": "San Antonio City SC Pre-ECNL STXCL B2014/15 Gold",
     "ours": [
-     10,
+     11,
      11
     ],
     "ecnl": [
@@ -1854,7 +1854,7 @@
     "id": 132663,
     "team": "Pflugerville FC Pre-ECNL STXCL B2014/15 Green",
     "ours": [
-     9,
+     10,
      3
     ],
     "ecnl": [
@@ -3055,8 +3055,8 @@
   "ours": [
    130839,
    113973,
-   132627,
    116425,
+   132627,
    132509,
    133424,
    112351
@@ -3069,6 +3069,37 @@
    116425,
    132509,
    112351
+  ]
+ },
+ {
+  "conf": "u13b-4273-40437",
+  "name": "ECNL Boys Far West",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 113973,
+    "team": "Idaho Rush",
+    "ours": [
+     12,
+     23
+    ],
+    "ecnl": [
+     11,
+     22
+    ]
+   },
+   {
+    "id": 132627,
+    "team": "Boise Timbers",
+    "ours": [
+     12,
+     19
+    ],
+    "ecnl": [
+     11,
+     18
+    ]
+   }
   ]
  },
  {
@@ -5627,6 +5658,18 @@
     ]
    },
    {
+    "id": 132546,
+    "team": "Kansas City Surf",
+    "ours": [
+     10,
+     18
+    ],
+    "ecnl": [
+     9,
+     18
+    ]
+   },
+   {
     "id": 136337,
     "team": "Union KC Soccer Club Navy",
     "ours": [
@@ -5636,6 +5679,18 @@
     "ecnl": [
      9,
      15
+    ]
+   },
+   {
+    "id": 136338,
+    "team": "Union KC Soccer Club Red",
+    "ours": [
+     10,
+     7
+    ],
+    "ecnl": [
+     9,
+     4
     ]
    }
   ]
@@ -9865,13 +9920,13 @@
    130709,
    81788,
    94775,
+   69119,
    130378,
    131150,
-   84002,
    81156,
    81158,
-   69119,
-   81033
+   81033,
+   84002
   ],
   "ecnl": [
    130709,
@@ -9901,6 +9956,18 @@
     "ecnl": [
      1,
      3
+    ]
+   },
+   {
+    "id": 84002,
+    "team": "Cincinnati Elite FC",
+    "ours": [
+     1,
+     0
+    ],
+    "ecnl": [
+     0,
+     0
     ]
    },
    {
@@ -9960,6 +10027,18 @@
     ],
     "ecnl": [
      0,
+     0
+    ]
+   },
+   {
+    "id": 69119,
+    "team": "Louisville City Academy",
+    "ours": [
+     2,
+     3
+    ],
+    "ecnl": [
+     1,
      0
     ]
    }
@@ -11329,15 +11408,34 @@
   ]
  },
  {
+  "conf": "u17b-4275-40459",
+  "name": "ECNL Boys Heartland",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 136136,
+    "team": "Sporting Nebraska FC",
+    "ours": [
+     11,
+     20
+    ],
+    "ecnl": [
+     10,
+     17
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u17b-4275-40453",
   "name": "ECNL Boys Heartland",
   "ours": [
    112783,
-   114371,
    136345,
    136402,
    67848,
-   82022
+   82022,
+   114371
   ],
   "ecnl": [
    136402,
@@ -11346,6 +11444,25 @@
    114371,
    112783,
    136345
+  ]
+ },
+ {
+  "conf": "u17b-4275-40453",
+  "name": "ECNL Boys Heartland",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 114371,
+    "team": "Missouri Rush",
+    "ours": [
+     1,
+     0
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   }
   ]
  },
  {
@@ -20676,12 +20793,12 @@
   "conf": "u15g-4310-41901",
   "name": "ECNL RL Girls Northeast",
   "ours": [
+   134291,
    134226,
    129976,
-   133304,
-   134291,
    97616,
-   113949
+   113949,
+   133304
   ],
   "ecnl": [
    134226,
@@ -20703,6 +20820,30 @@
     "ours": [
      1,
      3
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   },
+   {
+    "id": 134291,
+    "team": "FC Europa",
+    "ours": [
+     1,
+     3
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   },
+   {
+    "id": 133304,
+    "team": "Lancaster FC",
+    "ours": [
+     1,
+     0
     ],
     "ecnl": [
      0,
@@ -23791,27 +23932,32 @@
  {
   "conf": "u17g-4296-40753",
   "name": "ECNL RL Girls Carolinas",
-  "ours": [
-   131307,
-   131170,
-   69195,
-   132379,
-   59926,
-   69282,
-   134667,
-   131908,
-   129052
-  ],
-  "ecnl": [
-   131170,
-   131307,
-   69195,
-   132379,
-   59926,
-   69282,
-   134667,
-   131908,
-   129052
+  "kind": "points",
+  "teams": [
+   {
+    "id": 131170,
+    "team": "Charlotte SA Blue",
+    "ours": [
+     9,
+     27
+    ],
+    "ecnl": [
+     8,
+     24
+    ]
+   },
+   {
+    "id": 134667,
+    "team": "Wilmington Hammerheads",
+    "ours": [
+     8,
+     3
+    ],
+    "ecnl": [
+     7,
+     3
+    ]
+   }
   ]
  },
  {
