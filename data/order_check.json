@@ -1783,8 +1783,8 @@
    114162,
    135252,
    133920,
-   114367,
    111915,
+   114367,
    132923,
    137025,
    133921,
@@ -1808,6 +1808,37 @@
    133921,
    136437,
    113734
+  ]
+ },
+ {
+  "conf": "u12b-4380-41014",
+  "name": "Pre-ECNL Boys Florida",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 111915,
+    "team": "Parkland Soccer Club Pre-ECNL B2014/15",
+    "ours": [
+     10,
+     19
+    ],
+    "ecnl": [
+     9,
+     16
+    ]
+   },
+   {
+    "id": 136437,
+    "team": "Miami FC Academy Pre-ECNL B2014/15",
+    "ours": [
+     7,
+     1
+    ],
+    "ecnl": [
+     6,
+     1
+    ]
+   }
   ]
  },
  {
@@ -2599,33 +2630,32 @@
  {
   "conf": "u13b-4338-42355",
   "name": "ECNL RL Boys GMA",
-  "ours": [
-   120241,
-   100101,
-   135269,
-   131856,
-   131636,
-   115356,
-   133081,
-   114577,
-   111346,
-   118806,
-   133966,
-   131449
-  ],
-  "ecnl": [
-   120241,
-   135269,
-   100101,
-   131856,
-   131636,
-   115356,
-   133081,
-   114577,
-   111346,
-   118806,
-   133966,
-   131449
+  "kind": "points",
+  "teams": [
+   {
+    "id": 120241,
+    "team": "TKO Premier SC",
+    "ours": [
+     11,
+     33
+    ],
+    "ecnl": [
+     10,
+     30
+    ]
+   },
+   {
+    "id": 100101,
+    "team": "Michigan Burn",
+    "ours": [
+     11,
+     23
+    ],
+    "ecnl": [
+     10,
+     23
+    ]
+   }
   ]
  },
  {
@@ -2954,6 +2984,37 @@
   "teams": {
    "133014": -11
   }
+ },
+ {
+  "conf": "u13b-4346-41006",
+  "name": "ECNL RL Boys Florida",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 134359,
+    "team": "AC Florida Tropical",
+    "ours": [
+     6,
+     5
+    ],
+    "ecnl": [
+     5,
+     5
+    ]
+   },
+   {
+    "id": 113235,
+    "team": "Athletic Club Florida",
+    "ours": [
+     6,
+     3
+    ],
+    "ecnl": [
+     5,
+     0
+    ]
+   }
+  ]
  },
  {
   "conf": "u13b-4346-41000",
@@ -5263,15 +5324,15 @@
   "conf": "u15b-4285-40529",
   "name": "ECNL Boys Ohio Valley",
   "ours": [
+   94413,
    133353,
    134496,
    54743,
    59145,
    61876,
    69465,
-   69759,
    71994,
-   94413
+   69759
   ],
   "ecnl": [
    59145,
@@ -5283,6 +5344,37 @@
    94413,
    69465,
    134496
+  ]
+ },
+ {
+  "conf": "u15b-4285-40529",
+  "name": "ECNL Boys Ohio Valley",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 69759,
+    "team": "Pittsburgh Riverhounds",
+    "ours": [
+     1,
+     0
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   },
+   {
+    "id": 94413,
+    "team": "Nationals SC",
+    "ours": [
+     1,
+     3
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   }
   ]
  },
  {
@@ -12262,6 +12354,37 @@
   ]
  },
  {
+  "conf": "u12g-4381-41019",
+  "name": "Pre-ECNL Girls Florida",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 113238,
+    "team": "Athletic Club Florida Miami Pre-ECNL G2014/15",
+    "ours": [
+     7,
+     15
+    ],
+    "ecnl": [
+     6,
+     12
+    ]
+   },
+   {
+    "id": 134093,
+    "team": "ACF Sunrise Pre-ECNL G2014/15",
+    "ours": [
+     7,
+     0
+    ],
+    "ecnl": [
+     6,
+     0
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u12g-4381-41017",
   "name": "Pre-ECNL Girls Florida",
   "ours": [
@@ -18996,6 +19119,37 @@
   ]
  },
  {
+  "conf": "u17g-4296-40753",
+  "name": "ECNL RL Girls Carolinas",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 131908,
+    "team": "Catawba Valley YSA",
+    "ours": [
+     8,
+     3
+    ],
+    "ecnl": [
+     7,
+     0
+    ]
+   },
+   {
+    "id": 129052,
+    "team": "South Carolina Surf",
+    "ours": [
+     8,
+     0
+    ],
+    "ecnl": [
+     7,
+     0
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u17g-4297-40998",
   "name": "ECNL RL Girls Florida",
   "ours": [
@@ -19265,8 +19419,8 @@
   "ours": [
    133997,
    133910,
-   132273,
    94935,
+   132273,
    133193,
    134654,
    68479,
@@ -19283,6 +19437,37 @@
    134654,
    68479,
    133193
+  ]
+ },
+ {
+  "conf": "u17g-4305-40801",
+  "name": "ECNL RL Girls Mid-America",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 94935,
+    "team": "Germantown Legends",
+    "ours": [
+     2,
+     4
+    ],
+    "ecnl": [
+     1,
+     1
+    ]
+   },
+   {
+    "id": 135780,
+    "team": "Chattanooga Red Wolves",
+    "ours": [
+     2,
+     0
+    ],
+    "ecnl": [
+     1,
+     0
+    ]
+   }
   ]
  },
  {
@@ -20415,6 +20600,37 @@
    136040,
    33175,
    134120
+  ]
+ },
+ {
+  "conf": "u19g-4264-40562",
+  "name": "ECNL Girls Midwest",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 134109,
+    "team": "Michigan Hawks",
+    "ours": [
+     14,
+     40
+    ],
+    "ecnl": [
+     13,
+     37
+    ]
+   },
+   {
+    "id": 134415,
+    "team": "MN Thunder Academy",
+    "ours": [
+     5,
+     6
+    ],
+    "ecnl": [
+     4,
+     6
+    ]
+   }
   ]
  },
  {
