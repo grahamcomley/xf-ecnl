@@ -131,6 +131,18 @@
      9,
      12
     ]
+   },
+   {
+    "id": 95189,
+    "team": "Cedar Stars Rush Houston Pre-ECNL STXCL B2015/16",
+    "ours": [
+     10,
+     8
+    ],
+    "ecnl": [
+     9,
+     7
+    ]
    }
   ]
  },
@@ -149,6 +161,18 @@
     "ecnl": [
      9,
      17
+    ]
+   },
+   {
+    "id": 97205,
+    "team": "AHFC Pre-ECNL STXCL B2015/16 Elite",
+    "ours": [
+     10,
+     19
+    ],
+    "ecnl": [
+     9,
+     16
     ]
    }
   ]
@@ -227,6 +251,18 @@
   "kind": "points",
   "teams": [
    {
+    "id": 131658,
+    "team": "San Antonio City SC Pre-ECNL STXCL B2015/16 Gold",
+    "ours": [
+     10,
+     20
+    ],
+    "ecnl": [
+     9,
+     19
+    ]
+   },
+   {
     "id": 128222,
     "team": "San Antonio FC Pre-ECNL STXCL B2015/16",
     "ours": [
@@ -245,6 +281,18 @@
   "name": "Pre-ECNL Boys STXCL",
   "kind": "points",
   "teams": [
+   {
+    "id": 131659,
+    "team": "San Antonio City SC Pre-ECNL STXCL B2015/16 Red",
+    "ours": [
+     10,
+     10
+    ],
+    "ecnl": [
+     9,
+     10
+    ]
+   },
    {
     "id": 132706,
     "team": "San Antonio FC Pre-ECNL STXCL B2015/16 Red",
@@ -1059,6 +1107,37 @@
   ]
  },
  {
+  "conf": "u12b-4331-42132",
+  "name": "Pre-ECNL Boys STXCL",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 133748,
+    "team": "HTX S Pre-ECNL STXCL B2014/15 I",
+    "ours": [
+     10,
+     27
+    ],
+    "ecnl": [
+     9,
+     24
+    ]
+   },
+   {
+    "id": 131283,
+    "team": "RISE SC Pre-ECNL STXCL B2014/15 Vivid",
+    "ours": [
+     10,
+     12
+    ],
+    "ecnl": [
+     9,
+     12
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u12b-4331-42138",
   "name": "Pre-ECNL Boys STXCL",
   "ours": [
@@ -1110,8 +1189,8 @@
    133225,
    131197,
    132713,
-   131664,
-   131177
+   131177,
+   131664
   ],
   "ecnl": [
    133225,
@@ -1120,6 +1199,37 @@
    131664,
    131177,
    133251
+  ]
+ },
+ {
+  "conf": "u12b-4331-42119",
+  "name": "Pre-ECNL Boys STXCL",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 133251,
+    "team": "LTFC Pre-ECNL STXCL B2014/15",
+    "ours": [
+     10,
+     22
+    ],
+    "ecnl": [
+     9,
+     22
+    ]
+   },
+   {
+    "id": 131177,
+    "team": "TC Premier SC Pre-ECNL STXCL B2014/15",
+    "ours": [
+     10,
+     6
+    ],
+    "ecnl": [
+     9,
+     3
+    ]
+   }
   ]
  },
  {
