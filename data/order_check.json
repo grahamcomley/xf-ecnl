@@ -2168,6 +2168,30 @@
     ]
    },
    {
+    "id": 133818,
+    "team": "Richmond United",
+    "ours": [
+     12,
+     26
+    ],
+    "ecnl": [
+     11,
+     23
+    ]
+   },
+   {
+    "id": 132354,
+    "team": "NCFC Youth Academy",
+    "ours": [
+     10,
+     16
+    ],
+    "ecnl": [
+     9,
+     16
+    ]
+   },
+   {
     "id": 112978,
     "team": "NC Fusion",
     "ours": [
@@ -4118,13 +4142,13 @@
   "conf": "u14b-4342-40684",
   "name": "ECNL RL Boys North Atlantic",
   "ours": [
-   95017,
    111508,
+   95017,
    135480,
    95154,
    133145,
-   134214,
    92201,
+   134214,
    134271,
    134991,
    131790,
@@ -4148,6 +4172,37 @@
    134954,
    135480,
    92201
+  ]
+ },
+ {
+  "conf": "u14b-4342-40684",
+  "name": "ECNL RL Boys North Atlantic",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 95017,
+    "team": "World Class FC",
+    "ours": [
+     8,
+     21
+    ],
+    "ecnl": [
+     7,
+     21
+    ]
+   },
+   {
+    "id": 92201,
+    "team": "Pipeline SC",
+    "ours": [
+     10,
+     19
+    ],
+    "ecnl": [
+     9,
+     16
+    ]
+   }
   ]
  },
  {
