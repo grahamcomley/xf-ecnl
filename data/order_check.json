@@ -2309,6 +2309,37 @@
   ]
  },
  {
+  "conf": "u12b-4385-41167",
+  "name": "Pre-ECNL Boys Northwest",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 133959,
+    "team": "Seattle United Pre",
+    "ours": [
+     9,
+     19
+    ],
+    "ecnl": [
+     8,
+     16
+    ]
+   },
+   {
+    "id": 134860,
+    "team": "Valor Soccer - Pre-ECNL B2014/15",
+    "ours": [
+     10,
+     3
+    ],
+    "ecnl": [
+     9,
+     3
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u12b-4387-41884",
   "name": "Pre-ECNL Boys Colorado",
   "ours": [
@@ -6159,15 +6190,15 @@
   "conf": "u15b-4324-41513",
   "name": "ECNL RL Boys GLA",
   "ours": [
+   130708,
    94544,
    81320,
-   130708,
    130379,
    131153,
    71186,
-   94630,
    81152,
    94776,
+   94630,
    81502
   ],
   "ecnl": [
@@ -6189,8 +6220,32 @@
   "kind": "points",
   "teams": [
    {
+    "id": 130708,
+    "team": "Lexington Sporting Club",
+    "ours": [
+     2,
+     6
+    ],
+    "ecnl": [
+     1,
+     3
+    ]
+   },
+   {
     "id": 81502,
     "team": "FC Pride Elite",
+    "ours": [
+     1,
+     0
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   },
+   {
+    "id": 94630,
+    "team": "Ohio Elite SA",
     "ours": [
      1,
      0
@@ -6494,12 +6549,12 @@
   "conf": "u15b-4341-40703",
   "name": "ECNL RL Boys Northeast",
   "ours": [
-   133335,
    133733,
    133944,
    134074,
    134446,
-   76297
+   76297,
+   133335
   ],
   "ecnl": [
    134074,
@@ -6511,13 +6566,32 @@
   ]
  },
  {
+  "conf": "u15b-4341-40703",
+  "name": "ECNL RL Boys Northeast",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 133335,
+    "team": "WNY Flash Binghamton",
+    "ours": [
+     1,
+     0
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u15b-4341-40697",
   "name": "ECNL RL Boys Northeast",
   "ours": [
+   136447,
    111793,
    114953,
    134218,
-   136447,
    137890,
    96585
   ],
@@ -6528,6 +6602,25 @@
    134218,
    136447,
    114953
+  ]
+ },
+ {
+  "conf": "u15b-4341-40697",
+  "name": "ECNL RL Boys Northeast",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 136447,
+    "team": "PSA North",
+    "ours": [
+     1,
+     3
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   }
   ]
  },
  {
