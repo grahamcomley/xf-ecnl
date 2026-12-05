@@ -2588,8 +2588,8 @@
    132923,
    137025,
    133921,
-   113231,
    113734,
+   113231,
    135944,
    137417,
    136437
@@ -2652,6 +2652,18 @@
     ]
    },
    {
+    "id": 135944,
+    "team": "Mako Soccer Club PRE-ECNL B2014/2015 GREEN",
+    "ours": [
+     6,
+     2
+    ],
+    "ecnl": [
+     5,
+     2
+    ]
+   },
+   {
     "id": 114367,
     "team": "Doral Soccer Club Pre-ECNL B2014/15",
     "ours": [
@@ -2673,6 +2685,18 @@
     "ecnl": [
      6,
      9
+    ]
+   },
+   {
+    "id": 113734,
+    "team": "Davie United SC - Pre",
+    "ours": [
+     6,
+     6
+    ],
+    "ecnl": [
+     5,
+     3
     ]
    },
    {
@@ -10983,6 +11007,18 @@
   "kind": "points",
   "teams": [
    {
+    "id": 94721,
+    "team": "VA Reign FC",
+    "ours": [
+     9,
+     24
+    ],
+    "ecnl": [
+     8,
+     24
+    ]
+   },
+   {
     "id": 133827,
     "team": "Richmond United Blue",
     "ours": [
@@ -10992,6 +11028,18 @@
     "ecnl": [
      9,
      22
+    ]
+   },
+   {
+    "id": 134247,
+    "team": "Arlington Soccer Association",
+    "ours": [
+     10,
+     19
+    ],
+    "ecnl": [
+     9,
+     16
     ]
    }
   ]
@@ -12002,20 +12050,20 @@
   "conf": "u17b-4339-40741",
   "name": "ECNL RL Boys Twin Cities",
   "ours": [
+   119457,
    112879,
    119075,
    119128,
    119251,
    119263,
    119349,
-   119457,
    120364,
    136506,
    137501,
    137507,
-   137616,
    137628,
-   138737
+   138737,
+   137616
   ],
   "ecnl": [
    120364,
@@ -12032,6 +12080,37 @@
    119349,
    137616,
    119128
+  ]
+ },
+ {
+  "conf": "u17b-4339-40741",
+  "name": "ECNL RL Boys Twin Cities",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 119457,
+    "team": "Keliix-Intra SC",
+    "ours": [
+     1,
+     3
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   },
+   {
+    "id": 137616,
+    "team": "St. Paul Blackhawks",
+    "ours": [
+     1,
+     0
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   }
   ]
  },
  {
@@ -13716,8 +13795,32 @@
     ]
    },
    {
+    "id": 133886,
+    "team": "Liverpool FC IA Michigan Central",
+    "ours": [
+     1,
+     1
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   },
+   {
     "id": 130401,
     "team": "Pacesetter Soccer Club",
+    "ours": [
+     1,
+     1
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   },
+   {
+    "id": 136430,
+    "team": "T3FC West",
     "ours": [
      1,
      1
