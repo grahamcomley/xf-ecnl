@@ -5551,6 +5551,44 @@
   ]
  },
  {
+  "conf": "u15b-4280-40487",
+  "name": "ECNL Boys Mountain",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 97085,
+    "team": "El Paso Locomotive",
+    "ours": [
+     1,
+     0
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   }
+  ]
+ },
+ {
+  "conf": "u15b-4280-40481",
+  "name": "ECNL Boys Mountain",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 81573,
+    "team": "Avalanche",
+    "ours": [
+     7,
+     16
+    ],
+    "ecnl": [
+     6,
+     13
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u15b-4281-40499",
   "name": "ECNL Boys New England",
   "ours": [
@@ -14686,6 +14724,63 @@
   ]
  },
  {
+  "conf": "u14g-4296-40750",
+  "name": "ECNL RL Girls Carolinas",
+  "ours": [
+   112345,
+   131303,
+   132376,
+   131165,
+   112346,
+   132053,
+   134664,
+   95058,
+   129055
+  ],
+  "ecnl": [
+   112345,
+   131303,
+   132376,
+   131165,
+   112346,
+   134664,
+   132053,
+   95058,
+   129055
+  ]
+ },
+ {
+  "conf": "u14g-4296-40750",
+  "name": "ECNL RL Girls Carolinas",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 132053,
+    "team": "Catawba Valley YSA",
+    "ours": [
+     8,
+     8
+    ],
+    "ecnl": [
+     7,
+     5
+    ]
+   },
+   {
+    "id": 129055,
+    "team": "South Carolina Surf",
+    "ours": [
+     7,
+     1
+    ],
+    "ecnl": [
+     6,
+     1
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u14g-4297-40995",
   "name": "ECNL RL Girls Florida",
   "ours": [
@@ -17957,8 +18052,8 @@
    69225,
    132378,
    81275,
-   134666,
    132348,
+   134666,
    129053
   ],
   "ecnl": [
@@ -17971,6 +18066,37 @@
    132348,
    129053,
    81275
+  ]
+ },
+ {
+  "conf": "u16g-4296-40752",
+  "name": "ECNL RL Girls Carolinas",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 132348,
+    "team": "Catawba Valley YSA",
+    "ours": [
+     8,
+     4
+    ],
+    "ecnl": [
+     7,
+     1
+    ]
+   },
+   {
+    "id": 129053,
+    "team": "South Carolina Surf",
+    "ours": [
+     8,
+     0
+    ],
+    "ecnl": [
+     7,
+     0
+    ]
+   }
   ]
  },
  {
