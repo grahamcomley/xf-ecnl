@@ -116,6 +116,44 @@
   ]
  },
  {
+  "conf": "u11b-4331-42128",
+  "name": "Pre-ECNL Boys STXCL",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 133743,
+    "team": "HTX N Pre-ECNL STXCL B2015/16",
+    "ours": [
+     10,
+     15
+    ],
+    "ecnl": [
+     9,
+     12
+    ]
+   }
+  ]
+ },
+ {
+  "conf": "u11b-4331-42131",
+  "name": "Pre-ECNL Boys STXCL",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 133744,
+    "team": "HTX S Pre-ECNL STXCL B2015/16",
+    "ours": [
+     10,
+     20
+    ],
+    "ecnl": [
+     9,
+     17
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u11b-4331-42134",
   "name": "Pre-ECNL Boys STXCL",
   "ours": [
@@ -179,6 +217,44 @@
     "ecnl": [
      0,
      0
+    ]
+   }
+  ]
+ },
+ {
+  "conf": "u11b-4331-42116",
+  "name": "Pre-ECNL Boys STXCL",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 128222,
+    "team": "San Antonio FC Pre-ECNL STXCL B2015/16",
+    "ours": [
+     10,
+     7
+    ],
+    "ecnl": [
+     9,
+     7
+    ]
+   }
+  ]
+ },
+ {
+  "conf": "u11b-4331-42118",
+  "name": "Pre-ECNL Boys STXCL",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 132706,
+    "team": "San Antonio FC Pre-ECNL STXCL B2015/16 Red",
+    "ours": [
+     10,
+     8
+    ],
+    "ecnl": [
+     9,
+     8
     ]
    }
   ]
@@ -5119,16 +5195,16 @@
   "conf": "u15b-4324-41513",
   "name": "ECNL RL Boys GLA",
   "ours": [
+   94544,
    130708,
    130379,
    131153,
    71186,
    81320,
-   81502,
-   94544,
    94630,
    94776,
-   81152
+   81152,
+   81502
   ],
   "ecnl": [
    130708,
@@ -5141,6 +5217,37 @@
    81320,
    94544,
    81152
+  ]
+ },
+ {
+  "conf": "u15b-4324-41513",
+  "name": "ECNL RL Boys GLA",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 81502,
+    "team": "FC Pride Elite",
+    "ours": [
+     1,
+     0
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   },
+   {
+    "id": 94544,
+    "team": "Columbus Force",
+    "ours": [
+     1,
+     3
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   }
   ]
  },
  {
@@ -15430,12 +15537,12 @@
   "conf": "u15g-4310-41901",
   "name": "ECNL RL Girls Northeast",
   "ours": [
-   113949,
+   134226,
    129976,
    133304,
-   134226,
    134291,
-   97616
+   97616,
+   113949
   ],
   "ecnl": [
    134226,
@@ -15444,6 +15551,37 @@
    97616,
    129976,
    113949
+  ]
+ },
+ {
+  "conf": "u15g-4310-41901",
+  "name": "ECNL RL Girls Northeast",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 134226,
+    "team": "Delaware FC",
+    "ours": [
+     1,
+     3
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   },
+   {
+    "id": 113949,
+    "team": "West-Mont United",
+    "ours": [
+     1,
+     0
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   }
   ]
  },
  {
