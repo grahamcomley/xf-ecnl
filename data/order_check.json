@@ -3298,8 +3298,8 @@
    132028,
    132526,
    133014,
-   112979,
    134676,
+   112979,
    132375,
    135345
   ],
@@ -3323,6 +3323,37 @@
   "teams": {
    "133014": -11
   }
+ },
+ {
+  "conf": "u13b-4345-40611",
+  "name": "ECNL RL Boys Carolinas",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 134676,
+    "team": "Wilmington Hammerheads",
+    "ours": [
+     13,
+     11
+    ],
+    "ecnl": [
+     12,
+     8
+    ]
+   },
+   {
+    "id": 135345,
+    "team": "Villarreal Force Academy",
+    "ours": [
+     11,
+     0
+    ],
+    "ecnl": [
+     10,
+     0
+    ]
+   }
+  ]
  },
  {
   "conf": "u13b-4346-41006",
@@ -21577,6 +21608,18 @@
   "kind": "points",
   "teams": [
    {
+    "id": 131173,
+    "team": "Charlotte SA Blue",
+    "ours": [
+     9,
+     19
+    ],
+    "ecnl": [
+     8,
+     16
+    ]
+   },
+   {
     "id": 129051,
     "team": "South Carolina Surf",
     "ours": [
@@ -21598,6 +21641,18 @@
     "ecnl": [
      8,
      3
+    ]
+   },
+   {
+    "id": 134668,
+    "team": "Wilmington Hammerheads",
+    "ours": [
+     8,
+     1
+    ],
+    "ecnl": [
+     7,
+     1
     ]
    }
   ]
