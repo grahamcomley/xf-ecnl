@@ -5277,8 +5277,8 @@
    95154,
    92201,
    134214,
-   134271,
    133145,
+   134271,
    134991,
    131790,
    115026,
@@ -5309,6 +5309,18 @@
   "kind": "points",
   "teams": [
    {
+    "id": 95017,
+    "team": "World Class FC",
+    "ours": [
+     9,
+     24
+    ],
+    "ecnl": [
+     8,
+     21
+    ]
+   },
+   {
     "id": 135480,
     "team": "Penn Fusion Soccer Academy",
     "ours": [
@@ -5330,6 +5342,18 @@
     "ecnl": [
      10,
      19
+    ]
+   },
+   {
+    "id": 134271,
+    "team": "Potomac Soccer Association",
+    "ours": [
+     12,
+     20
+    ],
+    "ecnl": [
+     11,
+     20
     ]
    }
   ]
@@ -6327,6 +6351,62 @@
    134420,
    134343,
    84517
+  ]
+ },
+ {
+  "conf": "u15b-4280-40487",
+  "name": "ECNL Boys Mountain",
+  "ours": [
+   131894,
+   94786,
+   95150,
+   134898,
+   97085
+  ],
+  "ecnl": [
+   131894,
+   94786,
+   95150,
+   97085,
+   134898
+  ]
+ },
+ {
+  "conf": "u15b-4280-40487",
+  "name": "ECNL Boys Mountain",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 97085,
+    "team": "El Paso Locomotive",
+    "ours": [
+     2,
+     0
+    ],
+    "ecnl": [
+     1,
+     0
+    ]
+   }
+  ]
+ },
+ {
+  "conf": "u15b-4280-40481",
+  "name": "ECNL Boys Mountain",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 133170,
+    "team": "La Roca FC",
+    "ours": [
+     8,
+     14
+    ],
+    "ecnl": [
+     7,
+     11
+    ]
+   }
   ]
  },
  {
@@ -9975,6 +10055,37 @@
   ]
  },
  {
+  "conf": "u16b-4357-41691",
+  "name": "ECNL RL Boys Virginia",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 133827,
+    "team": "Richmond United Blue",
+    "ours": [
+     11,
+     28
+    ],
+    "ecnl": [
+     10,
+     25
+    ]
+   },
+   {
+    "id": 134247,
+    "team": "Arlington Soccer Association",
+    "ours": [
+     11,
+     19
+    ],
+    "ecnl": [
+     10,
+     19
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u16b-4358-40734",
   "name": "ECNL RL Boys Southwest",
   "ours": [
@@ -11672,6 +11783,25 @@
   }
  },
  {
+  "conf": "u17b-4357-41698",
+  "name": "ECNL RL Boys Virginia",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 47979,
+    "team": "Villarreal Virginia Academy",
+    "ours": [
+     10,
+     30
+    ],
+    "ecnl": [
+     9,
+     27
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u17b-4357-41692",
   "name": "ECNL RL Boys Virginia",
   "ours": [
@@ -11704,6 +11834,25 @@
   "teams": {
    "134246": 2
   }
+ },
+ {
+  "conf": "u17b-4357-41692",
+  "name": "ECNL RL Boys Virginia",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 59738,
+    "team": "VA Reign FC ELITE",
+    "ours": [
+     10,
+     25
+    ],
+    "ecnl": [
+     9,
+     25
+    ]
+   }
+  ]
  },
  {
   "conf": "u17b-4358-40735",
