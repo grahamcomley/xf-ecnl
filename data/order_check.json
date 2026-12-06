@@ -6392,6 +6392,37 @@
   ]
  },
  {
+  "conf": "u15b-4343-40673",
+  "name": "ECNL RL Boys Mountain",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 132421,
+    "team": "La Roca FC",
+    "ours": [
+     15,
+     24
+    ],
+    "ecnl": [
+     14,
+     21
+    ]
+   },
+   {
+    "id": 134904,
+    "team": "NM Rapids SC",
+    "ours": [
+     1,
+     0
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u15b-4345-40613",
   "name": "ECNL RL Boys Carolinas",
   "ours": [
