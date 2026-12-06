@@ -1914,8 +1914,8 @@
    136570,
    134132,
    134253,
-   135132,
    134945,
+   135132,
    126583
   ],
   "ecnl": [
@@ -1931,6 +1931,37 @@
    135473,
    133143,
    134132
+  ]
+ },
+ {
+  "conf": "u12b-4366-41039",
+  "name": "Pre-ECNL Boys North Atlantic",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 136570,
+    "team": "Baltimore Celtic Pre-ECNL 2014/2015 Green",
+    "ours": [
+     9,
+     13
+    ],
+    "ecnl": [
+     8,
+     10
+    ]
+   },
+   {
+    "id": 135132,
+    "team": "PUNSC Pre-ECNL B2014/15 ll",
+    "ours": [
+     10,
+     4
+    ],
+    "ecnl": [
+     9,
+     4
+    ]
+   }
   ]
  },
  {
