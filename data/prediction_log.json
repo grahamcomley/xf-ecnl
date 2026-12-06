@@ -96944,6 +96944,21 @@
    ],
    "result": "H",
    "score": "2-1"
+  },
+  "1156340": {
+   "date": "2026-12-06",
+   "home": "Villarreal Virginia Academy ECNL RL B2009/10",
+   "away": "VA Reign FC ELITE ECNL RL B2009/10",
+   "p": [
+    0.501,
+    0.228,
+    0.271
+   ],
+   "pick": "H",
+   "s": [
+    2,
+    1
+   ]
   }
  },
  "u17b-4357-41692": {
@@ -97027,6 +97042,21 @@
    ],
    "result": "H",
    "score": "2-1"
+  },
+  "1156340": {
+   "date": "2026-12-06",
+   "home": "Villarreal Virginia Academy ECNL RL B2009/10",
+   "away": "VA Reign FC ELITE ECNL RL B2009/10",
+   "p": [
+    0.501,
+    0.228,
+    0.271
+   ],
+   "pick": "H",
+   "s": [
+    2,
+    1
+   ]
   }
  },
  "u17b-4358-40735": {
@@ -415988,7 +416018,9 @@
    "s": [
     2,
     1
-   ]
+   ],
+   "result": "H",
+   "score": "3-0"
   },
   "1149926": {
    "date": "2026-12-05",
