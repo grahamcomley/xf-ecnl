@@ -10075,10 +10075,10 @@
   "name": "ECNL RL Boys Northeast",
   "ours": [
    133735,
-   133941,
    134066,
    134444,
    82120,
+   133941,
    133332
   ],
   "ecnl": [
@@ -10091,11 +10091,30 @@
   ]
  },
  {
+  "conf": "u17b-4341-40705",
+  "name": "ECNL RL Boys Northeast",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 133941,
+    "team": "Western United Pioneers FC",
+    "ours": [
+     1,
+     0
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u17b-4341-40699",
   "name": "ECNL RL Boys Northeast",
   "ours": [
-   114955,
    136449,
+   114955,
    111791,
    134207,
    137892,
@@ -10108,6 +10127,25 @@
    96587,
    137892,
    134207
+  ]
+ },
+ {
+  "conf": "u17b-4341-40699",
+  "name": "ECNL RL Boys Northeast",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 136449,
+    "team": "PSA North",
+    "ours": [
+     2,
+     6
+    ],
+    "ecnl": [
+     1,
+     3
+    ]
+   }
   ]
  },
  {
