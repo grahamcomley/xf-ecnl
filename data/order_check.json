@@ -6712,8 +6712,8 @@
    133944,
    133733,
    134074,
-   134446,
    76297,
+   134446,
    133335
   ],
   "ecnl": [
@@ -6730,6 +6730,18 @@
   "name": "ECNL RL Boys Northeast",
   "kind": "points",
   "teams": [
+   {
+    "id": 134446,
+    "team": "Fox Soccer Academy",
+    "ours": [
+     1,
+     0
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   },
    {
     "id": 133335,
     "team": "WNY Flash Binghamton",
@@ -6749,8 +6761,8 @@
   "name": "ECNL RL Boys Northeast",
   "ours": [
    136447,
-   114953,
    111793,
+   114953,
    134218,
    137890,
    96585
@@ -6769,6 +6781,18 @@
   "name": "ECNL RL Boys Northeast",
   "kind": "points",
   "teams": [
+   {
+    "id": 111793,
+    "team": "Brentwood SC",
+    "ours": [
+     1,
+     3
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   },
    {
     "id": 114953,
     "team": "STA MOSC",
@@ -8155,6 +8179,37 @@
    82282,
    61855,
    95230
+  ]
+ },
+ {
+  "conf": "u16b-4324-41504",
+  "name": "ECNL RL Boys GLA",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 97279,
+    "team": "Croatia Juniors",
+    "ours": [
+     4,
+     10
+    ],
+    "ecnl": [
+     3,
+     7
+    ]
+   },
+   {
+    "id": 131871,
+    "team": "Upper 90 FC",
+    "ours": [
+     4,
+     4
+    ],
+    "ecnl": [
+     3,
+     4
+    ]
+   }
   ]
  },
  {
