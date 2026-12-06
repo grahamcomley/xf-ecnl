@@ -3745,6 +3745,37 @@
   ]
  },
  {
+  "conf": "u14b-4281-41758",
+  "name": "ECNL Boys New England",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 82173,
+    "team": "FSA FC",
+    "ours": [
+     11,
+     31
+    ],
+    "ecnl": [
+     10,
+     28
+    ]
+   },
+   {
+    "id": 96817,
+    "team": "Connecticut FC United",
+    "ours": [
+     11,
+     1
+    ],
+    "ecnl": [
+     10,
+     1
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u14b-4282-40504",
   "name": "ECNL Boys North Atlantic",
   "ours": [
@@ -5522,8 +5553,8 @@
   "ours": [
    130708,
    94544,
-   71186,
    81320,
+   71186,
    130379,
    131153,
    94776,
@@ -5542,6 +5573,37 @@
    81502,
    130379,
    131153
+  ]
+ },
+ {
+  "conf": "u15b-4324-41513",
+  "name": "ECNL RL Boys GLA",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 130708,
+    "team": "Lexington Sporting Club",
+    "ours": [
+     3,
+     9
+    ],
+    "ecnl": [
+     2,
+     6
+    ]
+   },
+   {
+    "id": 71186,
+    "team": "Cincinnati Elite FC",
+    "ours": [
+     2,
+     3
+    ],
+    "ecnl": [
+     1,
+     3
+    ]
+   }
   ]
  },
  {
@@ -6283,8 +6345,8 @@
    134184,
    81900,
    129036,
-   79917,
    131456,
+   79917,
    95349,
    95359,
    94989,
@@ -6302,6 +6364,37 @@
    94989,
    131905,
    79917
+  ]
+ },
+ {
+  "conf": "u15b-4355-40721",
+  "name": "ECNL RL Boys Southeast",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 129036,
+    "team": "South Carolina Surf",
+    "ours": [
+     16,
+     22
+    ],
+    "ecnl": [
+     15,
+     21
+    ]
+   },
+   {
+    "id": 79917,
+    "team": "Atlanta Fire United",
+    "ours": [
+     19,
+     24
+    ],
+    "ecnl": [
+     18,
+     23
+    ]
+   }
   ]
  },
  {
@@ -7162,6 +7255,37 @@
    84002,
    130378,
    131150
+  ]
+ },
+ {
+  "conf": "u16b-4324-41514",
+  "name": "ECNL RL Boys GLA",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 130709,
+    "team": "Lexington Sporting Club",
+    "ours": [
+     3,
+     9
+    ],
+    "ecnl": [
+     2,
+     6
+    ]
+   },
+   {
+    "id": 84002,
+    "team": "Cincinnati Elite FC",
+    "ours": [
+     2,
+     0
+    ],
+    "ecnl": [
+     1,
+     0
+    ]
+   }
   ]
  },
  {
