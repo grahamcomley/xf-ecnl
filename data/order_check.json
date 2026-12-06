@@ -12923,6 +12923,37 @@
   ]
  },
  {
+  "conf": "u19b-4356-40748",
+  "name": "ECNL RL Boys Texas",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 50721,
+    "team": "Houstonians FC",
+    "ours": [
+     12,
+     31
+    ],
+    "ecnl": [
+     11,
+     28
+    ]
+   },
+   {
+    "id": 95200,
+    "team": "SAFC",
+    "ours": [
+     10,
+     9
+    ],
+    "ecnl": [
+     9,
+     9
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u19b-4357-41699",
   "name": "ECNL RL Boys Virginia",
   "ours": [
