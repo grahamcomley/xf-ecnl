@@ -116,6 +116,37 @@
   ]
  },
  {
+  "conf": "u11b-4331-42128",
+  "name": "Pre-ECNL Boys STXCL",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 129646,
+    "team": "Houstonians FC Pre-ECNL STXCL B2015/16",
+    "ours": [
+     11,
+     21
+    ],
+    "ecnl": [
+     10,
+     18
+    ]
+   },
+   {
+    "id": 129396,
+    "team": "Challenge United East Pre-ECNL STXCL B2015/16",
+    "ours": [
+     12,
+     11
+    ],
+    "ecnl": [
+     11,
+     8
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u11b-4331-42134",
   "name": "Pre-ECNL Boys STXCL",
   "ours": [
@@ -201,6 +232,37 @@
    131194,
    132330,
    128222
+  ]
+ },
+ {
+  "conf": "u11b-4331-42116",
+  "name": "Pre-ECNL Boys STXCL",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 131658,
+    "team": "San Antonio City SC Pre-ECNL STXCL B2015/16 Gold",
+    "ours": [
+     11,
+     20
+    ],
+    "ecnl": [
+     10,
+     20
+    ]
+   },
+   {
+    "id": 128222,
+    "team": "San Antonio FC Pre-ECNL STXCL B2015/16",
+    "ours": [
+     12,
+     7
+    ],
+    "ecnl": [
+     11,
+     7
+    ]
+   }
   ]
  },
  {
@@ -1119,6 +1181,18 @@
     ]
    },
    {
+    "id": 131282,
+    "team": "RISE SC Pre-ECNL STXCL B2014/15 Sky",
+    "ours": [
+     12,
+     11
+    ],
+    "ecnl": [
+     11,
+     11
+    ]
+   },
+   {
     "id": 87502,
     "team": "AHFC Central Pre-ECNL STXCL B2014/15",
     "ours": [
@@ -1256,6 +1330,18 @@
   "name": "Pre-ECNL Boys STXCL",
   "kind": "points",
   "teams": [
+   {
+    "id": 133251,
+    "team": "LTFC Pre-ECNL STXCL B2014/15",
+    "ours": [
+     12,
+     28
+    ],
+    "ecnl": [
+     11,
+     25
+    ]
+   },
    {
     "id": 133225,
     "team": "Lonestar ATX NW Pre-ECNL STXCL B2014/15 Red A",
@@ -1886,8 +1972,8 @@
    133705,
    113770,
    132231,
-   135286,
    135289,
+   135286,
    133125,
    79155,
    133589,
@@ -1920,6 +2006,30 @@
     "ecnl": [
      9,
      27
+    ]
+   },
+   {
+    "id": 113770,
+    "team": "Rebels SC Pre-ECNL B2014/15 White II",
+    "ours": [
+     8,
+     18
+    ],
+    "ecnl": [
+     7,
+     15
+    ]
+   },
+   {
+    "id": 135286,
+    "team": "Empire Surf Pre-ECNL B2014/15 II",
+    "ours": [
+     9,
+     13
+    ],
+    "ecnl": [
+     8,
+     13
     ]
    }
   ]
@@ -3095,8 +3205,8 @@
   "ours": [
    134883,
    114651,
-   117144,
    116992,
+   117144,
    94545,
    126415,
    114503,
@@ -3119,6 +3229,37 @@
    135321,
    117144,
    133862
+  ]
+ },
+ {
+  "conf": "u13b-4340-41829",
+  "name": "ECNL RL Boys New England",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 114651,
+    "team": "Connecticut FC United",
+    "ours": [
+     11,
+     25
+    ],
+    "ecnl": [
+     10,
+     24
+    ]
+   },
+   {
+    "id": 117144,
+    "team": "FSA FC",
+    "ours": [
+     11,
+     20
+    ],
+    "ecnl": [
+     10,
+     19
+    ]
+   }
   ]
  },
  {
@@ -4794,8 +4935,8 @@
    119063,
    119437,
    137622,
-   119127,
    119073,
+   119127,
    137537,
    119294,
    137564,
@@ -4828,6 +4969,18 @@
   "kind": "points",
   "teams": [
    {
+    "id": 119063,
+    "team": "North Surf",
+    "ours": [
+     8,
+     19
+    ],
+    "ecnl": [
+     7,
+     19
+    ]
+   },
+   {
     "id": 137564,
     "team": "Tri-City United",
     "ours": [
@@ -4837,6 +4990,18 @@
     "ecnl": [
      8,
      6
+    ]
+   },
+   {
+    "id": 119073,
+    "team": "Fusion Soccer Club",
+    "ours": [
+     8,
+     15
+    ],
+    "ecnl": [
+     7,
+     12
     ]
    },
    {
@@ -5582,37 +5747,6 @@
    113337,
    94670,
    134862
-  ]
- },
- {
-  "conf": "u14b-4353-40714",
-  "name": "ECNL RL Boys Northwest",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 94527,
-    "team": "PacNW",
-    "ours": [
-     10,
-     28
-    ],
-    "ecnl": [
-     9,
-     25
-    ]
-   },
-   {
-    "id": 133797,
-    "team": "Whatcom FC Rangers -",
-    "ours": [
-     12,
-     17
-    ],
-    "ecnl": [
-     11,
-     17
-    ]
-   }
   ]
  },
  {
