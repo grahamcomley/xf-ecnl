@@ -1275,8 +1275,8 @@
   "ours": [
    133747,
    128327,
-   127569,
    131278,
+   127569,
    129645,
    129398
   ],
@@ -1287,6 +1287,37 @@
    129645,
    127569,
    131278
+  ]
+ },
+ {
+  "conf": "u12b-4331-42129",
+  "name": "Pre-ECNL Boys STXCL",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 133747,
+    "team": "HTX N Pre-ECNL STXCL B2014/15 I",
+    "ours": [
+     12,
+     27
+    ],
+    "ecnl": [
+     11,
+     26
+    ]
+   },
+   {
+    "id": 131278,
+    "team": "RISE SC Pre-ECNL STXCL B2014/15 Volt",
+    "ours": [
+     12,
+     21
+    ],
+    "ecnl": [
+     11,
+     18
+    ]
+   }
   ]
  },
  {
@@ -1349,6 +1380,37 @@
     "ecnl": [
      0,
      0
+    ]
+   }
+  ]
+ },
+ {
+  "conf": "u12b-4331-42117",
+  "name": "Pre-ECNL Boys STXCL",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 131196,
+    "team": "FC Westlake Pre-ECNL STXCL B2014/15 Blue",
+    "ours": [
+     12,
+     17
+    ],
+    "ecnl": [
+     11,
+     17
+    ]
+   },
+   {
+    "id": 132709,
+    "team": "San Antonio FC Pre-ECNL STXCL B2014/15",
+    "ours": [
+     12,
+     13
+    ],
+    "ecnl": [
+     11,
+     12
     ]
    }
   ]
@@ -2687,14 +2749,14 @@
    137523,
    119435,
    137620,
-   137470,
    137548,
    137121,
+   137470,
    137512,
    137474,
    136502,
-   137566,
    75588,
+   137566,
    137669,
    137629,
    137614,
@@ -2717,6 +2779,37 @@
    137614,
    137620,
    137548
+  ]
+ },
+ {
+  "conf": "u13b-4339-40737",
+  "name": "ECNL RL Boys Twin Cities",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 137470,
+    "team": "Fusion Soccer Club",
+    "ours": [
+     7,
+     12
+    ],
+    "ecnl": [
+     6,
+     12
+    ]
+   },
+   {
+    "id": 75588,
+    "team": "Keliix-Intra SC",
+    "ours": [
+     8,
+     8
+    ],
+    "ecnl": [
+     7,
+     5
+    ]
+   }
   ]
  },
  {
@@ -3679,8 +3772,8 @@
   "name": "ECNL Boys Mountain",
   "ours": [
    111974,
-   134897,
    98264,
+   134897,
    131892,
    113305
   ],
@@ -3693,12 +3786,31 @@
   ]
  },
  {
+  "conf": "u14b-4280-40486",
+  "name": "ECNL Boys Mountain",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 98264,
+    "team": "El Paso Locomotive",
+    "ours": [
+     2,
+     3
+    ],
+    "ecnl": [
+     1,
+     0
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u14b-4280-40480",
   "name": "ECNL Boys Mountain",
   "ours": [
    133047,
-   133169,
    132858,
+   133169,
    99090,
    134421,
    112022
@@ -3710,6 +3822,25 @@
    134421,
    133047,
    112022
+  ]
+ },
+ {
+  "conf": "u14b-4280-40480",
+  "name": "ECNL Boys Mountain",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 133169,
+    "team": "La Roca FC",
+    "ours": [
+     10,
+     14
+    ],
+    "ecnl": [
+     9,
+     14
+    ]
+   }
   ]
  },
  {
@@ -5488,6 +5619,37 @@
    82472,
    130904,
    95825
+  ]
+ },
+ {
+  "conf": "u15b-4324-41503",
+  "name": "ECNL RL Boys GLA",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 131872,
+    "team": "Upper 90 FC",
+    "ours": [
+     4,
+     10
+    ],
+    "ecnl": [
+     3,
+     7
+    ]
+   },
+   {
+    "id": 97280,
+    "team": "Croatia Juniors",
+    "ours": [
+     4,
+     3
+    ],
+    "ecnl": [
+     3,
+     3
+    ]
+   }
   ]
  },
  {
@@ -19218,6 +19380,37 @@
   ]
  },
  {
+  "conf": "u17g-4296-40753",
+  "name": "ECNL RL Girls Carolinas",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 59926,
+    "team": "NC Fusion",
+    "ours": [
+     11,
+     16
+    ],
+    "ecnl": [
+     10,
+     13
+    ]
+   },
+   {
+    "id": 129052,
+    "team": "South Carolina Surf",
+    "ours": [
+     9,
+     0
+    ],
+    "ecnl": [
+     8,
+     0
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u17g-4297-40998",
   "name": "ECNL RL Girls Florida",
   "ours": [
@@ -20927,8 +21120,8 @@
    131173,
    60003,
    46555,
-   132398,
    129051,
+   132398,
    132335,
    134668
   ],
@@ -20942,6 +21135,37 @@
    132335,
    134668,
    131173
+  ]
+ },
+ {
+  "conf": "u19g-4296-40754",
+  "name": "ECNL RL Girls Carolinas",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 46555,
+    "team": "NC Fusion",
+    "ours": [
+     11,
+     16
+    ],
+    "ecnl": [
+     10,
+     16
+    ]
+   },
+   {
+    "id": 129051,
+    "team": "South Carolina Surf",
+    "ours": [
+     9,
+     8
+    ],
+    "ecnl": [
+     8,
+     5
+    ]
+   }
   ]
  },
  {
