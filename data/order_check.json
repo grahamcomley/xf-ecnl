@@ -8307,15 +8307,34 @@
   ]
  },
  {
+  "conf": "u16b-4275-40458",
+  "name": "ECNL Boys Heartland",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 136137,
+    "team": "Sporting Nebraska FC",
+    "ours": [
+     12,
+     14
+    ],
+    "ecnl": [
+     11,
+     14
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u16b-4275-40452",
   "name": "ECNL Boys Heartland",
   "ours": [
+   116975,
    136342,
    136405,
    81717,
    82021,
-   114372,
-   116975
+   114372
   ],
   "ecnl": [
    136405,
@@ -8324,6 +8343,25 @@
    136342,
    114372,
    116975
+  ]
+ },
+ {
+  "conf": "u16b-4275-40452",
+  "name": "ECNL Boys Heartland",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 116975,
+    "team": "St. Louis Stars SC",
+    "ours": [
+     2,
+     3
+    ],
+    "ecnl": [
+     1,
+     0
+    ]
+   }
   ]
  },
  {
