@@ -1893,8 +1893,8 @@
    114162,
    133920,
    135252,
-   114367,
    111915,
+   114367,
    132923,
    137025,
    133921,
@@ -1925,6 +1925,30 @@
   "name": "Pre-ECNL Boys Florida",
   "kind": "points",
   "teams": [
+   {
+    "id": 114367,
+    "team": "Doral Soccer Club Pre-ECNL B2014/15",
+    "ours": [
+     9,
+     17
+    ],
+    "ecnl": [
+     8,
+     16
+    ]
+   },
+   {
+    "id": 132923,
+    "team": "Strikers Miami FC PRE-ECNL B2014/15",
+    "ours": [
+     8,
+     13
+    ],
+    "ecnl": [
+     7,
+     12
+    ]
+   },
    {
     "id": 137025,
     "team": "South Miami United FC Pre-ECNL B2014/15 Black",
