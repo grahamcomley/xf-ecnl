@@ -110,143 +110,9 @@
    95189,
    129396,
    97207,
-   131321,
    129646,
+   131321,
    133743
-  ]
- },
- {
-  "conf": "u11b-4331-42128",
-  "name": "Pre-ECNL Boys STXCL",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 97207,
-    "team": "AHFC Pre-ECNL STXCL B2015/16",
-    "ours": [
-     12,
-     30
-    ],
-    "ecnl": [
-     11,
-     27
-    ]
-   },
-   {
-    "id": 131321,
-    "team": "RISE SC Pre-ECNL STXCL B2015/16 Volt",
-    "ours": [
-     12,
-     21
-    ],
-    "ecnl": [
-     10,
-     21
-    ]
-   },
-   {
-    "id": 133743,
-    "team": "HTX N Pre-ECNL STXCL B2015/16",
-    "ours": [
-     12,
-     17
-    ],
-    "ecnl": [
-     10,
-     15
-    ]
-   },
-   {
-    "id": 95189,
-    "team": "Cedar Stars Rush Houston Pre-ECNL STXCL B2015/16",
-    "ours": [
-     12,
-     12
-    ],
-    "ecnl": [
-     10,
-     8
-    ]
-   }
-  ]
- },
- {
-  "conf": "u11b-4331-42131",
-  "name": "Pre-ECNL Boys STXCL",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 133744,
-    "team": "HTX S Pre-ECNL STXCL B2015/16",
-    "ours": [
-     12,
-     26
-    ],
-    "ecnl": [
-     10,
-     20
-    ]
-   },
-   {
-    "id": 97205,
-    "team": "AHFC Pre-ECNL STXCL B2015/16 Elite",
-    "ours": [
-     12,
-     25
-    ],
-    "ecnl": [
-     10,
-     19
-    ]
-   },
-   {
-    "id": 129410,
-    "team": "Challenge United Pre-ECNL STXCL BU2015/16",
-    "ours": [
-     11,
-     21
-    ],
-    "ecnl": [
-     10,
-     18
-    ]
-   },
-   {
-    "id": 131322,
-    "team": "RISE SC Pre-ECNL STXCL B2015/16 Vivid",
-    "ours": [
-     12,
-     15
-    ],
-    "ecnl": [
-     10,
-     14
-    ]
-   },
-   {
-    "id": 128319,
-    "team": "SG1 Pre-ECNL STXCL B2015/16",
-    "ours": [
-     12,
-     8
-    ],
-    "ecnl": [
-     10,
-     5
-    ]
-   },
-   {
-    "id": 118229,
-    "team": "AHFC Central Pre-ECNL STXCL B2015/16",
-    "ours": [
-     11,
-     6
-    ],
-    "ecnl": [
-     10,
-     3
-    ]
-   }
   ]
  },
  {
@@ -338,152 +204,6 @@
   ]
  },
  {
-  "conf": "u11b-4331-42116",
-  "name": "Pre-ECNL Boys STXCL",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 133229,
-    "team": "Lonestar ATX Pre-ECNL STXCL B2015/16 Red",
-    "ours": [
-     12,
-     32
-    ],
-    "ecnl": [
-     10,
-     28
-    ]
-   },
-   {
-    "id": 133234,
-    "team": "Lonestar ATX NW Pre-ECNL STXCL B2015/16 Red A",
-    "ours": [
-     11,
-     22
-    ],
-    "ecnl": [
-     10,
-     19
-    ]
-   },
-   {
-    "id": 131194,
-    "team": "FC Westlake Pre-ECNL STXCL B2015/16 Blue",
-    "ours": [
-     12,
-     19
-    ],
-    "ecnl": [
-     10,
-     17
-    ]
-   },
-   {
-    "id": 132330,
-    "team": "Barca Academy Austin Pre-ECNL STXCL B2015/16 Blue",
-    "ours": [
-     12,
-     16
-    ],
-    "ecnl": [
-     11,
-     16
-    ]
-   },
-   {
-    "id": 128222,
-    "team": "San Antonio FC Pre-ECNL STXCL B2015/16",
-    "ours": [
-     11,
-     7
-    ],
-    "ecnl": [
-     10,
-     7
-    ]
-   }
-  ]
- },
- {
-  "conf": "u11b-4331-42118",
-  "name": "Pre-ECNL Boys STXCL",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 133236,
-    "team": "Lonestar ATX STH Pre-ECNL STXCL B2015/16 Red A",
-    "ours": [
-     11,
-     27
-    ],
-    "ecnl": [
-     9,
-     21
-    ]
-   },
-   {
-    "id": 133232,
-    "team": "Lonestar ATX NTH Pre-ECNL STXCL B2015/16 Red A",
-    "ours": [
-     12,
-     14
-    ],
-    "ecnl": [
-     10,
-     13
-    ]
-   },
-   {
-    "id": 131659,
-    "team": "San Antonio City SC Pre-ECNL STXCL B2015/16 Red",
-    "ours": [
-     11,
-     10
-    ],
-    "ecnl": [
-     10,
-     10
-    ]
-   },
-   {
-    "id": 132706,
-    "team": "San Antonio FC Pre-ECNL STXCL B2015/16 Red",
-    "ours": [
-     11,
-     8
-    ],
-    "ecnl": [
-     10,
-     8
-    ]
-   },
-   {
-    "id": 131186,
-    "team": "TC Premier SC Pre-ECNL STXCL B2015/16",
-    "ours": [
-     12,
-     7
-    ],
-    "ecnl": [
-     10,
-     7
-    ]
-   },
-   {
-    "id": 132331,
-    "team": "Barca Academy Austin Pre-ECNL STXCL B2015/16 Black",
-    "ours": [
-     12,
-     4
-    ],
-    "ecnl": [
-     10,
-     4
-    ]
-   }
-  ]
- },
- {
   "conf": "u11b-4331-42122",
   "name": "Pre-ECNL Boys STXCL",
   "ours": [
@@ -527,37 +247,6 @@
    132586,
    132157,
    125387
-  ]
- },
- {
-  "conf": "u11b-4331-42126",
-  "name": "Pre-ECNL Boys STXCL",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 132157,
-    "team": "JSA FC Pre-ECNL STXCL B2015/16",
-    "ours": [
-     10,
-     16
-    ],
-    "ecnl": [
-     9,
-     13
-    ]
-   },
-   {
-    "id": 125387,
-    "team": "Sting CC Pre-ECNL STXCL B2015/16 Korenek",
-    "ours": [
-     10,
-     6
-    ],
-    "ecnl": [
-     9,
-     6
-    ]
-   }
   ]
  },
  {
@@ -939,25 +628,6 @@
   ]
  },
  {
-  "conf": "u11b-4370-41051",
-  "name": "Pre-ECNL Boys Southern Cal",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 135622,
-    "team": "Sporting California USA Pre-ECNL B2015/16 NAVY II",
-    "ours": [
-     10,
-     6
-    ],
-    "ecnl": [
-     9,
-     6
-    ]
-   }
-  ]
- },
- {
   "conf": "u11b-4370-41053",
   "name": "Pre-ECNL Boys Southern Cal",
   "ours": [
@@ -974,8 +644,8 @@
   "ecnl": [
    135290,
    103201,
-   135287,
    133702,
+   135287,
    132234,
    131520,
    109007,
@@ -984,70 +654,27 @@
   ]
  },
  {
-  "conf": "u11b-4370-41053",
-  "name": "Pre-ECNL Boys Southern Cal",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 103201,
-    "team": "Rebels SC Pre-ECNL B2015/16 White II",
-    "ours": [
-     9,
-     23
-    ],
-    "ecnl": [
-     8,
-     20
-    ]
-   },
-   {
-    "id": 135287,
-    "team": "Empire Surf Pre-ECNL B2015/16 II",
-    "ours": [
-     9,
-     18
-    ],
-    "ecnl": [
-     8,
-     18
-    ]
-   },
-   {
-    "id": 133702,
-    "team": "LAFC So Cal Pre White II",
-    "ours": [
-     10,
-     22
-    ],
-    "ecnl": [
-     9,
-     19
-    ]
-   }
-  ]
- },
- {
   "conf": "u11b-4380-41015",
   "name": "Pre-ECNL Boys Florida",
   "ours": [
    132449,
+   135946,
    133922,
    137020,
    132924,
-   135946,
    133923,
    136473,
    113232,
-   131732,
    136438,
+   131732,
    135253,
    131770,
    137416
   ],
   "ecnl": [
    132449,
-   133922,
    135946,
+   133922,
    113232,
    135253,
    131770,
@@ -1055,100 +682,9 @@
    137020,
    132924,
    133923,
-   136473,
+   136438,
    131732,
-   136438
-  ]
- },
- {
-  "conf": "u11b-4380-41015",
-  "name": "Pre-ECNL Boys Florida",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 132449,
-    "team": "Wellington SC Pre-ECNL B2015/16",
-    "ours": [
-     9,
-     23
-    ],
-    "ecnl": [
-     8,
-     20
-    ]
-   },
-   {
-    "id": 113232,
-    "team": "Athletic Club Florida Pre",
-    "ours": [
-     6,
-     6
-    ],
-    "ecnl": [
-     5,
-     6
-    ]
-   },
-   {
-    "id": 131770,
-    "team": "Parkland Soccer Club Pre-ECNL B2015/16",
-    "ours": [
-     9,
-     1
-    ],
-    "ecnl": [
-     8,
-     1
-    ]
-   },
-   {
-    "id": 137020,
-    "team": "South Miami United FC Pre-ECNL B2015/16 Black",
-    "ours": [
-     7,
-     16
-    ],
-    "ecnl": [
-     6,
-     13
-    ]
-   },
-   {
-    "id": 132924,
-    "team": "Strikers Miami FC PRE-ECNL B2015/16",
-    "ours": [
-     8,
-     18
-    ],
-    "ecnl": [
-     7,
-     15
-    ]
-   },
-   {
-    "id": 136473,
-    "team": "Doral Soccer Club Pre-ECNL B2015/16",
-    "ours": [
-     7,
-     7
-    ],
-    "ecnl": [
-     6,
-     7
-    ]
-   },
-   {
-    "id": 136438,
-    "team": "Miami FC Academy Pre-ECNL B2015/16",
-    "ours": [
-     7,
-     6
-    ],
-    "ecnl": [
-     5,
-     3
-    ]
-   }
+   136473
   ]
  },
  {
@@ -1175,37 +711,6 @@
    132095,
    111266,
    114813
-  ]
- },
- {
-  "conf": "u11b-4380-41013",
-  "name": "Pre-ECNL Boys Florida",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 137382,
-    "team": "Ormond Beach Soccer Club PRE-ECNL B2015/2016 Red",
-    "ours": [
-     7,
-     12
-    ],
-    "ecnl": [
-     6,
-     9
-    ]
-   },
-   {
-    "id": 111266,
-    "team": "Space Coast United Pre-ECNL B2015/16",
-    "ours": [
-     8,
-     6
-    ],
-    "ecnl": [
-     7,
-     6
-    ]
-   }
   ]
  },
  {
@@ -3676,8 +3181,8 @@
   "ours": [
    135334,
    133144,
-   113142,
    134270,
+   113142,
    91704,
    134216,
    133261,
@@ -3711,6 +3216,30 @@
   "name": "ECNL RL Boys North Atlantic",
   "kind": "points",
   "teams": [
+   {
+    "id": 113142,
+    "team": "World Class FC",
+    "ours": [
+     8,
+     16
+    ],
+    "ecnl": [
+     7,
+     16
+    ]
+   },
+   {
+    "id": 134270,
+    "team": "Potomac Soccer Association",
+    "ours": [
+     11,
+     24
+    ],
+    "ecnl": [
+     10,
+     21
+    ]
+   },
    {
     "id": 131791,
     "team": "PDA",
@@ -4178,37 +3707,6 @@
    131460,
    132582,
    135853
-  ]
- },
- {
-  "conf": "u13b-4353-40713",
-  "name": "ECNL RL Boys Northwest",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 112192,
-    "team": "Wenatchee FA ECNL-RL B13/14 Black",
-    "ours": [
-     13,
-     30
-    ],
-    "ecnl": [
-     12,
-     27
-    ]
-   },
-   {
-    "id": 131460,
-    "team": "Spokane Shadow",
-    "ours": [
-     14,
-     2
-    ],
-    "ecnl": [
-     13,
-     2
-    ]
-   }
   ]
  },
  {
@@ -13493,8 +12991,8 @@
    57741,
    57703,
    52300,
-   47518,
    57697,
+   47518,
    131902,
    131806,
    131459,
@@ -13513,6 +13011,37 @@
    52300,
    57697,
    129033
+  ]
+ },
+ {
+  "conf": "u19b-4355-40724",
+  "name": "ECNL RL Boys Southeast",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 57697,
+    "team": "Atlanta Fire United",
+    "ours": [
+     19,
+     26
+    ],
+    "ecnl": [
+     18,
+     23
+    ]
+   },
+   {
+    "id": 129033,
+    "team": "South Carolina Surf",
+    "ours": [
+     16,
+     12
+    ],
+    "ecnl": [
+     15,
+     12
+    ]
+   }
   ]
  },
  {
@@ -20722,6 +20251,30 @@
     "ecnl": [
      9,
      22
+    ]
+   },
+   {
+    "id": 69225,
+    "team": "NC Fusion",
+    "ours": [
+     11,
+     18
+    ],
+    "ecnl": [
+     10,
+     15
+    ]
+   },
+   {
+    "id": 129053,
+    "team": "South Carolina Surf",
+    "ours": [
+     9,
+     0
+    ],
+    "ecnl": [
+     8,
+     0
     ]
    }
   ]
