@@ -2350,6 +2350,30 @@
   "kind": "points",
   "teams": [
    {
+    "id": 135252,
+    "team": "Palm Beach United FC Pre-ECNL B2014/15",
+    "ours": [
+     8,
+     18
+    ],
+    "ecnl": [
+     7,
+     15
+    ]
+   },
+   {
+    "id": 135944,
+    "team": "Mako Soccer Club PRE-ECNL B2014/2015 GREEN",
+    "ours": [
+     7,
+     2
+    ],
+    "ecnl": [
+     6,
+     2
+    ]
+   },
+   {
     "id": 114367,
     "team": "Doral Soccer Club Pre-ECNL B2014/15",
     "ours": [
@@ -3551,6 +3575,30 @@
     "ecnl": [
      12,
      11
+    ]
+   },
+   {
+    "id": 112979,
+    "team": "NC Fusion",
+    "ours": [
+     13,
+     10
+    ],
+    "ecnl": [
+     12,
+     10
+    ]
+   },
+   {
+    "id": 135345,
+    "team": "Villarreal Force Academy",
+    "ours": [
+     12,
+     3
+    ],
+    "ecnl": [
+     11,
+     0
     ]
    }
   ]
@@ -9896,6 +9944,7 @@
   "name": "ECNL RL Boys GLA",
   "ours": [
    59528,
+   130710,
    68980,
    94774,
    70141,
@@ -9903,7 +9952,6 @@
    130377,
    131148,
    69458,
-   130710,
    71185
   ],
   "ecnl": [
@@ -9917,6 +9965,37 @@
    130377,
    131148,
    69458
+  ]
+ },
+ {
+  "conf": "u17b-4324-41515",
+  "name": "ECNL RL Boys GLA",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 130710,
+    "team": "Lexington Sporting Club",
+    "ours": [
+     2,
+     3
+    ],
+    "ecnl": [
+     1,
+     0
+    ]
+   },
+   {
+    "id": 71185,
+    "team": "Cincinnati Elite FC",
+    "ours": [
+     2,
+     0
+    ],
+    "ecnl": [
+     1,
+     0
+    ]
+   }
   ]
  },
  {
@@ -15698,6 +15777,63 @@
    78763,
    132703,
    99153
+  ]
+ },
+ {
+  "conf": "u14g-4296-40750",
+  "name": "ECNL RL Girls Carolinas",
+  "ours": [
+   112345,
+   131303,
+   132376,
+   131165,
+   134664,
+   112346,
+   132053,
+   95058,
+   129055
+  ],
+  "ecnl": [
+   112345,
+   131303,
+   132376,
+   134664,
+   131165,
+   112346,
+   132053,
+   95058,
+   129055
+  ]
+ },
+ {
+  "conf": "u14g-4296-40750",
+  "name": "ECNL RL Girls Carolinas",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 131303,
+    "team": "Charlotte SA White",
+    "ours": [
+     10,
+     22
+    ],
+    "ecnl": [
+     9,
+     22
+    ]
+   },
+   {
+    "id": 131165,
+    "team": "Charlotte SA Blue",
+    "ours": [
+     9,
+     12
+    ],
+    "ecnl": [
+     8,
+     9
+    ]
+   }
   ]
  },
  {
