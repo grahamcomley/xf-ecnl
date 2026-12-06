@@ -7798,15 +7798,34 @@
   ]
  },
  {
+  "conf": "u16b-4275-40458",
+  "name": "ECNL Boys Heartland",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 136137,
+    "team": "Sporting Nebraska FC",
+    "ours": [
+     11,
+     14
+    ],
+    "ecnl": [
+     10,
+     11
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u16b-4275-40452",
   "name": "ECNL Boys Heartland",
   "ours": [
-   114372,
    116975,
    136342,
    136405,
    81717,
-   82021
+   82021,
+   114372
   ],
   "ecnl": [
    136405,
@@ -7815,6 +7834,25 @@
    114372,
    116975,
    136342
+  ]
+ },
+ {
+  "conf": "u16b-4275-40452",
+  "name": "ECNL Boys Heartland",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 114372,
+    "team": "Missouri Rush",
+    "ours": [
+     1,
+     0
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   }
   ]
  },
  {
@@ -16674,9 +16712,9 @@
    112217,
    90883,
    94798,
-   101023,
    110550,
    134868,
+   101023,
    131382,
    135845,
    135019,
@@ -16697,6 +16735,37 @@
    110550,
    135845,
    130049
+  ]
+ },
+ {
+  "conf": "u14g-4311-41484",
+  "name": "ECNL RL Girls Northwest",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 101023,
+    "team": "Northwest United",
+    "ours": [
+     11,
+     19
+    ],
+    "ecnl": [
+     10,
+     19
+    ]
+   },
+   {
+    "id": 131382,
+    "team": "Snohomish United",
+    "ours": [
+     12,
+     18
+    ],
+    "ecnl": [
+     11,
+     15
+    ]
+   }
   ]
  },
  {
