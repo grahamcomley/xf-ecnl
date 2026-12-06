@@ -143,6 +143,18 @@
      10,
      15
     ]
+   },
+   {
+    "id": 95189,
+    "team": "Cedar Stars Rush Houston Pre-ECNL STXCL B2015/16",
+    "ours": [
+     11,
+     11
+    ],
+    "ecnl": [
+     10,
+     8
+    ]
    }
   ]
  },
@@ -181,6 +193,30 @@
     "ecnl": [
      10,
      20
+    ]
+   },
+   {
+    "id": 97205,
+    "team": "AHFC Pre-ECNL STXCL B2015/16 Elite",
+    "ours": [
+     11,
+     22
+    ],
+    "ecnl": [
+     10,
+     19
+    ]
+   },
+   {
+    "id": 129410,
+    "team": "Challenge United Pre-ECNL STXCL BU2015/16",
+    "ours": [
+     11,
+     21
+    ],
+    "ecnl": [
+     10,
+     18
     ]
    },
    {
@@ -317,6 +353,18 @@
      10,
      17
     ]
+   },
+   {
+    "id": 128222,
+    "team": "San Antonio FC Pre-ECNL STXCL B2015/16",
+    "ours": [
+     11,
+     7
+    ],
+    "ecnl": [
+     10,
+     7
+    ]
    }
   ]
  },
@@ -347,6 +395,30 @@
     "ecnl": [
      10,
      13
+    ]
+   },
+   {
+    "id": 131659,
+    "team": "San Antonio City SC Pre-ECNL STXCL B2015/16 Red",
+    "ours": [
+     11,
+     10
+    ],
+    "ecnl": [
+     10,
+     10
+    ]
+   },
+   {
+    "id": 132706,
+    "team": "San Antonio FC Pre-ECNL STXCL B2015/16 Red",
+    "ours": [
+     11,
+     8
+    ],
+    "ecnl": [
+     10,
+     8
     ]
    },
    {
@@ -1258,8 +1330,8 @@
   "name": "Pre-ECNL Boys STXCL",
   "ours": [
    133748,
-   80853,
    129406,
+   80853,
    131283,
    131282,
    87502
@@ -1282,8 +1354,8 @@
     "id": 133748,
     "team": "HTX S Pre-ECNL STXCL B2014/15 I",
     "ours": [
-     10,
-     27
+     11,
+     30
     ],
     "ecnl": [
      9,
@@ -1294,7 +1366,7 @@
     "id": 80853,
     "team": "AHFC Pre-ECNL STXCL B2014/15 Elite",
     "ours": [
-     10,
+     11,
      17
     ],
     "ecnl": [
@@ -1559,8 +1631,8 @@
     "id": 133251,
     "team": "LTFC Pre-ECNL STXCL B2014/15",
     "ours": [
-     10,
-     22
+     11,
+     25
     ],
     "ecnl": [
      9,
@@ -1619,7 +1691,7 @@
     "id": 131177,
     "team": "TC Premier SC Pre-ECNL STXCL B2014/15",
     "ours": [
-     10,
+     11,
      6
     ],
     "ecnl": [
@@ -2560,37 +2632,6 @@
    131341,
    133959,
    135628
-  ]
- },
- {
-  "conf": "u12b-4385-41167",
-  "name": "Pre-ECNL Boys Northwest",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 135628,
-    "team": "Kitsap Alliance FC Pre",
-    "ours": [
-     11,
-     13
-    ],
-    "ecnl": [
-     10,
-     13
-    ]
-   },
-   {
-    "id": 93625,
-    "team": "XF Pre-ECNL B2014/15 2",
-    "ours": [
-     9,
-     11
-    ],
-    "ecnl": [
-     8,
-     8
-    ]
-   }
   ]
  },
  {
