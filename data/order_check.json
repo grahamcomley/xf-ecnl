@@ -2380,6 +2380,37 @@
   ]
  },
  {
+  "conf": "u12b-4380-41579",
+  "name": "Pre-ECNL Boys Florida",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 112570,
+    "team": "SWFL PREMIER FC PRE-ECNL B2014/15",
+    "ours": [
+     6,
+     18
+    ],
+    "ecnl": [
+     5,
+     15
+    ]
+   },
+   {
+    "id": 114265,
+    "team": "Cape Coral SA Pre-ECNL B2014/15",
+    "ours": [
+     8,
+     12
+    ],
+    "ecnl": [
+     7,
+     12
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u12b-4380-41014",
   "name": "Pre-ECNL Boys Florida",
   "ours": [
@@ -2911,40 +2942,38 @@
  {
   "conf": "u13b-4280-40485",
   "name": "ECNL Boys Mountain",
+  "ours": [
+   131683,
+   116016,
+   134896,
+   131890,
+   130965
+  ],
+  "ecnl": [
+   131683,
+   116016,
+   131890,
+   134896,
+   130965
+  ]
+ },
+ {
+  "conf": "u13b-4280-40485",
+  "name": "ECNL Boys Mountain",
   "kind": "points",
   "teams": [
    {
     "id": 134896,
     "team": "NM Rapids SC",
     "ours": [
-     1,
-     0
+     2,
+     3
     ],
     "ecnl": [
      0,
      0
     ]
    }
-  ]
- },
- {
-  "conf": "u13b-4280-40479",
-  "name": "ECNL Boys Mountain",
-  "ours": [
-   133168,
-   134419,
-   128818,
-   133046,
-   132855,
-   132173
-  ],
-  "ecnl": [
-   133168,
-   134419,
-   133046,
-   128818,
-   132855,
-   132173
   ]
  },
  {
@@ -2962,6 +2991,18 @@
     "ecnl": [
      8,
      16
+    ]
+   },
+   {
+    "id": 128818,
+    "team": "Avalanche",
+    "ours": [
+     10,
+     9
+    ],
+    "ecnl": [
+     9,
+     9
     ]
    }
   ]
@@ -3730,6 +3771,37 @@
     "ecnl": [
      11,
      0
+    ]
+   }
+  ]
+ },
+ {
+  "conf": "u13b-4346-41006",
+  "name": "ECNL RL Boys Florida",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 131772,
+    "team": "Parkland Soccer Club",
+    "ours": [
+     10,
+     20
+    ],
+    "ecnl": [
+     9,
+     20
+    ]
+   },
+   {
+    "id": 136475,
+    "team": "Doral Soccer Club",
+    "ours": [
+     7,
+     14
+    ],
+    "ecnl": [
+     6,
+     11
     ]
    }
   ]
@@ -13426,6 +13498,61 @@
   ]
  },
  {
+  "conf": "u11g-4379-42036",
+  "name": "Pre-ECNL Girls Northeast",
+  "ours": [
+   135030,
+   133159,
+   134073,
+   133053,
+   134274,
+   133344,
+   132365,
+   128384
+  ],
+  "ecnl": [
+   135030,
+   133159,
+   134073,
+   134274,
+   133053,
+   133344,
+   132365,
+   128384
+  ]
+ },
+ {
+  "conf": "u11g-4379-42036",
+  "name": "Pre-ECNL Girls Northeast",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 135030,
+    "team": "Reading Rage Surf Pre-ECNL G2015/16",
+    "ours": [
+     10,
+     25
+    ],
+    "ecnl": [
+     9,
+     22
+    ]
+   },
+   {
+    "id": 134274,
+    "team": "FC Europa Pre-ECNL G2015/16",
+    "ours": [
+     8,
+     10
+    ],
+    "ecnl": [
+     7,
+     10
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u11g-4379-42032",
   "name": "Pre-ECNL Girls Northeast",
   "ours": [
@@ -16356,6 +16483,37 @@
   ]
  },
  {
+  "conf": "u14g-4299-40762",
+  "name": "ECNL RL Girls Frontier",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 136386,
+    "team": "FC Wichita Red",
+    "ours": [
+     14,
+     34
+    ],
+    "ecnl": [
+     13,
+     31
+    ]
+   },
+   {
+    "id": 91921,
+    "team": "Oklahoma Cosmos",
+    "ours": [
+     14,
+     8
+    ],
+    "ecnl": [
+     13,
+     8
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u14g-4300-40774",
   "name": "ECNL RL Girls Golden State",
   "ours": [
@@ -17959,6 +18117,37 @@
    135466,
    51717,
    114860
+  ]
+ },
+ {
+  "conf": "u15g-4299-40763",
+  "name": "ECNL RL Girls Frontier",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 136385,
+    "team": "FC Wichita Red",
+    "ours": [
+     16,
+     30
+    ],
+    "ecnl": [
+     15,
+     27
+    ]
+   },
+   {
+    "id": 51717,
+    "team": "Oklahoma Cosmos",
+    "ours": [
+     14,
+     13
+    ],
+    "ecnl": [
+     13,
+     13
+    ]
+   }
   ]
  },
  {
