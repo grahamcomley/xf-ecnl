@@ -3051,63 +3051,6 @@
   ]
  },
  {
-  "conf": "u13b-4284-40521",
-  "name": "ECNL Boys Northwest",
-  "ours": [
-   104617,
-   99133,
-   90858,
-   94143,
-   101929,
-   92623,
-   135009,
-   111548,
-   131399
-  ],
-  "ecnl": [
-   104617,
-   99133,
-   90858,
-   101929,
-   94143,
-   92623,
-   135009,
-   111548,
-   131399
-  ]
- },
- {
-  "conf": "u13b-4284-40521",
-  "name": "ECNL Boys Northwest",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 94143,
-    "team": "WA Premier",
-    "ours": [
-     10,
-     16
-    ],
-    "ecnl": [
-     9,
-     13
-    ]
-   },
-   {
-    "id": 92623,
-    "team": "XF 2",
-    "ours": [
-     10,
-     9
-    ],
-    "ecnl": [
-     9,
-     9
-    ]
-   }
-  ]
- },
- {
   "conf": "u13b-4286-40533",
   "name": "ECNL Boys Southeast",
   "ours": [
@@ -3303,6 +3246,18 @@
   "kind": "points",
   "teams": [
    {
+    "id": 132543,
+    "team": "Kansas City Surf",
+    "ours": [
+     11,
+     30
+    ],
+    "ecnl": [
+     10,
+     27
+    ]
+   },
+   {
     "id": 132705,
     "team": "Toca Fusion Elite",
     "ours": [
@@ -3324,6 +3279,18 @@
     "ecnl": [
      10,
      9
+    ]
+   },
+   {
+    "id": 136333,
+    "team": "Union KC Soccer Club Navy",
+    "ours": [
+     11,
+     6
+    ],
+    "ecnl": [
+     10,
+     6
     ]
    }
   ]
@@ -4182,85 +4149,6 @@
    131460,
    132582,
    135853
-  ]
- },
- {
-  "conf": "u13b-4353-40713",
-  "name": "ECNL RL Boys Northwest",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 135853,
-    "team": "Central Washington Sounders",
-    "ours": [
-     12,
-     33
-    ],
-    "ecnl": [
-     11,
-     30
-    ]
-   },
-   {
-    "id": 101050,
-    "team": "Northwest United ECNL-RL B2013/14",
-    "ours": [
-     11,
-     30
-    ],
-    "ecnl": [
-     10,
-     27
-    ]
-   },
-   {
-    "id": 113603,
-    "team": "Columbia Premier",
-    "ours": [
-     11,
-     20
-    ],
-    "ecnl": [
-     10,
-     19
-    ]
-   },
-   {
-    "id": 134576,
-    "team": "WA Premier",
-    "ours": [
-     9,
-     14
-    ],
-    "ecnl": [
-     8,
-     13
-    ]
-   },
-   {
-    "id": 93990,
-    "team": "XF",
-    "ours": [
-     11,
-     8
-    ],
-    "ecnl": [
-     10,
-     8
-    ]
-   },
-   {
-    "id": 132582,
-    "team": "Valor Soccer -",
-    "ours": [
-     10,
-     1
-    ],
-    "ecnl": [
-     9,
-     1
-    ]
-   }
   ]
  },
  {
@@ -11982,8 +11870,8 @@
    130577,
    130401,
    81004,
-   133886,
    136430,
+   133886,
    70533,
    96318,
    83051
@@ -11998,6 +11886,37 @@
    130477,
    130577,
    70533
+  ]
+ },
+ {
+  "conf": "u19b-4324-41511",
+  "name": "ECNL RL Boys GLA",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 130577,
+    "team": "Canton Force",
+    "ours": [
+     3,
+     6
+    ],
+    "ecnl": [
+     2,
+     3
+    ]
+   },
+   {
+    "id": 133886,
+    "team": "Liverpool FC IA Michigan Central",
+    "ours": [
+     2,
+     1
+    ],
+    "ecnl": [
+     1,
+     1
+    ]
+   }
   ]
  },
  {
@@ -12659,8 +12578,8 @@
    69683,
    135848,
    58164,
-   81736,
    93858,
+   81736,
    94123,
    69798,
    132047,
@@ -12668,37 +12587,6 @@
    81542,
    131392,
    134866
-  ]
- },
- {
-  "conf": "u19b-4353-40718",
-  "name": "ECNL RL Boys Northwest",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 69683,
-    "team": "Seattle United",
-    "ours": [
-     11,
-     27
-    ],
-    "ecnl": [
-     10,
-     26
-    ]
-   },
-   {
-    "id": 81736,
-    "team": "Eastside FC",
-    "ours": [
-     14,
-     23
-    ],
-    "ecnl": [
-     13,
-     22
-    ]
-   }
   ]
  },
  {
