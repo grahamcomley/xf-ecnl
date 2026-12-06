@@ -939,6 +939,25 @@
   ]
  },
  {
+  "conf": "u11b-4370-41051",
+  "name": "Pre-ECNL Boys Southern Cal",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 135622,
+    "team": "Sporting California USA Pre-ECNL B2015/16 NAVY II",
+    "ours": [
+     10,
+     6
+    ],
+    "ecnl": [
+     9,
+     6
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u11b-4370-41053",
   "name": "Pre-ECNL Boys Southern Cal",
   "ours": [
@@ -991,6 +1010,18 @@
     "ecnl": [
      8,
      18
+    ]
+   },
+   {
+    "id": 133702,
+    "team": "LAFC So Cal Pre White II",
+    "ours": [
+     10,
+     22
+    ],
+    "ecnl": [
+     9,
+     19
     ]
    }
   ]
@@ -5644,6 +5675,30 @@
      12,
      18
     ]
+   },
+   {
+    "id": 95056,
+    "team": "NC Fusion",
+    "ours": [
+     13,
+     5
+    ],
+    "ecnl": [
+     12,
+     2
+    ]
+   },
+   {
+    "id": 135346,
+    "team": "Villarreal Force Academy",
+    "ours": [
+     12,
+     1
+    ],
+    "ecnl": [
+     11,
+     1
+    ]
    }
   ]
  },
@@ -5970,6 +6025,37 @@
    113337,
    94670,
    134862
+  ]
+ },
+ {
+  "conf": "u14b-4353-40714",
+  "name": "ECNL RL Boys Northwest",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 94527,
+    "team": "PacNW",
+    "ours": [
+     10,
+     28
+    ],
+    "ecnl": [
+     9,
+     25
+    ]
+   },
+   {
+    "id": 133797,
+    "team": "Whatcom FC Rangers -",
+    "ours": [
+     12,
+     17
+    ],
+    "ecnl": [
+     11,
+     17
+    ]
+   }
   ]
  },
  {
@@ -20774,8 +20860,8 @@
   "name": "ECNL RL Girls Carolinas",
   "ours": [
    80894,
-   131168,
    131306,
+   131168,
    69225,
    132378,
    81275,
@@ -20793,6 +20879,37 @@
    134666,
    129053,
    81275
+  ]
+ },
+ {
+  "conf": "u16g-4296-40752",
+  "name": "ECNL RL Girls Carolinas",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 131168,
+    "team": "Charlotte SA Blue",
+    "ours": [
+     10,
+     24
+    ],
+    "ecnl": [
+     9,
+     24
+    ]
+   },
+   {
+    "id": 131306,
+    "team": "Charlotte SA White",
+    "ours": [
+     10,
+     25
+    ],
+    "ecnl": [
+     9,
+     22
+    ]
+   }
   ]
  },
  {
