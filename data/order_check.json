@@ -10574,6 +10574,65 @@
   ]
  },
  {
+  "conf": "u16b-4350-40662",
+  "name": "ECNL RL Boys Mid-America",
+  "ours": [
+   134792,
+   112533,
+   81752,
+   133762,
+   133338,
+   94941,
+   134012,
+   133895,
+   134647,
+   134108
+  ],
+  "ecnl": [
+   134792,
+   112533,
+   81752,
+   133338,
+   133762,
+   94941,
+   134012,
+   134647,
+   133895,
+   134108
+  ]
+ },
+ {
+  "conf": "u16b-4350-40662",
+  "name": "ECNL RL Boys Mid-America",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 133762,
+    "team": "North Georgia Soccer Academy",
+    "ours": [
+     14,
+     20
+    ],
+    "ecnl": [
+     13,
+     17
+    ]
+   },
+   {
+    "id": 134647,
+    "team": "FC Alliance TN",
+    "ours": [
+     15,
+     10
+    ],
+    "ecnl": [
+     14,
+     10
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u16b-4351-41154",
   "name": "ECNL RL Boys NorCal",
   "ours": [
