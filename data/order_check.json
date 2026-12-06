@@ -121,6 +121,18 @@
   "kind": "points",
   "teams": [
    {
+    "id": 97207,
+    "team": "AHFC Pre-ECNL STXCL B2015/16",
+    "ours": [
+     12,
+     30
+    ],
+    "ecnl": [
+     11,
+     27
+    ]
+   },
+   {
     "id": 131321,
     "team": "RISE SC Pre-ECNL STXCL B2015/16 Volt",
     "ours": [
@@ -355,6 +367,18 @@
     ]
    },
    {
+    "id": 132330,
+    "team": "Barca Academy Austin Pre-ECNL STXCL B2015/16 Blue",
+    "ours": [
+     12,
+     16
+    ],
+    "ecnl": [
+     11,
+     16
+    ]
+   },
+   {
     "id": 128222,
     "team": "San Antonio FC Pre-ECNL STXCL B2015/16",
     "ours": [
@@ -491,6 +515,37 @@
    132586,
    132157,
    125387
+  ]
+ },
+ {
+  "conf": "u11b-4331-42126",
+  "name": "Pre-ECNL Boys STXCL",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 132157,
+    "team": "JSA FC Pre-ECNL STXCL B2015/16",
+    "ours": [
+     10,
+     16
+    ],
+    "ecnl": [
+     9,
+     13
+    ]
+   },
+   {
+    "id": 125387,
+    "team": "Sting CC Pre-ECNL STXCL B2015/16 Korenek",
+    "ours": [
+     10,
+     6
+    ],
+    "ecnl": [
+     9,
+     6
+    ]
+   }
   ]
  },
  {
@@ -1389,6 +1444,37 @@
   ]
  },
  {
+  "conf": "u12b-4331-42132",
+  "name": "Pre-ECNL Boys STXCL",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 133748,
+    "team": "HTX S Pre-ECNL STXCL B2014/15 I",
+    "ours": [
+     12,
+     33
+    ],
+    "ecnl": [
+     11,
+     30
+    ]
+   },
+   {
+    "id": 87502,
+    "team": "AHFC Central Pre-ECNL STXCL B2014/15",
+    "ours": [
+     12,
+     1
+    ],
+    "ecnl": [
+     11,
+     1
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u12b-4331-42138",
   "name": "Pre-ECNL Boys STXCL",
   "ours": [
@@ -1505,6 +1591,37 @@
    131177,
    131664,
    133251
+  ]
+ },
+ {
+  "conf": "u12b-4331-42119",
+  "name": "Pre-ECNL Boys STXCL",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 131197,
+    "team": "FC Westlake Pre-ECNL STXCL B2014/15 White",
+    "ours": [
+     11,
+     18
+    ],
+    "ecnl": [
+     10,
+     15
+    ]
+   },
+   {
+    "id": 131664,
+    "team": "San Antonio City SC Pre-ECNL STXCL B2014/15 Red",
+    "ours": [
+     11,
+     4
+    ],
+    "ecnl": [
+     10,
+     4
+    ]
+   }
   ]
  },
  {
@@ -2706,6 +2823,37 @@
    135307,
    114650,
    117143
+  ]
+ },
+ {
+  "conf": "u13b-4281-41757",
+  "name": "ECNL Boys New England",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 117143,
+    "team": "FSA FC",
+    "ours": [
+     11,
+     23
+    ],
+    "ecnl": [
+     10,
+     20
+    ]
+   },
+   {
+    "id": 114650,
+    "team": "Connecticut FC United",
+    "ours": [
+     11,
+     1
+    ],
+    "ecnl": [
+     10,
+     1
+    ]
+   }
   ]
  },
  {
@@ -11248,6 +11396,37 @@
   ]
  },
  {
+  "conf": "u19b-4324-41516",
+  "name": "ECNL RL Boys GLA",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 130711,
+    "team": "Lexington Sporting Club",
+    "ours": [
+     2,
+     6
+    ],
+    "ecnl": [
+     1,
+     3
+    ]
+   },
+   {
+    "id": 71184,
+    "team": "Cincinnati Elite FC",
+    "ours": [
+     2,
+     0
+    ],
+    "ecnl": [
+     1,
+     0
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u19b-4335-40622",
   "name": "ECNL RL Boys Chicago Metro",
   "ours": [
@@ -17787,14 +17966,14 @@
   "ours": [
    120867,
    119254,
+   137539,
    119067,
    119144,
    119159,
-   119347,
    124951,
    137518,
-   137539,
    137623,
+   119347,
    119119,
    137551
   ],
@@ -17811,6 +17990,37 @@
    119159,
    119347,
    137518
+  ]
+ },
+ {
+  "conf": "u15g-4318-42309",
+  "name": "ECNL RL Girls Twin Cities",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 137539,
+    "team": "Manitou FC",
+    "ours": [
+     1,
+     3
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   },
+   {
+    "id": 119347,
+    "team": "St Croix",
+    "ours": [
+     1,
+     0
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   }
   ]
  },
  {
