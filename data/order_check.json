@@ -116,10 +116,73 @@
   ]
  },
  {
+  "conf": "u11b-4331-42128",
+  "name": "Pre-ECNL Boys STXCL",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 131321,
+    "team": "RISE SC Pre-ECNL STXCL B2015/16 Volt",
+    "ours": [
+     11,
+     21
+    ],
+    "ecnl": [
+     10,
+     21
+    ]
+   },
+   {
+    "id": 133743,
+    "team": "HTX N Pre-ECNL STXCL B2015/16",
+    "ours": [
+     11,
+     16
+    ],
+    "ecnl": [
+     10,
+     15
+    ]
+   }
+  ]
+ },
+ {
+  "conf": "u11b-4331-42131",
+  "name": "Pre-ECNL Boys STXCL",
+  "ours": [
+   133744,
+   97205,
+   129410,
+   131322,
+   118229,
+   128319
+  ],
+  "ecnl": [
+   133744,
+   97205,
+   129410,
+   131322,
+   128319,
+   118229
+  ]
+ },
+ {
   "conf": "u11b-4331-42131",
   "name": "Pre-ECNL Boys STXCL",
   "kind": "points",
   "teams": [
+   {
+    "id": 133744,
+    "team": "HTX S Pre-ECNL STXCL B2015/16",
+    "ours": [
+     11,
+     23
+    ],
+    "ecnl": [
+     10,
+     20
+    ]
+   },
    {
     "id": 131322,
     "team": "RISE SC Pre-ECNL STXCL B2015/16 Vivid",
@@ -130,6 +193,30 @@
     "ecnl": [
      10,
      14
+    ]
+   },
+   {
+    "id": 128319,
+    "team": "SG1 Pre-ECNL STXCL B2015/16",
+    "ours": [
+     11,
+     5
+    ],
+    "ecnl": [
+     10,
+     5
+    ]
+   },
+   {
+    "id": 118229,
+    "team": "AHFC Central Pre-ECNL STXCL B2015/16",
+    "ours": [
+     11,
+     6
+    ],
+    "ecnl": [
+     10,
+     3
     ]
    }
   ]
@@ -203,10 +290,53 @@
   ]
  },
  {
+  "conf": "u11b-4331-42116",
+  "name": "Pre-ECNL Boys STXCL",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 133229,
+    "team": "Lonestar ATX Pre-ECNL STXCL B2015/16 Red",
+    "ours": [
+     11,
+     31
+    ],
+    "ecnl": [
+     10,
+     28
+    ]
+   },
+   {
+    "id": 131194,
+    "team": "FC Westlake Pre-ECNL STXCL B2015/16 Blue",
+    "ours": [
+     11,
+     18
+    ],
+    "ecnl": [
+     10,
+     17
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u11b-4331-42118",
   "name": "Pre-ECNL Boys STXCL",
   "kind": "points",
   "teams": [
+   {
+    "id": 133236,
+    "team": "Lonestar ATX STH Pre-ECNL STXCL B2015/16 Red A",
+    "ours": [
+     10,
+     24
+    ],
+    "ecnl": [
+     9,
+     21
+    ]
+   },
    {
     "id": 133232,
     "team": "Lonestar ATX NTH Pre-ECNL STXCL B2015/16 Red A",
@@ -217,6 +347,30 @@
     "ecnl": [
      10,
      13
+    ]
+   },
+   {
+    "id": 131186,
+    "team": "TC Premier SC Pre-ECNL STXCL B2015/16",
+    "ours": [
+     11,
+     7
+    ],
+    "ecnl": [
+     10,
+     7
+    ]
+   },
+   {
+    "id": 132331,
+    "team": "Barca Academy Austin Pre-ECNL STXCL B2015/16 Black",
+    "ours": [
+     11,
+     4
+    ],
+    "ecnl": [
+     10,
+     4
     ]
    }
   ]
@@ -9337,8 +9491,8 @@
    135555,
    130562,
    55422,
-   114847,
    134712,
+   114847,
    135757,
    78319,
    135725,
@@ -9355,6 +9509,37 @@
    135725,
    62776,
    55422
+  ]
+ },
+ {
+  "conf": "u16b-4347-40632",
+  "name": "ECNL RL Boys Frontier",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 134712,
+    "team": "Arkansas Comets FC",
+    "ours": [
+     17,
+     26
+    ],
+    "ecnl": [
+     16,
+     23
+    ]
+   },
+   {
+    "id": 135757,
+    "team": "Kernow Storm FC",
+    "ours": [
+     14,
+     13
+    ],
+    "ecnl": [
+     13,
+     13
+    ]
+   }
   ]
  },
  {
@@ -12761,6 +12946,70 @@
    47980,
    97288,
    48505
+  ]
+ },
+ {
+  "conf": "u19b-4357-41699",
+  "name": "ECNL RL Boys Virginia",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 47715,
+    "team": "VSA",
+    "ours": [
+     9,
+     23
+    ],
+    "ecnl": [
+     8,
+     20
+    ]
+   }
+  ]
+ },
+ {
+  "conf": "u19b-4357-41693",
+  "name": "ECNL RL Boys Virginia",
+  "ours": [
+   133825,
+   134321,
+   60208,
+   135535,
+   134245,
+   66653,
+   14959,
+   14498,
+   135105
+  ],
+  "ecnl": [
+   134321,
+   133825,
+   60208,
+   135535,
+   134245,
+   66653,
+   14959,
+   14498,
+   135105
+  ]
+ },
+ {
+  "conf": "u19b-4357-41693",
+  "name": "ECNL RL Boys Virginia",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 134321,
+    "team": "Great Falls Reston Soccer Club",
+    "ours": [
+     9,
+     20
+    ],
+    "ecnl": [
+     8,
+     20
+    ]
+   }
   ]
  },
  {
@@ -24213,8 +24462,8 @@
   "conf": "u19g-4311-41488",
   "name": "ECNL RL Girls Northwest",
   "ours": [
+   89841,
    130027,
-   133508,
    134870,
    134984,
    135840,
@@ -24222,8 +24471,8 @@
    73022,
    81534,
    81734,
-   89841,
-   94533
+   94533,
+   133508
   ],
   "ecnl": [
    134984,
@@ -24237,6 +24486,37 @@
    134870,
    73022,
    81534
+  ]
+ },
+ {
+  "conf": "u19g-4311-41488",
+  "name": "ECNL RL Girls Northwest",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 89841,
+    "team": "Whatcom FC Rangers -",
+    "ours": [
+     1,
+     3
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   },
+   {
+    "id": 133508,
+    "team": "Northwest United FC",
+    "ours": [
+     1,
+     0
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   }
   ]
  },
  {
