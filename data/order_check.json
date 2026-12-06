@@ -2875,6 +2875,25 @@
   ]
  },
  {
+  "conf": "u13b-4280-40485",
+  "name": "ECNL Boys Mountain",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 134896,
+    "team": "NM Rapids SC",
+    "ours": [
+     1,
+     0
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u13b-4280-40479",
   "name": "ECNL Boys Mountain",
   "ours": [
@@ -2892,6 +2911,25 @@
    128818,
    132855,
    132173
+  ]
+ },
+ {
+  "conf": "u13b-4280-40479",
+  "name": "ECNL Boys Mountain",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 133168,
+    "team": "La Roca FC",
+    "ours": [
+     9,
+     19
+    ],
+    "ecnl": [
+     8,
+     16
+    ]
+   }
   ]
  },
  {
