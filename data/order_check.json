@@ -1746,6 +1746,37 @@
   ]
  },
  {
+  "conf": "u12b-4364-40818",
+  "name": "Pre-ECNL Boys New England",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 117145,
+    "team": "FSA FC Pre-ECNL B2014/15",
+    "ours": [
+     9,
+     19
+    ],
+    "ecnl": [
+     8,
+     16
+    ]
+   },
+   {
+    "id": 114652,
+    "team": "Connecticut FC United Pre I",
+    "ours": [
+     9,
+     1
+    ],
+    "ecnl": [
+     8,
+     1
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u12b-4364-40820",
   "name": "Pre-ECNL Boys New England",
   "ours": [
@@ -4706,6 +4737,37 @@
   ]
  },
  {
+  "conf": "u14b-4346-41007",
+  "name": "ECNL RL Boys Florida",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 134358,
+    "team": "AC Florida Tropical",
+    "ours": [
+     7,
+     3
+    ],
+    "ecnl": [
+     6,
+     0
+    ]
+   },
+   {
+    "id": 95509,
+    "team": "Athletic Club Florida",
+    "ours": [
+     7,
+     0
+    ],
+    "ecnl": [
+     6,
+     0
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u14b-4346-41001",
   "name": "ECNL RL Boys Florida",
   "ours": [
@@ -5360,15 +5422,34 @@
   ]
  },
  {
+  "conf": "u15b-4275-40457",
+  "name": "ECNL Boys Heartland",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 136138,
+    "team": "Sporting Nebraska FC",
+    "ours": [
+     12,
+     5
+    ],
+    "ecnl": [
+     11,
+     5
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u15b-4275-40451",
   "name": "ECNL Boys Heartland",
   "ours": [
    114373,
+   112787,
    136339,
    136409,
    82020,
-   95651,
-   112787
+   95651
   ],
   "ecnl": [
    114373,
@@ -5377,6 +5458,25 @@
    82020,
    136339,
    112787
+  ]
+ },
+ {
+  "conf": "u15b-4275-40451",
+  "name": "ECNL Boys Heartland",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 112787,
+    "team": "St. Louis Stars SC",
+    "ours": [
+     2,
+     3
+    ],
+    "ecnl": [
+     1,
+     0
+    ]
+   }
   ]
  },
  {
@@ -5848,12 +5948,12 @@
   "name": "ECNL RL Boys GLA",
   "ours": [
    130708,
-   94544,
    81320,
+   94776,
+   94544,
    71186,
    130379,
    131153,
-   94776,
    81152,
    94630,
    81502
@@ -5889,6 +5989,18 @@
     ]
    },
    {
+    "id": 94544,
+    "team": "Columbus Force",
+    "ours": [
+     2,
+     3
+    ],
+    "ecnl": [
+     1,
+     3
+    ]
+   },
+   {
     "id": 71186,
     "team": "Cincinnati Elite FC",
     "ours": [
@@ -5898,6 +6010,42 @@
     "ecnl": [
      1,
      3
+    ]
+   },
+   {
+    "id": 81320,
+    "team": "Ohio Premier",
+    "ours": [
+     2,
+     6
+    ],
+    "ecnl": [
+     1,
+     3
+    ]
+   },
+   {
+    "id": 94776,
+    "team": "Ohio Galaxies FC",
+    "ours": [
+     2,
+     3
+    ],
+    "ecnl": [
+     1,
+     0
+    ]
+   },
+   {
+    "id": 81502,
+    "team": "FC Pride Elite",
+    "ours": [
+     2,
+     0
+    ],
+    "ecnl": [
+     1,
+     0
     ]
    }
   ]
@@ -5982,12 +6130,12 @@
   "ours": [
    119250,
    137429,
-   119278,
+   137471,
    119338,
    119472,
-   137471,
    137590,
    137624,
+   119278,
    119143,
    137567
   ],
@@ -6046,11 +6194,35 @@
     ]
    },
    {
+    "id": 137471,
+    "team": "Fusion Soccer Club",
+    "ours": [
+     1,
+     3
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   },
+   {
     "id": 119250,
     "team": "North Surf",
     "ours": [
      1,
      3
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   },
+   {
+    "id": 119278,
+    "team": "Salvo SC",
+    "ours": [
+     1,
+     0
     ],
     "ecnl": [
      0,
@@ -9782,6 +9954,37 @@
   ]
  },
  {
+  "conf": "u17b-4347-40633",
+  "name": "ECNL RL Boys Frontier",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 114846,
+    "team": "OK Energy FC Frontier",
+    "ours": [
+     14,
+     27
+    ],
+    "ecnl": [
+     13,
+     26
+    ]
+   },
+   {
+    "id": 72542,
+    "team": "Oklahoma Cosmos",
+    "ours": [
+     13,
+     22
+    ],
+    "ecnl": [
+     12,
+     21
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u17b-4348-41604",
   "name": "ECNL RL Boys Golden State",
   "ours": [
@@ -12349,8 +12552,8 @@
   "conf": "u11g-4381-41016",
   "name": "Pre-ECNL Girls Florida",
   "ours": [
-   113966,
    113640,
+   113966,
    133360,
    132714,
    132122,
@@ -12367,6 +12570,37 @@
    132169,
    135933,
    132714
+  ]
+ },
+ {
+  "conf": "u11g-4381-41016",
+  "name": "Pre-ECNL Girls Florida",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 113640,
+    "team": "Sporting SA JAX Pre-ECNL G2015/16",
+    "ours": [
+     7,
+     17
+    ],
+    "ecnl": [
+     6,
+     14
+    ]
+   },
+   {
+    "id": 132169,
+    "team": "SWFL PREMIER FC PRE-ECNL G2015/16",
+    "ours": [
+     5,
+     3
+    ],
+    "ecnl": [
+     4,
+     3
+    ]
+   }
   ]
  },
  {
@@ -16948,12 +17182,12 @@
   "ours": [
    68048,
    64302,
+   134021,
    117926,
    136455,
-   40112,
    71229,
    95378,
-   134021
+   40112
   ],
   "ecnl": [
    68048,
@@ -16964,6 +17198,37 @@
    136455,
    95378,
    134021
+  ]
+ },
+ {
+  "conf": "u15g-4310-41920",
+  "name": "ECNL RL Girls Northeast",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 40112,
+    "team": "Manhattan SC",
+    "ours": [
+     1,
+     0
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   },
+   {
+    "id": 134021,
+    "team": "PDA SCP",
+    "ours": [
+     3,
+     3
+    ],
+    "ecnl": [
+     2,
+     0
+    ]
+   }
   ]
  },
  {
