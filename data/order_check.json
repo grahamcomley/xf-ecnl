@@ -5365,11 +5365,11 @@
   "conf": "u15b-4324-41508",
   "name": "ECNL RL Boys GLA",
   "ours": [
-   130580,
    136433,
+   133890,
+   130580,
    130404,
    130474,
-   133890,
    94414,
    94415,
    87825,
@@ -5385,6 +5385,37 @@
    87825,
    81007,
    94414
+  ]
+ },
+ {
+  "conf": "u15b-4324-41508",
+  "name": "ECNL RL Boys GLA",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 130580,
+    "team": "Canton Force",
+    "ours": [
+     3,
+     6
+    ],
+    "ecnl": [
+     2,
+     6
+    ]
+   },
+   {
+    "id": 133890,
+    "team": "Liverpool FC-IA Michigan Central",
+    "ours": [
+     3,
+     6
+    ],
+    "ecnl": [
+     2,
+     3
+    ]
+   }
   ]
  },
  {
