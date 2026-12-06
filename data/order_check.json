@@ -2769,37 +2769,6 @@
   ]
  },
  {
-  "conf": "u13b-4261-41130",
-  "name": "ECNL RL Boys STXCL",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 132497,
-    "team": "TC Premier SC ECNL RL STXCL B2013/14",
-    "ours": [
-     10,
-     23
-    ],
-    "ecnl": [
-     9,
-     20
-    ]
-   },
-   {
-    "id": 112171,
-    "team": "SAFC ECNL RL STXCL B2013/14",
-    "ours": [
-     11,
-     10
-    ],
-    "ecnl": [
-     10,
-     10
-    ]
-   }
-  ]
- },
- {
   "conf": "u13b-4273-40437",
   "name": "ECNL Boys Far West",
   "ours": [
@@ -2819,37 +2788,6 @@
    116425,
    132509,
    112351
-  ]
- },
- {
-  "conf": "u13b-4273-40437",
-  "name": "ECNL Boys Far West",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 113973,
-    "team": "Idaho Rush",
-    "ours": [
-     12,
-     23
-    ],
-    "ecnl": [
-     11,
-     22
-    ]
-   },
-   {
-    "id": 132627,
-    "team": "Boise Timbers",
-    "ours": [
-     12,
-     19
-    ],
-    "ecnl": [
-     11,
-     18
-    ]
-   }
   ]
  },
  {
@@ -2885,37 +2823,6 @@
   ]
  },
  {
-  "conf": "u13b-4275-41396",
-  "name": "ECNL Boys Heartland",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 131944,
-    "team": "Missouri Rush",
-    "ours": [
-     11,
-     7
-    ],
-    "ecnl": [
-     10,
-     4
-    ]
-   },
-   {
-    "id": 136140,
-    "team": "Sporting Nebraska FC",
-    "ours": [
-     12,
-     1
-    ],
-    "ecnl": [
-     11,
-     1
-    ]
-   }
-  ]
- },
- {
   "conf": "u13b-4276-40467",
   "name": "ECNL Boys Mid-America",
   "ours": [
@@ -2944,95 +2851,6 @@
   ]
  },
  {
-  "conf": "u13b-4277-40461",
-  "name": "ECNL Boys Mid-Atlantic",
-  "ours": [
-   131386,
-   134210,
-   133051,
-   133818,
-   132354,
-   132030,
-   132527,
-   135510,
-   112978,
-   131411,
-   132394,
-   135351,
-   134669
-  ],
-  "ecnl": [
-   131386,
-   134210,
-   133051,
-   133818,
-   132354,
-   132030,
-   112978,
-   132527,
-   135510,
-   131411,
-   132394,
-   135351,
-   134669
-  ]
- },
- {
-  "conf": "u13b-4277-40461",
-  "name": "ECNL Boys Mid-Atlantic",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 131386,
-    "team": "Charlotte SA Academy",
-    "ours": [
-     10,
-     27
-    ],
-    "ecnl": [
-     9,
-     24
-    ]
-   },
-   {
-    "id": 133818,
-    "team": "Richmond United",
-    "ours": [
-     12,
-     26
-    ],
-    "ecnl": [
-     11,
-     23
-    ]
-   },
-   {
-    "id": 132354,
-    "team": "NCFC Youth Academy",
-    "ours": [
-     10,
-     16
-    ],
-    "ecnl": [
-     9,
-     16
-    ]
-   },
-   {
-    "id": 112978,
-    "team": "NC Fusion",
-    "ours": [
-     8,
-     9
-    ],
-    "ecnl": [
-     7,
-     9
-    ]
-   }
-  ]
- },
- {
   "conf": "u13b-4279-40473",
   "name": "ECNL Boys Midwest",
   "ours": [
@@ -3057,43 +2875,6 @@
   ]
  },
  {
-  "conf": "u13b-4280-40485",
-  "name": "ECNL Boys Mountain",
-  "ours": [
-   131683,
-   116016,
-   131890,
-   134896,
-   130965
-  ],
-  "ecnl": [
-   131683,
-   131890,
-   116016,
-   134896,
-   130965
-  ]
- },
- {
-  "conf": "u13b-4280-40485",
-  "name": "ECNL Boys Mountain",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 116016,
-    "team": "El Paso Locomotive",
-    "ours": [
-     1,
-     3
-    ],
-    "ecnl": [
-     0,
-     0
-    ]
-   }
-  ]
- },
- {
   "conf": "u13b-4280-40479",
   "name": "ECNL Boys Mountain",
   "ours": [
@@ -3107,29 +2888,10 @@
   "ecnl": [
    133168,
    134419,
+   133046,
    128818,
    132855,
-   133046,
    132173
-  ]
- },
- {
-  "conf": "u13b-4280-40479",
-  "name": "ECNL Boys Mountain",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 128818,
-    "team": "Avalanche",
-    "ours": [
-     9,
-     9
-    ],
-    "ecnl": [
-     8,
-     9
-    ]
-   }
   ]
  },
  {
@@ -3184,9 +2946,9 @@
   "ecnl": [
    91703,
    115685,
-   133136,
    134254,
    135474,
+   133136,
    112981,
    113141,
    134992,
@@ -3194,37 +2956,6 @@
    131025,
    134943,
    134194
-  ]
- },
- {
-  "conf": "u13b-4282-40503",
-  "name": "ECNL Boys North Atlantic",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 133136,
-    "team": "STA",
-    "ours": [
-     11,
-     20
-    ],
-    "ecnl": [
-     10,
-     20
-    ]
-   },
-   {
-    "id": 134254,
-    "team": "Potomac Soccer Association",
-    "ours": [
-     10,
-     21
-    ],
-    "ecnl": [
-     9,
-     18
-    ]
-   }
   ]
  },
  {
@@ -3257,47 +2988,16 @@
    132647,
    132467,
    113198,
+   131240,
+   114289,
    114181,
    99191,
    131730,
    125866,
-   104729,
    125796,
+   104729,
    132006,
-   109540,
-   131240,
-   114289
-  ]
- },
- {
-  "conf": "u13b-4283-40509",
-  "name": "ECNL Boys Northern Cal",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 99191,
-    "team": "River Islands Surf",
-    "ours": [
-     10,
-     9
-    ],
-    "ecnl": [
-     9,
-     8
-    ]
-   },
-   {
-    "id": 125796,
-    "team": "Santa Clara Sporting",
-    "ours": [
-     9,
-     5
-    ],
-    "ecnl": [
-     8,
-     4
-    ]
-   }
+   109540
   ]
  },
  {
@@ -3491,61 +3191,6 @@
   ]
  },
  {
-  "conf": "u13b-4336-40653",
-  "name": "ECNL RL Boys Heartland",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 132543,
-    "team": "Kansas City Surf",
-    "ours": [
-     10,
-     27
-    ],
-    "ecnl": [
-     9,
-     24
-    ]
-   },
-   {
-    "id": 132705,
-    "team": "Toca Fusion Elite",
-    "ours": [
-     10,
-     24
-    ],
-    "ecnl": [
-     9,
-     21
-    ]
-   },
-   {
-    "id": 136335,
-    "team": "Union KC Soccer Club Red",
-    "ours": [
-     10,
-     9
-    ],
-    "ecnl": [
-     9,
-     9
-    ]
-   },
-   {
-    "id": 136333,
-    "team": "Union KC Soccer Club Navy",
-    "ours": [
-     10,
-     6
-    ],
-    "ecnl": [
-     9,
-     6
-    ]
-   }
-  ]
- },
- {
   "conf": "u13b-4336-40647",
   "name": "ECNL RL Boys Heartland",
   "ours": [
@@ -3566,37 +3211,6 @@
   ]
  },
  {
-  "conf": "u13b-4338-42355",
-  "name": "ECNL RL Boys GMA",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 120241,
-    "team": "TKO Premier SC",
-    "ours": [
-     11,
-     33
-    ],
-    "ecnl": [
-     10,
-     30
-    ]
-   },
-   {
-    "id": 100101,
-    "team": "Michigan Burn",
-    "ours": [
-     11,
-     23
-    ],
-    "ecnl": [
-     10,
-     23
-    ]
-   }
-  ]
- },
- {
   "conf": "u13b-4339-40737",
   "name": "ECNL RL Boys Twin Cities",
   "ours": [
@@ -3608,8 +3222,8 @@
    137548,
    137121,
    137512,
-   136502,
    137474,
+   136502,
    137566,
    75588,
    137669,
@@ -3687,46 +3301,15 @@
   "ecnl": [
    114951,
    133947,
-   111796,
+   134451,
    133731,
+   111796,
    136445,
    133339,
    117925,
    131966,
    134086,
-   134451,
    134228
-  ]
- },
- {
-  "conf": "u13b-4341-42027",
-  "name": "ECNL RL Boys Northeast",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 133947,
-    "team": "Western United Pioneers FC",
-    "ours": [
-     9,
-     24
-    ],
-    "ecnl": [
-     8,
-     21
-    ]
-   },
-   {
-    "id": 111796,
-    "team": "Brentwood SC",
-    "ours": [
-     12,
-     22
-    ],
-    "ecnl": [
-     11,
-     22
-    ]
-   }
   ]
  },
  {
@@ -3775,8 +3358,8 @@
   "ecnl": [
    135334,
    133144,
-   134270,
    113142,
+   134270,
    91704,
    134216,
    135002,
@@ -3787,133 +3370,6 @@
    134955,
    133261,
    126585
-  ]
- },
- {
-  "conf": "u13b-4342-40683",
-  "name": "ECNL RL Boys North Atlantic",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 133144,
-    "team": "STA",
-    "ours": [
-     12,
-     30
-    ],
-    "ecnl": [
-     11,
-     27
-    ]
-   },
-   {
-    "id": 134270,
-    "team": "Potomac Soccer Association",
-    "ours": [
-     10,
-     21
-    ],
-    "ecnl": [
-     9,
-     21
-    ]
-   },
-   {
-    "id": 113142,
-    "team": "World Class FC",
-    "ours": [
-     7,
-     16
-    ],
-    "ecnl": [
-     6,
-     13
-    ]
-   },
-   {
-    "id": 91704,
-    "team": "Pipeline SC",
-    "ours": [
-     11,
-     21
-    ],
-    "ecnl": [
-     10,
-     21
-    ]
-   },
-   {
-    "id": 134216,
-    "team": "Delaware FC",
-    "ours": [
-     11,
-     20
-    ],
-    "ecnl": [
-     10,
-     17
-    ]
-   },
-   {
-    "id": 135002,
-    "team": "Philadelphia Ukrainian Nationals",
-    "ours": [
-     12,
-     15
-    ],
-    "ecnl": [
-     11,
-     15
-    ]
-   },
-   {
-    "id": 131791,
-    "team": "PDA",
-    "ours": [
-     12,
-     14
-    ],
-    "ecnl": [
-     11,
-     11
-    ]
-   },
-   {
-    "id": 126585,
-    "team": "PSA Monmouth",
-    "ours": [
-     12,
-     6
-    ],
-    "ecnl": [
-     11,
-     6
-    ]
-   },
-   {
-    "id": 135476,
-    "team": "Penn Fusion Soccer Academy",
-    "ours": [
-     11,
-     7
-    ],
-    "ecnl": [
-     10,
-     4
-    ]
-   },
-   {
-    "id": 134955,
-    "team": "Match Fit Surf",
-    "ours": [
-     11,
-     0
-    ],
-    "ecnl": [
-     10,
-     0
-    ]
-   }
   ]
  },
  {
@@ -3963,40 +3419,9 @@
    131550,
    132856,
    134437,
+   134901,
    116011,
-   112802,
-   134901
-  ]
- },
- {
-  "conf": "u13b-4343-40671",
-  "name": "ECNL RL Boys Mountain",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 132423,
-    "team": "La Roca FC",
-    "ours": [
-     13,
-     26
-    ],
-    "ecnl": [
-     12,
-     23
-    ]
-   },
-   {
-    "id": 134901,
-    "team": "NM Rapids SC",
-    "ours": [
-     1,
-     0
-    ],
-    "ecnl": [
-     0,
-     0
-    ]
-   }
+   112802
   ]
  },
  {
@@ -4038,125 +3463,15 @@
   ],
   "ecnl": [
    132029,
-   131187,
    131291,
+   131187,
    132028,
-   112979,
-   134676,
-   132375,
    133014,
+   134676,
+   112979,
+   132375,
    132526,
    135345
-  ]
- },
- {
-  "conf": "u13b-4345-40611",
-  "name": "ECNL RL Boys Carolinas",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 131187,
-    "team": "Charlotte SA Blue",
-    "ours": [
-     13,
-     31
-    ],
-    "ecnl": [
-     12,
-     31
-    ]
-   },
-   {
-    "id": 131291,
-    "team": "Charlotte SA White",
-    "ours": [
-     13,
-     34
-    ],
-    "ecnl": [
-     12,
-     31
-    ]
-   },
-   {
-    "id": 132028,
-    "team": "NCFC Youth Premier",
-    "ours": [
-     11,
-     25
-    ],
-    "ecnl": [
-     10,
-     22
-    ]
-   },
-   {
-    "id": 134676,
-    "team": "Wilmington Hammerheads",
-    "ours": [
-     13,
-     11
-    ],
-    "ecnl": [
-     12,
-     8
-    ]
-   },
-   {
-    "id": 133014,
-    "team": "Jacksonville Hammerheads FC",
-    "ours": [
-     12,
-     11
-    ],
-    "ecnl": [
-     11,
-     0
-    ]
-   },
-   {
-    "id": 135345,
-    "team": "Villarreal Force Academy",
-    "ours": [
-     11,
-     0
-    ],
-    "ecnl": [
-     10,
-     0
-    ]
-   }
-  ]
- },
- {
-  "conf": "u13b-4346-41006",
-  "name": "ECNL RL Boys Florida",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 134359,
-    "team": "AC Florida Tropical",
-    "ours": [
-     6,
-     5
-    ],
-    "ecnl": [
-     5,
-     5
-    ]
-   },
-   {
-    "id": 113235,
-    "team": "Athletic Club Florida",
-    "ours": [
-     6,
-     3
-    ],
-    "ecnl": [
-     5,
-     0
-    ]
-   }
   ]
  },
  {
@@ -4206,68 +3521,13 @@
    131367,
    49856,
    115588,
-   135558,
+   75537,
    130553,
    134709,
    135753,
    107345,
-   75537,
+   135558,
    135728
-  ]
- },
- {
-  "conf": "u13b-4347-40629",
-  "name": "ECNL RL Boys Frontier",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 115588,
-    "team": "OK Energy FC Frontier",
-    "ours": [
-     14,
-     29
-    ],
-    "ecnl": [
-     13,
-     28
-    ]
-   },
-   {
-    "id": 75537,
-    "team": "Oklahoma Cosmos",
-    "ours": [
-     13,
-     17
-    ],
-    "ecnl": [
-     12,
-     16
-    ]
-   },
-   {
-    "id": 134709,
-    "team": "Arkansas Comets FC",
-    "ours": [
-     17,
-     13
-    ],
-    "ecnl": [
-     16,
-     10
-    ]
-   },
-   {
-    "id": 135753,
-    "team": "Kernow Storm FC",
-    "ours": [
-     15,
-     0
-    ],
-    "ecnl": [
-     14,
-     0
-    ]
-   }
   ]
  },
  {
@@ -4529,10 +3789,10 @@
    134336,
    129648,
    131353,
-   129416,
    132248,
-   131352,
+   129416,
    111246,
+   131352,
    131251,
    118781,
    131179,
@@ -4542,85 +3802,6 @@
    131483,
    69770,
    133273
-  ]
- },
- {
-  "conf": "u13b-4356-40743",
-  "name": "ECNL RL Boys Texas",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 129648,
-    "team": "Houstonians FC",
-    "ours": [
-     11,
-     24
-    ],
-    "ecnl": [
-     10,
-     24
-    ]
-   },
-   {
-    "id": 131353,
-    "team": "HTX S",
-    "ours": [
-     12,
-     24
-    ],
-    "ecnl": [
-     11,
-     21
-    ]
-   },
-   {
-    "id": 132248,
-    "team": "FC Dallas Youth",
-    "ours": [
-     13,
-     25
-    ],
-    "ecnl": [
-     12,
-     22
-    ]
-   },
-   {
-    "id": 111246,
-    "team": "SAFC",
-    "ours": [
-     10,
-     17
-    ],
-    "ecnl": [
-     9,
-     14
-    ]
-   },
-   {
-    "id": 131179,
-    "team": "Sting",
-    "ours": [
-     9,
-     9
-    ],
-    "ecnl": [
-     8,
-     9
-    ]
-   },
-   {
-    "id": 131626,
-    "team": "San Antonio City SC",
-    "ours": [
-     11,
-     0
-    ],
-    "ecnl": [
-     10,
-     0
-    ]
-   }
   ]
  },
  {
@@ -25605,35 +24786,35 @@
   "name": "MLS NEXT Academy Northeast",
   "ours": [
    9004,
+   9010,
    11098,
    9022,
    9052,
    9028,
    10880,
-   9010,
    9046,
    9058,
    10874,
    8142,
-   10886,
    8272,
-   9034
+   9034,
+   10886
   ],
   "ecnl": [
    9004,
+   9010,
    11098,
    9022,
    9052,
    10880,
-   9010,
    9046,
    9028,
    9058,
    10874,
    8142,
    8272,
-   10886,
-   9034
+   9034,
+   10886
   ]
  },
  {
