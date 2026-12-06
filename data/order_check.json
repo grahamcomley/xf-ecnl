@@ -5099,6 +5099,37 @@
   ]
  },
  {
+  "conf": "u14b-4343-40672",
+  "name": "ECNL RL Boys Mountain",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 132422,
+    "team": "La Roca FC",
+    "ours": [
+     14,
+     22
+    ],
+    "ecnl": [
+     13,
+     19
+    ]
+   },
+   {
+    "id": 116012,
+    "team": "El Paso Locomotive",
+    "ours": [
+     3,
+     0
+    ],
+    "ecnl": [
+     2,
+     0
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u14b-4344-40624",
   "name": "ECNL RL Boys Far West League Cup",
   "ours": [
@@ -10967,8 +10998,8 @@
    131807,
    60119,
    68805,
-   129034,
    69848,
+   129034,
    131458,
    68800
   ],
@@ -10984,6 +11015,37 @@
    69848,
    131458,
    129034
+  ]
+ },
+ {
+  "conf": "u17b-4355-40723",
+  "name": "ECNL RL Boys Southeast",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 67128,
+    "team": "Atlanta Fire United",
+    "ours": [
+     18,
+     46
+    ],
+    "ecnl": [
+     17,
+     43
+    ]
+   },
+   {
+    "id": 129034,
+    "team": "South Carolina Surf",
+    "ours": [
+     16,
+     12
+    ],
+    "ecnl": [
+     15,
+     12
+    ]
+   }
   ]
  },
  {
@@ -19164,8 +19226,8 @@
    134158,
    69697,
    71855,
-   134303,
-   134413
+   134413,
+   134303
   ],
   "ecnl": [
    134153,
@@ -19184,6 +19246,37 @@
    131832,
    69510,
    134413
+  ]
+ },
+ {
+  "conf": "u16g-4264-40560",
+  "name": "ECNL Girls Midwest",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 134158,
+    "team": "Michigan Hawks Magic",
+    "ours": [
+     14,
+     11
+    ],
+    "ecnl": [
+     13,
+     11
+    ]
+   },
+   {
+    "id": 134413,
+    "team": "MN Thunder Academy",
+    "ours": [
+     6,
+     3
+    ],
+    "ecnl": [
+     5,
+     0
+    ]
+   }
   ]
  },
  {
