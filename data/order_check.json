@@ -4791,37 +4791,6 @@
   ]
  },
  {
-  "conf": "u14b-4284-40522",
-  "name": "ECNL Boys Northwest",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 98188,
-    "team": "WA Premier",
-    "ours": [
-     10,
-     12
-    ],
-    "ecnl": [
-     9,
-     12
-    ]
-   },
-   {
-    "id": 92619,
-    "team": "XF 2",
-    "ours": [
-     10,
-     6
-    ],
-    "ecnl": [
-     9,
-     3
-    ]
-   }
-  ]
- },
- {
   "conf": "u14b-4285-40528",
   "name": "ECNL Boys Ohio Valley",
   "ours": [
@@ -5848,9 +5817,9 @@
    134862
   ],
   "ecnl": [
-   90879,
    94527,
    94796,
+   90879,
    133797,
    115709,
    93841,
@@ -5860,37 +5829,6 @@
    113337,
    94670,
    134862
-  ]
- },
- {
-  "conf": "u14b-4353-40714",
-  "name": "ECNL RL Boys Northwest",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 90879,
-    "team": "Eastside FC",
-    "ours": [
-     11,
-     28
-    ],
-    "ecnl": [
-     10,
-     28
-    ]
-   },
-   {
-    "id": 94796,
-    "team": "Seattle United",
-    "ours": [
-     9,
-     24
-    ],
-    "ecnl": [
-     8,
-     21
-    ]
-   }
   ]
  },
  {
