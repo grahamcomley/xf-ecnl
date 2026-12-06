@@ -4785,11 +4785,11 @@
    91715,
    134192,
    94610,
-   134261,
    112320,
+   134261,
    95034,
-   134990,
    112987,
+   134990,
    94432,
    134942
   ],
@@ -4806,6 +4806,37 @@
    134942,
    112320,
    112987
+  ]
+ },
+ {
+  "conf": "u14b-4282-40504",
+  "name": "ECNL Boys North Atlantic",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 112320,
+    "team": "Baltimore Celtic",
+    "ours": [
+     9,
+     12
+    ],
+    "ecnl": [
+     8,
+     9
+    ]
+   },
+   {
+    "id": 134990,
+    "team": "Philadelphia Ukrainian Nationals",
+    "ours": [
+     10,
+     7
+    ],
+    "ecnl": [
+     9,
+     7
+    ]
+   }
   ]
  },
  {
@@ -7106,11 +7137,35 @@
     ]
    },
    {
+    "id": 132804,
+    "team": "Toca Fusion Elite",
+    "ours": [
+     2,
+     6
+    ],
+    "ecnl": [
+     1,
+     3
+    ]
+   },
+   {
     "id": 136340,
     "team": "Union KC Soccer Club Navy",
     "ours": [
      2,
      1
+    ],
+    "ecnl": [
+     1,
+     0
+    ]
+   },
+   {
+    "id": 136341,
+    "team": "Union KC Soccer Club Red",
+    "ours": [
+     2,
+     0
     ],
     "ecnl": [
      1,
@@ -24337,8 +24392,8 @@
   "conf": "u19g-4296-40754",
   "name": "ECNL RL Girls Carolinas",
   "ours": [
-   59971,
    131308,
+   59971,
    131173,
    60003,
    46555,
@@ -24357,6 +24412,37 @@
    132335,
    134668,
    131173
+  ]
+ },
+ {
+  "conf": "u19g-4296-40754",
+  "name": "ECNL RL Girls Carolinas",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 131308,
+    "team": "Charlotte SA White",
+    "ours": [
+     10,
+     27
+    ],
+    "ecnl": [
+     9,
+     24
+    ]
+   },
+   {
+    "id": 131173,
+    "team": "Charlotte SA Blue",
+    "ours": [
+     10,
+     19
+    ],
+    "ecnl": [
+     9,
+     19
+    ]
+   }
   ]
  },
  {
