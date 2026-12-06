@@ -1005,8 +1005,8 @@
    132924,
    135946,
    133923,
-   113232,
    136473,
+   113232,
    131732,
    136438,
    135253,
@@ -1034,6 +1034,30 @@
   "name": "Pre-ECNL Boys Florida",
   "kind": "points",
   "teams": [
+   {
+    "id": 132449,
+    "team": "Wellington SC Pre-ECNL B2015/16",
+    "ours": [
+     9,
+     23
+    ],
+    "ecnl": [
+     8,
+     20
+    ]
+   },
+   {
+    "id": 113232,
+    "team": "Athletic Club Florida Pre",
+    "ours": [
+     6,
+     6
+    ],
+    "ecnl": [
+     5,
+     6
+    ]
+   },
    {
     "id": 131770,
     "team": "Parkland Soccer Club Pre-ECNL B2015/16",
@@ -3408,6 +3432,37 @@
   ]
  },
  {
+  "conf": "u13b-4336-40653",
+  "name": "ECNL RL Boys Heartland",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 132705,
+    "team": "Toca Fusion Elite",
+    "ours": [
+     11,
+     27
+    ],
+    "ecnl": [
+     10,
+     24
+    ]
+   },
+   {
+    "id": 136335,
+    "team": "Union KC Soccer Club Red",
+    "ours": [
+     11,
+     9
+    ],
+    "ecnl": [
+     10,
+     9
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u13b-4336-40647",
   "name": "ECNL RL Boys Heartland",
   "ours": [
@@ -4092,6 +4147,37 @@
    131460,
    132582,
    135853
+  ]
+ },
+ {
+  "conf": "u13b-4353-40713",
+  "name": "ECNL RL Boys Northwest",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 112192,
+    "team": "Wenatchee FA ECNL-RL B13/14 Black",
+    "ours": [
+     13,
+     30
+    ],
+    "ecnl": [
+     12,
+     27
+    ]
+   },
+   {
+    "id": 131460,
+    "team": "Spokane Shadow",
+    "ours": [
+     14,
+     2
+    ],
+    "ecnl": [
+     13,
+     2
+    ]
+   }
   ]
  },
  {
@@ -10812,6 +10898,37 @@
   ]
  },
  {
+  "conf": "u17b-4324-41510",
+  "name": "ECNL RL Boys GLA",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 130578,
+    "team": "Canton Force",
+    "ours": [
+     3,
+     7
+    ],
+    "ecnl": [
+     2,
+     4
+    ]
+   },
+   {
+    "id": 133887,
+    "team": "Liverpool FC IA Michigan Central",
+    "ours": [
+     3,
+     0
+    ],
+    "ecnl": [
+     2,
+     0
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u17b-4324-41515",
   "name": "ECNL RL Boys GLA",
   "ours": [
@@ -15487,8 +15604,8 @@
   "conf": "u13g-4296-40749",
   "name": "ECNL RL Girls Carolinas",
   "ours": [
-   132024,
    131302,
+   132024,
    131162,
    132374,
    132025,
@@ -15507,6 +15624,37 @@
    132024,
    132025,
    112977
+  ]
+ },
+ {
+  "conf": "u13g-4296-40749",
+  "name": "ECNL RL Girls Carolinas",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 131302,
+    "team": "Charlotte SA White",
+    "ours": [
+     10,
+     27
+    ],
+    "ecnl": [
+     9,
+     24
+    ]
+   },
+   {
+    "id": 131162,
+    "team": "Charlotte SA Blue",
+    "ours": [
+     9,
+     21
+    ],
+    "ecnl": [
+     8,
+     21
+    ]
+   }
   ]
  },
  {
