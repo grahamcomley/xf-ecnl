@@ -9319,15 +9319,34 @@
   ]
  },
  {
+  "conf": "u17b-4275-40459",
+  "name": "ECNL Boys Heartland",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 131680,
+    "team": "Gretna Elite Academy",
+    "ours": [
+     11,
+     25
+    ],
+    "ecnl": [
+     10,
+     22
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u17b-4275-40453",
   "name": "ECNL Boys Heartland",
   "ours": [
-   112783,
    136345,
    136402,
    67848,
    82022,
-   114371
+   114371,
+   112783
   ],
   "ecnl": [
    136402,
@@ -9336,6 +9355,25 @@
    112783,
    136345,
    114371
+  ]
+ },
+ {
+  "conf": "u17b-4275-40453",
+  "name": "ECNL Boys Heartland",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 112783,
+    "team": "St. Louis Stars SC",
+    "ours": [
+     1,
+     0
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   }
   ]
  },
  {
