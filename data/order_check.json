@@ -7827,6 +7827,18 @@
   "kind": "points",
   "teams": [
    {
+    "id": 131679,
+    "team": "Gretna Elite Academy",
+    "ours": [
+     11,
+     28
+    ],
+    "ecnl": [
+     10,
+     25
+    ]
+   },
+   {
     "id": 136137,
     "team": "Sporting Nebraska FC",
     "ours": [
@@ -7844,12 +7856,12 @@
   "conf": "u16b-4275-40452",
   "name": "ECNL Boys Heartland",
   "ours": [
-   116975,
    136342,
    136405,
    81717,
    82021,
-   114372
+   114372,
+   116975
   ],
   "ecnl": [
    136405,
@@ -7868,6 +7880,18 @@
    {
     "id": 114372,
     "team": "Missouri Rush",
+    "ours": [
+     1,
+     0
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   },
+   {
+    "id": 116975,
+    "team": "St. Louis Stars SC",
     "ours": [
      1,
      0
