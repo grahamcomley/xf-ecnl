@@ -1307,6 +1307,18 @@
     ]
    },
    {
+    "id": 127569,
+    "team": "AHFC Pre-ECNL STXCL B2014/15",
+    "ours": [
+     12,
+     19
+    ],
+    "ecnl": [
+     11,
+     19
+    ]
+   },
+   {
     "id": 131278,
     "team": "RISE SC Pre-ECNL STXCL B2014/15 Volt",
     "ours": [
@@ -1389,6 +1401,18 @@
   "name": "Pre-ECNL Boys STXCL",
   "kind": "points",
   "teams": [
+   {
+    "id": 133221,
+    "team": "Lonestar ATX NE Pre-ECNL STXCL B2014/15 Red A",
+    "ours": [
+     11,
+     31
+    ],
+    "ecnl": [
+     10,
+     28
+    ]
+   },
    {
     "id": 131196,
     "team": "FC Westlake Pre-ECNL STXCL B2014/15 Blue",
@@ -8230,8 +8254,8 @@
    81343,
    131808,
    79895,
-   129035,
    81339,
+   129035,
    82201
   ],
   "ecnl": [
@@ -8246,6 +8270,37 @@
    81343,
    129035,
    82201
+  ]
+ },
+ {
+  "conf": "u16b-4355-40722",
+  "name": "ECNL RL Boys Southeast",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 79895,
+    "team": "Atlanta Fire United",
+    "ours": [
+     19,
+     16
+    ],
+    "ecnl": [
+     18,
+     13
+    ]
+   },
+   {
+    "id": 129035,
+    "team": "South Carolina Surf",
+    "ours": [
+     16,
+     10
+    ],
+    "ecnl": [
+     15,
+     10
+    ]
+   }
   ]
  },
  {
