@@ -1273,8 +1273,8 @@
   "conf": "u12b-4331-42129",
   "name": "Pre-ECNL Boys STXCL",
   "ours": [
-   133747,
    128327,
+   133747,
    131278,
    127569,
    129645,
@@ -1304,6 +1304,18 @@
     "ecnl": [
      11,
      26
+    ]
+   },
+   {
+    "id": 128327,
+    "team": "SG1 Pre-ECNL STXCL B2014/15",
+    "ours": [
+     12,
+     27
+    ],
+    "ecnl": [
+     11,
+     24
     ]
    },
    {
@@ -1435,6 +1447,18 @@
     "ecnl": [
      11,
      12
+    ]
+   },
+   {
+    "id": 131661,
+    "team": "San Antonio City SC Pre-ECNL STXCL B2014/15 Gold",
+    "ours": [
+     12,
+     11
+    ],
+    "ecnl": [
+     11,
+     11
     ]
    }
   ]
@@ -2150,6 +2174,37 @@
     "ecnl": [
      7,
      1
+    ]
+   }
+  ]
+ },
+ {
+  "conf": "u12b-4380-41012",
+  "name": "Pre-ECNL Boys Florida",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 111018,
+    "team": "Space Coast United Pre-ECNL B2014/15",
+    "ours": [
+     8,
+     14
+    ],
+    "ecnl": [
+     7,
+     11
+    ]
+   },
+   {
+    "id": 137383,
+    "team": "Ormond Beach Soccer Club PRE-ECNL B2014/2015",
+    "ours": [
+     8,
+     3
+    ],
+    "ecnl": [
+     7,
+     3
     ]
    }
   ]
