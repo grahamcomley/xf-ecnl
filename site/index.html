@@ -12,7 +12,7 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Sideline">
 <title>Sideline Standings</title>
-<meta name="app-version" content="v1.89">
+<meta name="app-version" content="v1.90">
 <meta name="apple-itunes-app" content="app-id=6833709358">
 <style>
 /* Dark theme. Every text/background pair below is checked for WCAG AA contrast (tests/contrast.py). */
@@ -48,6 +48,7 @@ details.evrow>summary{list-style:none;cursor:pointer;padding:10px;position:relat
 .grow.tap{cursor:pointer}.grow.ours{background:var(--me);border-radius:8px;border-bottom-color:transparent}
 .gt{font-size:11px;color:var(--mut);white-space:nowrap}.gl{text-align:right}.gr{text-align:left}.gl,.gr{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}.gm{text-align:center;font-size:12px}.gtag{font-size:9px;font-weight:800;letter-spacing:.5px;border-radius:5px;padding:1px 4px;border:1px solid var(--line2);color:var(--mut)}.gtag.exact,.gtag.called,.gtag.bigger{color:var(--up);border-color:#1f5f3a}.gtag.missed{color:var(--dn);border-color:#7f1d1d}
 .keytag{font-size:9px;font-weight:800;letter-spacing:.6px;color:var(--mut);border:1px solid var(--line2);border-radius:5px;padding:1px 4px}
+tr.tapr{cursor:pointer}tr.tapr:active td{background:var(--line)}
 .covr{padding:7px 0;border-bottom:1px solid var(--line);font-size:14px;overflow-wrap:anywhere}.covr:last-of-type{border-bottom:0}
 .gm .res{width:18px;height:18px;font-size:10px}
 .gs{text-align:center;white-space:nowrap;font-variant-numeric:tabular-nums;min-width:42px}
@@ -2458,7 +2459,7 @@ function renderTeam(D, fid, key) {
     </div>
     <div class="upd">${icon("refresh")}<span>Updating with the latest scores</span></div>
     <table class="grid"><tr><th>#</th><th class="t">Team</th><th>GP</th><th>W-D-L</th><th>PTS</th><th>PPG</th><th class="chance">1st</th>${spots ? `<th class="chance">Top ${spots}</th>` : ""}<th class="maxc" title="Most points still possible">Max</th></tr>
-    ${now.map((r, i) => `<tr class="${r.id === fid ? "me" : ""} ${spots && i === spots - 1 ? "cut" : ""}"><td>${i + 1}</td><td class="t">${esc(teamName(D, r.id))}</td><td>${r.gp}</td><td>${r.w}-${r.d}-${r.l}</td><td>${r.pts}</td><td>${r.ppg.toFixed(2)}</td>
+    ${now.map((r, i) => `<tr class="${r.id === fid ? "me" : "tapr"} ${spots && i === spots - 1 ? "cut" : ""}"${r.id === fid ? "" : ` data-otk="${D.pool_key}-${r.id}"`}><td>${i + 1}</td><td class="t">${esc(teamName(D, r.id))}</td><td>${r.gp}</td><td>${r.w}-${r.d}-${r.l}</td><td>${r.pts}</td><td>${r.ppg.toFixed(2)}</td>
       <td class="chance">${pctK(base.get(r.id).pos[0], r.id, 1)}</td>${spots ? `<td class="chance">${pctK(atOrAbove(base, r.id, spots - 1), r.id, spots)}</td>` : ""}<td class="maxc">${r.pts + 3 * left(r.id)}</td></tr>`).join("")}
     </table><div class="mut" style="margin-top:6px">${spots ? `Dashed line: ${esc(D.playoff_label)}. ` : ""}Max = most points still possible.</div>`, "s1", "fixed")}
 </div><div class="pane" data-tab="games">
@@ -2617,6 +2618,8 @@ function renderTeam(D, fid, key) {
   };
   $("#app").onclick = e => {
     if (e.target.closest("a")) return;
+    const ot = e.target.closest("tr[data-otk]");   // standings: tap another team to see its games (Graham, Dec 5)
+    if (ot) { if (store.get("gview") !== "mine") store.set("gview", "mine"); TAB = "games"; KEEP_TAB = true; location.hash = "t=" + ot.dataset.otk; return; }
     const go = e.target.closest("[data-goev]");
     if (go) { if (go.dataset.goev && go.dataset.goev !== CUR) { TAB = "events"; KEEP_TAB = true; location.hash = "t=" + go.dataset.goev; } else showTab("events"); return; }
     const et = e.target.closest("[data-ev]:not(details)");
