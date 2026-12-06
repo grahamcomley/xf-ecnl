@@ -6731,6 +6731,18 @@
   "kind": "points",
   "teams": [
    {
+    "id": 133944,
+    "team": "Western United Pioneers FC",
+    "ours": [
+     2,
+     6
+    ],
+    "ecnl": [
+     1,
+     3
+    ]
+   },
+   {
     "id": 134446,
     "team": "Fox Soccer Academy",
     "ours": [
@@ -6760,9 +6772,9 @@
   "conf": "u15b-4341-40697",
   "name": "ECNL RL Boys Northeast",
   "ours": [
-   136447,
    111793,
    114953,
+   136447,
    134218,
    137890,
    96585
@@ -6781,6 +6793,18 @@
   "name": "ECNL RL Boys Northeast",
   "kind": "points",
   "teams": [
+   {
+    "id": 136447,
+    "team": "PSA North",
+    "ours": [
+     2,
+     3
+    ],
+    "ecnl": [
+     1,
+     3
+    ]
+   },
    {
     "id": 111793,
     "team": "Brentwood SC",
@@ -7646,8 +7670,8 @@
     "id": 131679,
     "team": "Gretna Elite Academy",
     "ours": [
-     11,
-     28
+     12,
+     31
     ],
     "ecnl": [
      10,
@@ -7697,7 +7721,7 @@
     "id": 114372,
     "team": "Missouri Rush",
     "ours": [
-     1,
+     2,
      0
     ],
     "ecnl": [
@@ -15888,6 +15912,30 @@
      8,
      9
     ]
+   },
+   {
+    "id": 95058,
+    "team": "NC Fusion",
+    "ours": [
+     10,
+     7
+    ],
+    "ecnl": [
+     9,
+     4
+    ]
+   },
+   {
+    "id": 129055,
+    "team": "South Carolina Surf",
+    "ours": [
+     8,
+     1
+    ],
+    "ecnl": [
+     7,
+     1
+    ]
    }
   ]
  },
@@ -17383,6 +17431,37 @@
    132060,
    134665,
    94851
+  ]
+ },
+ {
+  "conf": "u15g-4296-40751",
+  "name": "ECNL RL Girls Carolinas",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 82113,
+    "team": "NC Fusion",
+    "ours": [
+     11,
+     14
+    ],
+    "ecnl": [
+     10,
+     13
+    ]
+   },
+   {
+    "id": 129054,
+    "team": "South Carolina Surf",
+    "ours": [
+     9,
+     7
+    ],
+    "ecnl": [
+     8,
+     6
+    ]
+   }
   ]
  },
  {
@@ -22808,8 +22887,8 @@
   "name": "ECNL RL Girls Frontier",
   "ours": [
    135882,
-   136391,
    132717,
+   136391,
    59746,
    78757,
    135729,
@@ -22840,6 +22919,18 @@
     "ecnl": [
      10,
      25
+    ]
+   },
+   {
+    "id": 136391,
+    "team": "FC Wichita Navy",
+    "ours": [
+     11,
+     14
+    ],
+    "ecnl": [
+     10,
+     14
     ]
    }
   ]
@@ -22876,8 +22967,8 @@
     "id": 135548,
     "team": "Arkansas Rising",
     "ours": [
-     13,
-     17
+     14,
+     20
     ],
     "ecnl": [
      12,
