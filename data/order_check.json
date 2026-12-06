@@ -4211,42 +4211,11 @@
    134576,
    90859,
    110683,
-   93990,
    133796,
+   93990,
    131460,
    132582,
    135853
-  ]
- },
- {
-  "conf": "u13b-4353-40713",
-  "name": "ECNL RL Boys Northwest",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 110683,
-    "team": "PacNW",
-    "ours": [
-     10,
-     10
-    ],
-    "ecnl": [
-     9,
-     10
-    ]
-   },
-   {
-    "id": 133796,
-    "team": "Whatcom FC Rangers -",
-    "ours": [
-     13,
-     11
-    ],
-    "ecnl": [
-     12,
-     8
-    ]
-   }
   ]
  },
  {
@@ -7243,6 +7212,37 @@
    134863,
    101051,
    81138
+  ]
+ },
+ {
+  "conf": "u15b-4353-40715",
+  "name": "ECNL RL Boys Northwest",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 135851,
+    "team": "Central Washington Sounders",
+    "ours": [
+     15,
+     25
+    ],
+    "ecnl": [
+     14,
+     22
+    ]
+   },
+   {
+    "id": 94931,
+    "team": "XF",
+    "ours": [
+     12,
+     7
+    ],
+    "ecnl": [
+     11,
+     7
+    ]
+   }
   ]
  },
  {
