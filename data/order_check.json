@@ -8874,8 +8874,8 @@
   "conf": "u17b-4280-40489",
   "name": "ECNL Boys Mountain",
   "ours": [
-   131898,
    134900,
+   131898,
    59884,
    62984,
    97083
@@ -8886,6 +8886,44 @@
    62984,
    134900,
    97083
+  ]
+ },
+ {
+  "conf": "u17b-4280-40489",
+  "name": "ECNL Boys Mountain",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 134900,
+    "team": "NM Rapids SC",
+    "ours": [
+     1,
+     3
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   }
+  ]
+ },
+ {
+  "conf": "u17b-4280-40483",
+  "name": "ECNL Boys Mountain",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 133172,
+    "team": "La Roca FC",
+    "ours": [
+     7,
+     4
+    ],
+    "ecnl": [
+     6,
+     4
+    ]
+   }
   ]
  },
  {
