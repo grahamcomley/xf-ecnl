@@ -18965,37 +18965,6 @@
   ]
  },
  {
-  "conf": "u17g-4296-40753",
-  "name": "ECNL RL Girls Carolinas",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 131170,
-    "team": "Charlotte SA Blue",
-    "ours": [
-     9,
-     27
-    ],
-    "ecnl": [
-     8,
-     24
-    ]
-   },
-   {
-    "id": 134667,
-    "team": "Wilmington Hammerheads",
-    "ours": [
-     8,
-     3
-    ],
-    "ecnl": [
-     7,
-     3
-    ]
-   }
-  ]
- },
- {
   "conf": "u17g-4297-40998",
   "name": "ECNL RL Girls Florida",
   "ours": [
@@ -19119,81 +19088,6 @@
    88764,
    44311,
    114297
-  ]
- },
- {
-  "conf": "u17g-4301-41620",
-  "name": "ECNL RL Girls GLA",
-  "ours": [
-   114210,
-   113217,
-   130587,
-   130626,
-   106543,
-   113118
-  ],
-  "ecnl": [
-   114210,
-   113217,
-   130626,
-   106543,
-   130587,
-   113118
-  ]
- },
- {
-  "conf": "u17g-4301-41620",
-  "name": "ECNL RL Girls GLA",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 114210,
-    "team": "Steel City FC",
-    "ours": [
-     3,
-     9
-    ],
-    "ecnl": [
-     2,
-     6
-    ]
-   },
-   {
-    "id": 113217,
-    "team": "Northern Steel",
-    "ours": [
-     2,
-     6
-    ],
-    "ecnl": [
-     1,
-     3
-    ]
-   },
-   {
-    "id": 130587,
-    "team": "Canton Force",
-    "ours": [
-     1,
-     0
-    ],
-    "ecnl": [
-     0,
-     0
-    ]
-   },
-   {
-    "id": 113118,
-    "team": "Manta",
-    "ours": [
-     1,
-     0
-    ],
-    "ecnl": [
-     0,
-     0
-    ]
-   }
   ]
  },
  {
