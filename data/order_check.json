@@ -8073,12 +8073,31 @@
   ]
  },
  {
+  "conf": "u15b-4357-41696",
+  "name": "ECNL RL Boys Virginia",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 134743,
+    "team": "Virginia United",
+    "ours": [
+     10,
+     26
+    ],
+    "ecnl": [
+     9,
+     23
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u15b-4357-41690",
   "name": "ECNL RL Boys Virginia",
   "ours": [
-   60207,
    94909,
    133828,
+   60207,
    134248,
    135532,
    66649,
@@ -8096,6 +8115,25 @@
    95182,
    134310,
    133828
+  ]
+ },
+ {
+  "conf": "u15b-4357-41690",
+  "name": "ECNL RL Boys Virginia",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 60207,
+    "team": "VA Reign FC",
+    "ours": [
+     10,
+     21
+    ],
+    "ecnl": [
+     9,
+     21
+    ]
+   }
   ]
  },
  {
@@ -9856,6 +9894,25 @@
   ]
  },
  {
+  "conf": "u17b-4275-40459",
+  "name": "ECNL Boys Heartland",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 136136,
+    "team": "Sporting Nebraska FC",
+    "ours": [
+     12,
+     23
+    ],
+    "ecnl": [
+     11,
+     20
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u17b-4275-40453",
   "name": "ECNL Boys Heartland",
   "ours": [
@@ -9873,6 +9930,25 @@
    136345,
    112783,
    114371
+  ]
+ },
+ {
+  "conf": "u17b-4275-40453",
+  "name": "ECNL Boys Heartland",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 112783,
+    "team": "St. Louis Stars SC",
+    "ours": [
+     2,
+     0
+    ],
+    "ecnl": [
+     1,
+     0
+    ]
+   }
   ]
  },
  {
@@ -9959,6 +10035,44 @@
    134424,
    134345,
    69124
+  ]
+ },
+ {
+  "conf": "u17b-4280-40489",
+  "name": "ECNL Boys Mountain",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 97083,
+    "team": "El Paso Locomotive FC",
+    "ours": [
+     2,
+     0
+    ],
+    "ecnl": [
+     1,
+     0
+    ]
+   }
+  ]
+ },
+ {
+  "conf": "u17b-4280-40483",
+  "name": "ECNL Boys Mountain",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 133172,
+    "team": "La Roca FC",
+    "ours": [
+     8,
+     7
+    ],
+    "ecnl": [
+     7,
+     4
+    ]
+   }
   ]
  },
  {
