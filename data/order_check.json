@@ -11676,8 +11676,8 @@
    117051,
    131293,
    136401,
-   136350,
-   82869
+   82869,
+   136350
   ],
   "ecnl": [
    132551,
@@ -11690,6 +11690,37 @@
    116237,
    117051,
    131293
+  ]
+ },
+ {
+  "conf": "u19b-4336-40658",
+  "name": "ECNL RL Boys Heartland",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 132553,
+    "team": "Toca Fusion Elite",
+    "ours": [
+     2,
+     4
+    ],
+    "ecnl": [
+     1,
+     1
+    ]
+   },
+   {
+    "id": 136350,
+    "team": "Union KC Soccer Club Red",
+    "ours": [
+     2,
+     0
+    ],
+    "ecnl": [
+     1,
+     0
+    ]
+   }
   ]
  },
  {
@@ -13887,7 +13918,7 @@
     "team": "Cape Coral SA Pre-ECNL G2014/15",
     "ours": [
      7,
-     6
+     9
     ],
     "ecnl": [
      6,
@@ -13899,7 +13930,7 @@
     "team": "ACF Sunrise Pre-ECNL G2014/15",
     "ours": [
      8,
-     3
+     0
     ],
     "ecnl": [
      7,
