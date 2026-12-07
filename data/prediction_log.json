@@ -344233,8 +344233,70 @@
    "pick": "H"
   }
  },
- "u15g-4319-41708": {},
- "u15g-4319-41704": {},
+ "u15g-4319-41708": {
+  "1156531": {
+   "date": "2026-12-12",
+   "home": "Richmond United ECNL RL G2011/12 Blue",
+   "away": "Richmond United ECNL RL G2011/12 Red",
+   "p": [
+    0.548,
+    0.242,
+    0.21
+   ],
+   "pick": "H",
+   "s": [
+    1,
+    0
+   ]
+  },
+  "1156533": {
+   "date": "2026-12-12",
+   "home": "VSA ECNL RL G2011/12",
+   "away": "Beach FC (VA) ECNL RL G2011/12",
+   "p": [
+    0.705,
+    0.156,
+    0.139
+   ],
+   "pick": "H",
+   "s": [
+    2,
+    1
+   ]
+  }
+ },
+ "u15g-4319-41704": {
+  "1156531": {
+   "date": "2026-12-12",
+   "home": "Richmond United ECNL RL G2011/12 Blue",
+   "away": "Richmond United ECNL RL G2011/12 Red",
+   "p": [
+    0.548,
+    0.242,
+    0.21
+   ],
+   "pick": "H",
+   "s": [
+    1,
+    0
+   ]
+  },
+  "1156533": {
+   "date": "2026-12-12",
+   "home": "VSA ECNL RL G2011/12",
+   "away": "Beach FC (VA) ECNL RL G2011/12",
+   "p": [
+    0.705,
+    0.156,
+    0.139
+   ],
+   "pick": "H",
+   "s": [
+    2,
+    1
+   ]
+  }
+ },
  "u15g-4395-41204": {
   "1064441": {
    "date": "2026-11-07",
@@ -345682,7 +345744,9 @@
     0.202,
     0.594
    ],
-   "pick": "A"
+   "pick": "A",
+   "result": "A",
+   "score": "0-4"
   },
   "1125332": {
    "date": "2026-11-22",
@@ -369373,8 +369437,70 @@
    "pick": "H"
   }
  },
- "u16g-4319-41709": {},
- "u16g-4319-41705": {},
+ "u16g-4319-41709": {
+  "1156530": {
+   "date": "2026-12-12",
+   "home": "Richmond United ECNL RL G2010/11 Blue",
+   "away": "VSA ECNL RL G2010/11",
+   "p": [
+    0.469,
+    0.246,
+    0.285
+   ],
+   "pick": "H",
+   "s": [
+    1,
+    0
+   ]
+  },
+  "1156532": {
+   "date": "2026-12-12",
+   "home": "Richmond United ECNL RL G2010/11 Orange",
+   "away": "Arlington Soccer Association ECNL RL G2010/11",
+   "p": [
+    0.356,
+    0.221,
+    0.423
+   ],
+   "pick": "A",
+   "s": [
+    1,
+    2
+   ]
+  }
+ },
+ "u16g-4319-41705": {
+  "1156530": {
+   "date": "2026-12-12",
+   "home": "Richmond United ECNL RL G2010/11 Blue",
+   "away": "VSA ECNL RL G2010/11",
+   "p": [
+    0.469,
+    0.246,
+    0.285
+   ],
+   "pick": "H",
+   "s": [
+    1,
+    0
+   ]
+  },
+  "1156532": {
+   "date": "2026-12-12",
+   "home": "Richmond United ECNL RL G2010/11 Orange",
+   "away": "Arlington Soccer Association ECNL RL G2010/11",
+   "p": [
+    0.356,
+    0.221,
+    0.423
+   ],
+   "pick": "A",
+   "s": [
+    1,
+    2
+   ]
+  }
+ },
  "u16g-4395-41205": {
   "1064482": {
    "date": "2026-10-31",
@@ -394114,8 +394240,55 @@
    "pick": "D"
   }
  },
- "u17g-4319-41710": {},
- "u17g-4319-41706": {},
+ "u17g-4319-41710": {
+  "1156534": {
+   "date": "2026-12-12",
+   "home": "Richmond United ECNL RL G2009/10 Blue",
+   "away": "Richmond United ECNL RL G2009/10 Orange",
+   "p": [
+    0.477,
+    0.268,
+    0.254
+   ],
+   "pick": "H",
+   "s": [
+    1,
+    0
+   ]
+  },
+  "1156536": {
+   "date": "2026-12-12",
+   "home": "VSA ECNL RL G2009/10",
+   "away": "Vienna Youth Soccer ECNL RL G2009/10",
+   "p": [
+    0.596,
+    0.181,
+    0.223
+   ],
+   "pick": "H",
+   "s": [
+    2,
+    1
+   ]
+  }
+ },
+ "u17g-4319-41706": {
+  "1156534": {
+   "date": "2026-12-12",
+   "home": "Richmond United ECNL RL G2009/10 Blue",
+   "away": "Richmond United ECNL RL G2009/10 Orange",
+   "p": [
+    0.477,
+    0.268,
+    0.254
+   ],
+   "pick": "H",
+   "s": [
+    1,
+    0
+   ]
+  }
+ },
  "u17g-4395-41206": {
   "1064531": {
    "date": "2026-11-21",
@@ -415820,8 +415993,55 @@
    "pick": "H"
   }
  },
- "u19g-4319-41711": {},
- "u19g-4319-41707": {},
+ "u19g-4319-41711": {
+  "1156535": {
+   "date": "2026-12-12",
+   "home": "Richmond United ECNL RL G2008/09 Blue",
+   "away": "Virginia United ECNL RL G2008/09",
+   "p": [
+    0.655,
+    0.177,
+    0.168
+   ],
+   "pick": "H",
+   "s": [
+    2,
+    1
+   ]
+  },
+  "1156537": {
+   "date": "2026-12-12",
+   "home": "VSA ECNL RL G2008/09",
+   "away": "Vienna Youth Soccer ECNL RL G2008/09",
+   "p": [
+    0.763,
+    0.14,
+    0.097
+   ],
+   "pick": "H",
+   "s": [
+    2,
+    0
+   ]
+  }
+ },
+ "u19g-4319-41707": {
+  "1156535": {
+   "date": "2026-12-12",
+   "home": "Richmond United ECNL RL G2008/09 Blue",
+   "away": "Virginia United ECNL RL G2008/09",
+   "p": [
+    0.655,
+    0.177,
+    0.168
+   ],
+   "pick": "H",
+   "s": [
+    2,
+    1
+   ]
+  }
+ },
  "u19g-4395-41207": {
   "1064444": {
    "date": "2026-11-14",
@@ -419979,7 +420199,9 @@
    "s": [
     2,
     1
-   ]
+   ],
+   "result": "H",
+   "score": "2-1"
   },
   "1150159": {
    "date": "2026-12-06",
