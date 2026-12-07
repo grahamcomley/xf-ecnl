@@ -116,6 +116,25 @@
   ]
  },
  {
+  "conf": "u11b-4331-42128",
+  "name": "Pre-ECNL Boys STXCL",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 129646,
+    "team": "Houstonians FC Pre-ECNL STXCL B2015/16",
+    "ours": [
+     12,
+     24
+    ],
+    "ecnl": [
+     11,
+     21
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u11b-4331-42134",
   "name": "Pre-ECNL Boys STXCL",
   "ours": [
@@ -179,6 +198,25 @@
     "ecnl": [
      0,
      0
+    ]
+   }
+  ]
+ },
+ {
+  "conf": "u11b-4331-42116",
+  "name": "Pre-ECNL Boys STXCL",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 131658,
+    "team": "San Antonio City SC Pre-ECNL STXCL B2015/16 Gold",
+    "ours": [
+     12,
+     20
+    ],
+    "ecnl": [
+     11,
+     20
     ]
    }
   ]
