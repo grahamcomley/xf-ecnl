@@ -1662,6 +1662,63 @@
   ]
  },
  {
+  "conf": "u12b-4380-41012",
+  "name": "Pre-ECNL Boys Florida",
+  "ours": [
+   113633,
+   113965,
+   135943,
+   111018,
+   114812,
+   136765,
+   132094,
+   137383,
+   113635
+  ],
+  "ecnl": [
+   113633,
+   113965,
+   135943,
+   111018,
+   114812,
+   136765,
+   137383,
+   132094,
+   113635
+  ]
+ },
+ {
+  "conf": "u12b-4380-41012",
+  "name": "Pre-ECNL Boys Florida",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 132094,
+    "team": "Sporting SA GNV Pre-ECNL B2014/15",
+    "ours": [
+     6,
+     4
+    ],
+    "ecnl": [
+     5,
+     1
+    ]
+   },
+   {
+    "id": 113635,
+    "team": "Sporting SA JAX Pre-ECNL 2 B2014/15",
+    "ours": [
+     7,
+     1
+    ],
+    "ecnl": [
+     6,
+     1
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u12b-4383-40810",
   "name": "Pre-ECNL Boys Far West",
   "ours": [
