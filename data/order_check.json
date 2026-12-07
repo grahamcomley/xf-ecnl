@@ -14307,44 +14307,13 @@
    133622,
    132820,
    131223,
-   132585,
    109640,
+   132585,
    131207,
    132746,
    132760,
    132660,
    132496
-  ]
- },
- {
-  "conf": "u13g-4260-41141",
-  "name": "ECNL RL Girls STXCL",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 131223,
-    "team": "FC Westlake Central ECNL RL STXCL G2013/14",
-    "ours": [
-     13,
-     19
-    ],
-    "ecnl": [
-     12,
-     16
-    ]
-   },
-   {
-    "id": 132585,
-    "team": "Boerne SC ECNL RL STXCL G2013/14 Red",
-    "ours": [
-     12,
-     12
-    ],
-    "ecnl": [
-     11,
-     12
-    ]
-   }
   ]
  },
  {
@@ -14592,77 +14561,6 @@
   ]
  },
  {
-  "conf": "u13g-4272-40605",
-  "name": "ECNL Girls Texas",
-  "ours": [
-   96490,
-   108897,
-   131271,
-   69973,
-   131001,
-   94445,
-   131839,
-   129343,
-   69768,
-   111690,
-   132704,
-   132370,
-   127617,
-   132180,
-   134490,
-   129323
-  ],
-  "ecnl": [
-   96490,
-   108897,
-   131271,
-   69973,
-   131001,
-   94445,
-   131839,
-   129343,
-   69768,
-   111690,
-   132704,
-   132370,
-   127617,
-   132180,
-   129323,
-   134490
-  ]
- },
- {
-  "conf": "u13g-4272-40605",
-  "name": "ECNL Girls Texas",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 129323,
-    "team": "West Side Alliance",
-    "ours": [
-     9,
-     2
-    ],
-    "ecnl": [
-     8,
-     2
-    ]
-   },
-   {
-    "id": 134490,
-    "team": "Dallas Texans",
-    "ours": [
-     11,
-     3
-    ],
-    "ecnl": [
-     10,
-     0
-    ]
-   }
-  ]
- },
- {
   "conf": "u13g-4296-40749",
   "name": "ECNL RL Girls Carolinas",
   "ours": [
@@ -14686,37 +14584,6 @@
    132024,
    132025,
    112977
-  ]
- },
- {
-  "conf": "u13g-4296-40749",
-  "name": "ECNL RL Girls Carolinas",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 131302,
-    "team": "Charlotte SA White",
-    "ours": [
-     10,
-     27
-    ],
-    "ecnl": [
-     9,
-     24
-    ]
-   },
-   {
-    "id": 131162,
-    "team": "Charlotte SA Blue",
-    "ours": [
-     9,
-     21
-    ],
-    "ecnl": [
-     8,
-     21
-    ]
-   }
   ]
  },
  {
@@ -14809,61 +14676,6 @@
    134720,
    88815,
    115590
-  ]
- },
- {
-  "conf": "u13g-4299-40761",
-  "name": "ECNL RL Girls Frontier",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 136387,
-    "team": "FC Wichita Red",
-    "ours": [
-     14,
-     42
-    ],
-    "ecnl": [
-     13,
-     39
-    ]
-   },
-   {
-    "id": 135871,
-    "team": "Kansas City Surf BLUE",
-    "ours": [
-     17,
-     45
-    ],
-    "ecnl": [
-     16,
-     42
-    ]
-   },
-   {
-    "id": 115590,
-    "team": "OK Energy FC Frontier",
-    "ours": [
-     15,
-     18
-    ],
-    "ecnl": [
-     14,
-     18
-    ]
-   },
-   {
-    "id": 88815,
-    "team": "Oklahoma Cosmos",
-    "ours": [
-     14,
-     15
-    ],
-    "ecnl": [
-     13,
-     15
-    ]
-   }
   ]
  },
  {
@@ -15410,61 +15222,6 @@
    137454,
    137455,
    137472
-  ]
- },
- {
-  "conf": "u13g-4318-42307",
-  "name": "ECNL RL Girls Twin Cities",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 119434,
-    "team": "Minnesota Rush",
-    "ours": [
-     7,
-     21
-    ],
-    "ecnl": [
-     6,
-     18
-    ]
-   },
-   {
-    "id": 137472,
-    "team": "Fusion Soccer Club",
-    "ours": [
-     8,
-     1
-    ],
-    "ecnl": [
-     7,
-     1
-    ]
-   },
-   {
-    "id": 119117,
-    "team": "Lakeville Soccer Club",
-    "ours": [
-     8,
-     15
-    ],
-    "ecnl": [
-     7,
-     12
-    ]
-   },
-   {
-    "id": 137565,
-    "team": "Wave SC",
-    "ours": [
-     8,
-     3
-    ],
-    "ecnl": [
-     7,
-     3
-    ]
-   }
   ]
  },
  {
