@@ -17337,46 +17337,15 @@
    69533
   ],
   "ecnl": [
+   134373,
    82324,
    134807,
    46955,
    46951,
    60789,
-   69533,
-   134373,
    59943,
-   40890
-  ]
- },
- {
-  "conf": "u16g-4265-40566",
-  "name": "ECNL Girls New England",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 69533,
-    "team": "Scorpions SC",
-    "ours": [
-     1,
-     0
-    ],
-    "ecnl": [
-     0,
-     0
-    ]
-   },
-   {
-    "id": 134373,
-    "team": "Select",
-    "ours": [
-     1,
-     3
-    ],
-    "ecnl": [
-     0,
-     0
-    ]
-   }
+   40890,
+   69533
   ]
  },
  {
@@ -17543,69 +17512,14 @@
   ],
   "ecnl": [
    80894,
-   131168,
    131306,
+   131168,
    69225,
    132378,
    132348,
    134666,
    129053,
    81275
-  ]
- },
- {
-  "conf": "u16g-4296-40752",
-  "name": "ECNL RL Girls Carolinas",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 131168,
-    "team": "Charlotte SA Blue",
-    "ours": [
-     10,
-     24
-    ],
-    "ecnl": [
-     9,
-     24
-    ]
-   },
-   {
-    "id": 131306,
-    "team": "Charlotte SA White",
-    "ours": [
-     10,
-     25
-    ],
-    "ecnl": [
-     9,
-     22
-    ]
-   },
-   {
-    "id": 69225,
-    "team": "NC Fusion",
-    "ours": [
-     11,
-     18
-    ],
-    "ecnl": [
-     10,
-     15
-    ]
-   },
-   {
-    "id": 129053,
-    "team": "South Carolina Surf",
-    "ours": [
-     9,
-     0
-    ],
-    "ecnl": [
-     8,
-     0
-    ]
-   }
   ]
  },
  {
@@ -17703,44 +17617,6 @@
   ]
  },
  {
-  "conf": "u16g-4299-40770",
-  "name": "ECNL RL Girls Frontier",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 135880,
-    "team": "Kansas City Surf",
-    "ours": [
-     12,
-     18
-    ],
-    "ecnl": [
-     11,
-     17
-    ]
-   }
-  ]
- },
- {
-  "conf": "u16g-4299-40764",
-  "name": "ECNL RL Girls Frontier",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 135551,
-    "team": "Arkansas Rising",
-    "ours": [
-     17,
-     21
-    ],
-    "ecnl": [
-     16,
-     20
-    ]
-   }
-  ]
- },
- {
   "conf": "u16g-4300-40776",
   "name": "ECNL RL Girls Golden State",
   "ours": [
@@ -17785,42 +17661,11 @@
   ],
   "ecnl": [
    106540,
-   113210,
    130588,
+   113210,
    130625,
    114224,
    113218
-  ]
- },
- {
-  "conf": "u16g-4301-41619",
-  "name": "ECNL RL Girls GLA",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 113218,
-    "team": "Northern Steel",
-    "ours": [
-     3,
-     9
-    ],
-    "ecnl": [
-     2,
-     6
-    ]
-   },
-   {
-    "id": 113210,
-    "team": "Manta",
-    "ours": [
-     2,
-     0
-    ],
-    "ecnl": [
-     1,
-     0
-    ]
-   }
   ]
  },
  {
@@ -18072,46 +17917,15 @@
    71306
   ],
   "ecnl": [
+   134395,
    82323,
    134823,
    46956,
    46952,
    60790,
-   71306,
-   134395,
    68847,
-   70868
-  ]
- },
- {
-  "conf": "u16g-4308-41401",
-  "name": "ECNL RL Girls New England",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 71306,
-    "team": "Scorpions SC",
-    "ours": [
-     1,
-     0
-    ],
-    "ecnl": [
-     0,
-     0
-    ]
-   },
-   {
-    "id": 134395,
-    "team": "Select South",
-    "ours": [
-     1,
-     3
-    ],
-    "ecnl": [
-     0,
-     0
-    ]
-   }
+   70868,
+   71306
   ]
  },
  {
@@ -18156,45 +17970,14 @@
    76102
   ],
   "ecnl": [
+   40111,
    134023,
    68047,
    108807,
    82233,
-   40111,
    136456,
    82384,
    76102
-  ]
- },
- {
-  "conf": "u16g-4310-41921",
-  "name": "ECNL RL Girls Northeast",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 134023,
-    "team": "PDA SCP",
-    "ours": [
-     3,
-     4
-    ],
-    "ecnl": [
-     2,
-     4
-    ]
-   },
-   {
-    "id": 40111,
-    "team": "Manhattan SC",
-    "ours": [
-     1,
-     3
-    ],
-    "ecnl": [
-     0,
-     0
-    ]
-   }
   ]
  },
  {
@@ -18489,73 +18272,18 @@
    119071
   ],
   "ecnl": [
-   119418,
+   137541,
+   119346,
    119160,
+   119418,
    119469,
    137552,
-   119071,
    137462,
+   119071,
    137625,
    137752,
-   137541,
    119461,
-   119346,
    119125
-  ]
- },
- {
-  "conf": "u16g-4318-42310",
-  "name": "ECNL RL Girls Twin Cities",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 119160,
-    "team": "Lakeville Soccer Club",
-    "ours": [
-     1,
-     3
-    ],
-    "ecnl": [
-     0,
-     0
-    ]
-   },
-   {
-    "id": 119071,
-    "team": "Tonka United SA",
-    "ours": [
-     1,
-     0
-    ],
-    "ecnl": [
-     0,
-     0
-    ]
-   },
-   {
-    "id": 137541,
-    "team": "Manitou FC",
-    "ours": [
-     1,
-     1
-    ],
-    "ecnl": [
-     0,
-     0
-    ]
-   },
-   {
-    "id": 119346,
-    "team": "St Croix",
-    "ours": [
-     1,
-     1
-    ],
-    "ecnl": [
-     0,
-     0
-    ]
-   }
   ]
  },
  {
