@@ -8496,9 +8496,9 @@
   "name": "ECNL RL Boys GLA",
   "ours": [
    59528,
+   130710,
    68980,
    70141,
-   130710,
    94774,
    81035,
    130377,
@@ -8524,6 +8524,18 @@
   "name": "ECNL RL Boys GLA",
   "kind": "points",
   "teams": [
+   {
+    "id": 130710,
+    "team": "Lexington Sporting Club",
+    "ours": [
+     3,
+     6
+    ],
+    "ecnl": [
+     2,
+     3
+    ]
+   },
    {
     "id": 94774,
     "team": "Ohio Galaxies FC",
@@ -8570,6 +8582,18 @@
     "ecnl": [
      1,
      1
+    ]
+   },
+   {
+    "id": 69458,
+    "team": "Ohio Elite SA",
+    "ours": [
+     1,
+     0
+    ],
+    "ecnl": [
+     0,
+     0
     ]
    }
   ]
@@ -13636,10 +13660,10 @@
    137286,
    137536,
    137619,
-   137549,
    119117,
-   137475,
+   137549,
    137568,
+   137475,
    137521,
    137593,
    137454,
@@ -13662,6 +13686,37 @@
    137454,
    137455,
    137472
+  ]
+ },
+ {
+  "conf": "u13g-4318-42307",
+  "name": "ECNL RL Girls Twin Cities",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 137549,
+    "team": "Boreal FC",
+    "ours": [
+     7,
+     12
+    ],
+    "ecnl": [
+     6,
+     12
+    ]
+   },
+   {
+    "id": 137568,
+    "team": "Keliix-Intra Soccer Club",
+    "ours": [
+     8,
+     12
+    ],
+    "ecnl": [
+     7,
+     9
+    ]
+   }
   ]
  },
  {
