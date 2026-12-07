@@ -13402,6 +13402,37 @@
   ]
  },
  {
+  "conf": "u11g-4388-41065",
+  "name": "Pre-ECNL Girls Utah",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 133808,
+    "team": "Utah Avalanche Pre-ECNL G2015/16 South",
+    "ours": [
+     10,
+     20
+    ],
+    "ecnl": [
+     9,
+     17
+    ]
+   },
+   {
+    "id": 126736,
+    "team": "Boise Thorns Pre-ECNL G2015/16 One",
+    "ours": [
+     11,
+     7
+    ],
+    "ecnl": [
+     10,
+     7
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u12g-4253-41798",
   "name": "Pre-ECNL Girls Ohio Valley",
   "ours": [
