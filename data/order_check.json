@@ -14970,25 +14970,6 @@
   ]
  },
  {
-  "conf": "u15g-4299-40769",
-  "name": "ECNL RL Girls Frontier",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 135879,
-    "team": "Kansas City Surf",
-    "ours": [
-     13,
-     39
-    ],
-    "ecnl": [
-     12,
-     36
-    ]
-   }
-  ]
- },
- {
   "conf": "u15g-4299-40763",
   "name": "ECNL RL Girls Frontier",
   "ours": [
@@ -15010,25 +14991,6 @@
    135466,
    51717,
    114860
-  ]
- },
- {
-  "conf": "u15g-4299-40763",
-  "name": "ECNL RL Girls Frontier",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 135552,
-    "team": "Arkansas Rising",
-    "ours": [
-     17,
-     42
-    ],
-    "ecnl": [
-     16,
-     42
-    ]
-   }
   ]
  },
  {
