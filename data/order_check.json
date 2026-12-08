@@ -8798,6 +8798,37 @@
   ]
  },
  {
+  "conf": "u17b-4355-40723",
+  "name": "ECNL RL Boys Southeast",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 67128,
+    "team": "Atlanta Fire United",
+    "ours": [
+     19,
+     47
+    ],
+    "ecnl": [
+     18,
+     46
+    ]
+   },
+   {
+    "id": 131807,
+    "team": "GSA",
+    "ours": [
+     18,
+     31
+    ],
+    "ecnl": [
+     17,
+     30
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u17b-4357-41698",
   "name": "ECNL RL Boys Virginia",
   "ours": [
