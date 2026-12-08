@@ -1090,25 +1090,6 @@
   ]
  },
  {
-  "conf": "u12b-4331-42129",
-  "name": "Pre-ECNL Boys STXCL",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 129645,
-    "team": "Houstonians FC Pre-ECNL STXCL B2014/15",
-    "ours": [
-     12,
-     11
-    ],
-    "ecnl": [
-     11,
-     8
-    ]
-   }
-  ]
- },
- {
   "conf": "u12b-4331-42132",
   "name": "Pre-ECNL Boys STXCL",
   "ours": [
@@ -1120,21 +1101,13 @@
    87502
   ],
   "ecnl": [
-   129406,
    131283,
+   129406,
    133748,
    80853,
    131282,
    87502
   ]
- },
- {
-  "conf": "u12b-4331-42132",
-  "name": "Pre-ECNL Boys STXCL",
-  "kind": "adjusted",
-  "teams": {
-   "129406": 2
-  }
  },
  {
   "conf": "u12b-4331-42138",
@@ -1181,25 +1154,6 @@
   ]
  },
  {
-  "conf": "u12b-4331-42117",
-  "name": "Pre-ECNL Boys STXCL",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 132663,
-    "team": "Pflugerville FC Pre-ECNL STXCL B2014/15 Green",
-    "ours": [
-     12,
-     4
-    ],
-    "ecnl": [
-     11,
-     4
-    ]
-   }
-  ]
- },
- {
   "conf": "u12b-4331-42119",
   "name": "Pre-ECNL Boys STXCL",
   "ours": [
@@ -1218,14 +1172,6 @@
    131664,
    133251
   ]
- },
- {
-  "conf": "u12b-4331-42119",
-  "name": "Pre-ECNL Boys STXCL",
-  "kind": "adjusted",
-  "teams": {
-   "132713": -1
-  }
  },
  {
   "conf": "u12b-4331-42123",
@@ -1740,63 +1686,6 @@
    133921,
    113734,
    136437
-  ]
- },
- {
-  "conf": "u12b-4380-41012",
-  "name": "Pre-ECNL Boys Florida",
-  "ours": [
-   113633,
-   113965,
-   135943,
-   111018,
-   114812,
-   136765,
-   132094,
-   137383,
-   113635
-  ],
-  "ecnl": [
-   113633,
-   113965,
-   135943,
-   111018,
-   114812,
-   136765,
-   137383,
-   132094,
-   113635
-  ]
- },
- {
-  "conf": "u12b-4380-41012",
-  "name": "Pre-ECNL Boys Florida",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 132094,
-    "team": "Sporting SA GNV Pre-ECNL B2014/15",
-    "ours": [
-     6,
-     4
-    ],
-    "ecnl": [
-     5,
-     1
-    ]
-   },
-   {
-    "id": 113635,
-    "team": "Sporting SA JAX Pre-ECNL 2 B2014/15",
-    "ours": [
-     7,
-     1
-    ],
-    "ecnl": [
-     6,
-     1
-    ]
-   }
   ]
  },
  {
@@ -11722,37 +11611,6 @@
   ]
  },
  {
-  "conf": "u13g-4260-41141",
-  "name": "ECNL RL Girls STXCL",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 132070,
-    "team": "Lonestar SAT ECNL RL STXCL G2013/14 II",
-    "ours": [
-     13,
-     37
-    ],
-    "ecnl": [
-     12,
-     34
-    ]
-   },
-   {
-    "id": 132660,
-    "team": "Pflugerville FC ECNL RL STXCL G2013/14 Green",
-    "ours": [
-     13,
-     1
-    ],
-    "ecnl": [
-     12,
-     1
-    ]
-   }
-  ]
- },
- {
   "conf": "u13g-4260-41139",
   "name": "ECNL RL Girls STXCL",
   "ours": [
@@ -12658,37 +12516,6 @@
    137454,
    137455,
    137472
-  ]
- },
- {
-  "conf": "u13g-4318-42307",
-  "name": "ECNL RL Girls Twin Cities",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 137549,
-    "team": "Boreal FC",
-    "ours": [
-     7,
-     12
-    ],
-    "ecnl": [
-     6,
-     12
-    ]
-   },
-   {
-    "id": 137568,
-    "team": "Keliix-Intra Soccer Club",
-    "ours": [
-     8,
-     12
-    ],
-    "ecnl": [
-     7,
-     9
-    ]
-   }
   ]
  },
  {
