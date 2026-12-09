@@ -19864,9 +19864,9 @@
   "name": "ECNL RL Girls Heartland",
   "ours": [
    136263,
-   134875,
    134873,
    79598,
+   134875,
    46588,
    58758
   ],
@@ -19877,6 +19877,37 @@
    79598,
    46588,
    58758
+  ]
+ },
+ {
+  "conf": "u19g-4304-40790",
+  "name": "ECNL RL Girls Heartland",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 134873,
+    "team": "St. Louis Scott Gallagher IL",
+    "ours": [
+     14,
+     29
+    ],
+    "ecnl": [
+     13,
+     26
+    ]
+   },
+   {
+    "id": 134875,
+    "team": "St. Louis Scott Gallagher MO",
+    "ours": [
+     15,
+     28
+    ],
+    "ecnl": [
+     14,
+     28
+    ]
+   }
   ]
  },
  {
