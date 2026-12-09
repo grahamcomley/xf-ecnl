@@ -16702,6 +16702,37 @@
   ]
  },
  {
+  "conf": "u16g-4304-40794",
+  "name": "ECNL RL Girls Heartland",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 130719,
+    "team": "Sporting Blue Valley",
+    "ours": [
+     16,
+     38
+    ],
+    "ecnl": [
+     15,
+     35
+    ]
+   },
+   {
+    "id": 81716,
+    "team": "Kansas City Athletics",
+    "ours": [
+     16,
+     28
+    ],
+    "ecnl": [
+     15,
+     28
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u16g-4305-40800",
   "name": "ECNL RL Girls Mid-America",
   "ours": [
