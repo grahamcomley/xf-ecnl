@@ -1009,25 +1009,6 @@
   ]
  },
  {
-  "conf": "u12b-4331-42129",
-  "name": "Pre-ECNL Boys STXCL",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 129398,
-    "team": "Challenge United East Pre-ECNL STXCL B2014/15",
-    "ours": [
-     12,
-     8
-    ],
-    "ecnl": [
-     11,
-     8
-    ]
-   }
-  ]
- },
- {
   "conf": "u12b-4331-42132",
   "name": "Pre-ECNL Boys STXCL",
   "ours": [
@@ -1087,25 +1068,6 @@
     "ecnl": [
      0,
      0
-    ]
-   }
-  ]
- },
- {
-  "conf": "u12b-4331-42117",
-  "name": "Pre-ECNL Boys STXCL",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 133222,
-    "team": "Lonestar ATX NE Pre-ECNL STXCL B2014/15 Red B",
-    "ours": [
-     12,
-     26
-    ],
-    "ecnl": [
-     11,
-     23
     ]
    }
   ]
@@ -1921,37 +1883,6 @@
    136410,
    131674,
    131213
-  ]
- },
- {
-  "conf": "u13b-4275-41396",
-  "name": "ECNL Boys Heartland",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 117735,
-    "team": "St. Louis Stars SC",
-    "ours": [
-     12,
-     28
-    ],
-    "ecnl": [
-     11,
-     27
-    ]
-   },
-   {
-    "id": 131674,
-    "team": "Gretna Elite Academy",
-    "ours": [
-     13,
-     18
-    ],
-    "ecnl": [
-     12,
-     17
-    ]
-   }
   ]
  },
  {
@@ -10769,37 +10700,6 @@
   ]
  },
  {
-  "conf": "u11g-4381-41016",
-  "name": "Pre-ECNL Girls Florida",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 113640,
-    "team": "Sporting SA JAX Pre-ECNL G2015/16",
-    "ours": [
-     8,
-     20
-    ],
-    "ecnl": [
-     7,
-     17
-    ]
-   },
-   {
-    "id": 133360,
-    "team": "Florida Premier FC PRE-ECNL G2015/16",
-    "ours": [
-     8,
-     13
-    ],
-    "ecnl": [
-     7,
-     13
-    ]
-   }
-  ]
- },
- {
   "conf": "u11g-4382-41883",
   "name": "Pre-ECNL Girls Far West",
   "ours": [
@@ -11382,37 +11282,6 @@
   ]
  },
  {
-  "conf": "u12g-4379-42037",
-  "name": "Pre-ECNL Girls Northeast",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 134276,
-    "team": "FC Europa Pre-ECNL G2014/15",
-    "ours": [
-     8,
-     22
-    ],
-    "ecnl": [
-     7,
-     19
-    ]
-   },
-   {
-    "id": 135029,
-    "team": "Reading Rage Surf Pre-ECNL G2014/15",
-    "ours": [
-     10,
-     14
-    ],
-    "ecnl": [
-     9,
-     14
-    ]
-   }
-  ]
- },
- {
   "conf": "u12g-4379-42033",
   "name": "Pre-ECNL Girls Northeast",
   "ours": [
@@ -11434,63 +11303,6 @@
    111645,
    132536,
    133980
-  ]
- },
- {
-  "conf": "u12g-4379-42031",
-  "name": "Pre-ECNL Girls Northeast",
-  "ours": [
-   134956,
-   68054,
-   132373,
-   113926,
-   136465,
-   134029,
-   134459,
-   136452,
-   133857
-  ],
-  "ecnl": [
-   134956,
-   68054,
-   136465,
-   113926,
-   134029,
-   134459,
-   136452,
-   133857,
-   132373
-  ]
- },
- {
-  "conf": "u12g-4379-42031",
-  "name": "Pre-ECNL Girls Northeast",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 68054,
-    "team": "NJ Crush FC Pre-ECNL G2014/15",
-    "ours": [
-     6,
-     14
-    ],
-    "ecnl": [
-     5,
-     11
-    ]
-   },
-   {
-    "id": 136465,
-    "team": "Quickstrike FC Pre-ECNL G2014/15",
-    "ours": [
-     8,
-     13
-    ],
-    "ecnl": [
-     7,
-     13
-    ]
-   }
   ]
  },
  {
