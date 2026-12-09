@@ -18271,9 +18271,9 @@
   "conf": "u17g-4304-40795",
   "name": "ECNL RL Girls Heartland",
   "ours": [
+   45365,
    101589,
    132718,
-   45365,
    131849,
    130720,
    137133
@@ -18285,6 +18285,37 @@
    130720,
    137133,
    132718
+  ]
+ },
+ {
+  "conf": "u17g-4304-40795",
+  "name": "ECNL RL Girls Heartland",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 45365,
+    "team": "Kansas City Athletics",
+    "ours": [
+     16,
+     30
+    ],
+    "ecnl": [
+     15,
+     27
+    ]
+   },
+   {
+    "id": 130720,
+    "team": "Sporting Blue Valley",
+    "ours": [
+     16,
+     19
+    ],
+    "ecnl": [
+     15,
+     19
+    ]
+   }
   ]
  },
  {
