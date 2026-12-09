@@ -7089,8 +7089,8 @@
    68587,
    135756,
    96505,
-   82089,
    43905,
+   82089,
    96691,
    114034,
    96661,
@@ -7101,6 +7101,15 @@
    136871,
    82527
   ]
+ },
+ {
+  "conf": "u16b-4352-41524",
+  "name": "ECNL RL Boys North Texas",
+  "kind": "adjusted",
+  "teams": {
+   "132884": -3,
+   "43905": 3
+  }
  },
  {
   "conf": "u16b-4353-40716",
@@ -16514,37 +16523,6 @@
   ]
  },
  {
-  "conf": "u16g-4304-40794",
-  "name": "ECNL RL Girls Heartland",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 130719,
-    "team": "Sporting Blue Valley",
-    "ours": [
-     16,
-     38
-    ],
-    "ecnl": [
-     15,
-     35
-    ]
-   },
-   {
-    "id": 81716,
-    "team": "Kansas City Athletics",
-    "ours": [
-     16,
-     28
-    ],
-    "ecnl": [
-     15,
-     28
-    ]
-   }
-  ]
- },
- {
   "conf": "u16g-4305-40800",
   "name": "ECNL RL Girls Mid-America",
   "ours": [
@@ -16597,54 +16575,23 @@
   "ecnl": [
    132910,
    82648,
+   112165,
    81571,
    131539,
    133370,
    97351,
    74613,
-   112165,
    76044,
    132867,
    95048,
-   133671,
    81570,
+   133671,
    133177,
    94495,
    133042,
    135590,
    134914,
    132117
-  ]
- },
- {
-  "conf": "u16g-4306-40806",
-  "name": "ECNL RL Girls Mountain",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 112165,
-    "team": "Utah Surf",
-    "ours": [
-     4,
-     7
-    ],
-    "ecnl": [
-     3,
-     4
-    ]
-   },
-   {
-    "id": 133671,
-    "team": "La Roca FC ECNL RL South G2010/11",
-    "ours": [
-     2,
-     1
-    ],
-    "ecnl": [
-     1,
-     1
-    ]
-   }
   ]
  },
  {
@@ -18153,43 +18100,12 @@
    137133
   ],
   "ecnl": [
-   101589,
    45365,
+   101589,
    131849,
    130720,
    137133,
    132718
-  ]
- },
- {
-  "conf": "u17g-4304-40795",
-  "name": "ECNL RL Girls Heartland",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 45365,
-    "team": "Kansas City Athletics",
-    "ours": [
-     16,
-     30
-    ],
-    "ecnl": [
-     15,
-     27
-    ]
-   },
-   {
-    "id": 130720,
-    "team": "Sporting Blue Valley",
-    "ours": [
-     16,
-     19
-    ],
-    "ecnl": [
-     15,
-     19
-    ]
-   }
   ]
  },
  {
