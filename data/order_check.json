@@ -8042,70 +8042,6 @@
   ]
  },
  {
-  "conf": "u17b-4280-40489",
-  "name": "ECNL Boys Mountain",
-  "ours": [
-   131898,
-   59884,
-   62984,
-   97083,
-   134900
-  ],
-  "ecnl": [
-   134900,
-   131898,
-   59884,
-   62984,
-   97083
-  ]
- },
- {
-  "conf": "u17b-4280-40489",
-  "name": "ECNL Boys Mountain",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 134900,
-    "team": "NM Rapids SC",
-    "ours": [
-     2,
-     0
-    ],
-    "ecnl": [
-     1,
-     3
-    ]
-   }
-  ]
- },
- {
-  "conf": "u17b-4280-40483",
-  "name": "ECNL Boys Mountain",
-  "kind": "adjusted",
-  "teams": {
-   "133172": -3
-  }
- },
- {
-  "conf": "u17b-4280-40483",
-  "name": "ECNL Boys Mountain",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 59827,
-    "team": "Avalanche",
-    "ours": [
-     8,
-     24
-    ],
-    "ecnl": [
-     7,
-     21
-    ]
-   }
-  ]
- },
- {
   "conf": "u17b-4281-40501",
   "name": "ECNL Boys New England",
   "ours": [
@@ -12874,9 +12810,9 @@
    76690,
    111850,
    131840,
+   134505,
    129364,
    69767,
-   134505,
    131267,
    132044,
    94447,
@@ -12900,6 +12836,37 @@
    131267,
    94447,
    111691
+  ]
+ },
+ {
+  "conf": "u13g-4317-41388",
+  "name": "ECNL RL Girls Texas",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 134505,
+    "team": "Dallas Texans",
+    "ours": [
+     9,
+     16
+    ],
+    "ecnl": [
+     8,
+     13
+    ]
+   },
+   {
+    "id": 129324,
+    "team": "West Side Alliance",
+    "ours": [
+     11,
+     6
+    ],
+    "ecnl": [
+     10,
+     6
+    ]
+   }
   ]
  },
  {
