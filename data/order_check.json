@@ -19844,6 +19844,57 @@
   ]
  },
  {
+  "conf": "u19g-4304-40790",
+  "name": "ECNL RL Girls Heartland",
+  "ours": [
+   136263,
+   134873,
+   134875,
+   79598,
+   46588,
+   58758
+  ],
+  "ecnl": [
+   136263,
+   134873,
+   79598,
+   134875,
+   46588,
+   58758
+  ]
+ },
+ {
+  "conf": "u19g-4304-40790",
+  "name": "ECNL RL Girls Heartland",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 134873,
+    "team": "St. Louis Scott Gallagher IL",
+    "ours": [
+     15,
+     32
+    ],
+    "ecnl": [
+     14,
+     29
+    ]
+   },
+   {
+    "id": 79598,
+    "team": "AFA Fillies",
+    "ours": [
+     15,
+     27
+    ],
+    "ecnl": [
+     14,
+     27
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u19g-4305-40802",
   "name": "ECNL RL Girls Mid-America",
   "ours": [
