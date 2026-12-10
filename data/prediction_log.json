@@ -25090,6 +25090,21 @@
     0.354
    ],
    "pick": "H"
+  },
+  "1157650": {
+   "date": "2027-04-18",
+   "home": "Arsenal Colorado ECNL RL B2010/11",
+   "away": "Real Colorado Athletico ECNL RL B2010/11",
+   "p": [
+    0.406,
+    0.239,
+    0.355
+   ],
+   "pick": "H",
+   "s": [
+    2,
+    1
+   ]
   }
  },
  "u16b-4343-40674": {
@@ -87705,6 +87720,21 @@
     0.34
    ],
    "pick": "H"
+  },
+  "1157649": {
+   "date": "2027-04-18",
+   "home": "Arsenal Colorado ECNL RL B2009/10",
+   "away": "Real Colorado Athletico ECNL RL B2009/10",
+   "p": [
+    0.439,
+    0.223,
+    0.338
+   ],
+   "pick": "H",
+   "s": [
+    2,
+    1
+   ]
   }
  },
  "u17b-4343-40675": {
@@ -226826,6 +226856,21 @@
     0.344
    ],
    "pick": "H"
+  },
+  "1157651": {
+   "date": "2027-04-18",
+   "home": "Arsenal Colorado ECNL RL B2011/12",
+   "away": "Real Colorado Athletico ECNL RL B2011/12",
+   "p": [
+    0.434,
+    0.228,
+    0.338
+   ],
+   "pick": "H",
+   "s": [
+    2,
+    1
+   ]
   }
  },
  "u15b-4343-40673": {
@@ -260081,6 +260126,21 @@
     0.352
    ],
    "pick": "H"
+  },
+  "1157648": {
+   "date": "2027-04-18",
+   "home": "Arsenal Colorado ECNL RL B2007/09",
+   "away": "Real Colorado Athletico ECNL RL B2008/09",
+   "p": [
+    0.575,
+    0.198,
+    0.227
+   ],
+   "pick": "H",
+   "s": [
+    2,
+    1
+   ]
   }
  },
  "u19b-4343-40676": {
