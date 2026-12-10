@@ -712,15 +712,6 @@
   ]
  },
  {
-  "conf": "u11b-4380-41013",
-  "name": "Pre-ECNL Boys Florida",
-  "kind": "adjusted",
-  "teams": {
-   "135942": -3,
-   "137382": 3
-  }
- },
- {
   "conf": "u11b-4383-41038",
   "name": "Pre-ECNL Boys Far West",
   "ours": [
@@ -4171,65 +4162,6 @@
   ]
  },
  {
-  "conf": "u14b-4343-40672",
-  "name": "ECNL RL Boys Mountain",
-  "ours": [
-   136123,
-   134379,
-   112800,
-   132422,
-   134436,
-   113624,
-   134903,
-   132859,
-   116012,
-   131549
-  ],
-  "ecnl": [
-   136123,
-   134379,
-   112800,
-   132422,
-   134436,
-   134903,
-   113624,
-   132859,
-   116012,
-   131549
-  ]
- },
- {
-  "conf": "u14b-4343-40672",
-  "name": "ECNL RL Boys Mountain",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 113624,
-    "team": "Utah Avalanche",
-    "ours": [
-     11,
-     13
-    ],
-    "ecnl": [
-     10,
-     10
-    ]
-   },
-   {
-    "id": 116012,
-    "team": "El Paso Locomotive",
-    "ours": [
-     4,
-     0
-    ],
-    "ecnl": [
-     3,
-     0
-    ]
-   }
-  ]
- },
- {
   "conf": "u14b-4344-40624",
   "name": "ECNL RL Boys Far West League Cup",
   "ours": [
@@ -6033,37 +5965,6 @@
    94989,
    131905,
    79917
-  ]
- },
- {
-  "conf": "u15b-4355-40721",
-  "name": "ECNL RL Boys Southeast",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 82134,
-    "team": "CESA Triumph Summit",
-    "ours": [
-     17,
-     42
-    ],
-    "ecnl": [
-     16,
-     41
-    ]
-   },
-   {
-    "id": 131456,
-    "team": "CESA Triumph Surge",
-    "ours": [
-     16,
-     20
-    ],
-    "ecnl": [
-     15,
-     19
-    ]
-   }
   ]
  },
  {
@@ -9783,8 +9684,8 @@
   "ours": [
    132551,
    116983,
-   132553,
    136349,
+   132553,
    116237,
    117051,
    131293,
@@ -9793,12 +9694,12 @@
    136350
   ],
   "ecnl": [
-   132551,
    116983,
-   132553,
+   132551,
    136349,
    82869,
    136350,
+   132553,
    136401,
    116237,
    117051,
@@ -10037,37 +9938,6 @@
    133387,
    133064,
    113319
-  ]
- },
- {
-  "conf": "u19b-4343-40676",
-  "name": "ECNL RL Boys Mountain",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 116015,
-    "team": "El Paso Locomotive",
-    "ours": [
-     4,
-     9
-    ],
-    "ecnl": [
-     3,
-     6
-    ]
-   },
-   {
-    "id": 113619,
-    "team": "Utah Avalanche",
-    "ours": [
-     15,
-     21
-    ],
-    "ecnl": [
-     14,
-     21
-    ]
-   }
   ]
  },
  {
@@ -19982,61 +19852,6 @@
   ]
  },
  {
-  "conf": "u19g-4272-40610",
-  "name": "ECNL Girls Texas",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 58541,
-    "team": "FC Dallas Youth",
-    "ours": [
-     14,
-     37
-    ],
-    "ecnl": [
-     13,
-     34
-    ]
-   },
-   {
-    "id": 59562,
-    "team": "SOLAR SC",
-    "ours": [
-     13,
-     33
-    ],
-    "ecnl": [
-     12,
-     30
-    ]
-   },
-   {
-    "id": 68973,
-    "team": "Sting Royal",
-    "ours": [
-     14,
-     18
-    ],
-    "ecnl": [
-     13,
-     18
-    ]
-   },
-   {
-    "id": 59553,
-    "team": "Sting Black",
-    "ours": [
-     13,
-     16
-    ],
-    "ecnl": [
-     12,
-     16
-    ]
-   }
-  ]
- },
- {
   "conf": "u19g-4296-40754",
   "name": "ECNL RL Girls Carolinas",
   "ours": [
@@ -20255,57 +20070,6 @@
    133957,
    112159,
    115789
-  ]
- },
- {
-  "conf": "u19g-4304-40790",
-  "name": "ECNL RL Girls Heartland",
-  "ours": [
-   136263,
-   134873,
-   134875,
-   79598,
-   46588,
-   58758
-  ],
-  "ecnl": [
-   136263,
-   134873,
-   79598,
-   134875,
-   46588,
-   58758
-  ]
- },
- {
-  "conf": "u19g-4304-40790",
-  "name": "ECNL RL Girls Heartland",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 134873,
-    "team": "St. Louis Scott Gallagher IL",
-    "ours": [
-     15,
-     32
-    ],
-    "ecnl": [
-     14,
-     29
-    ]
-   },
-   {
-    "id": 79598,
-    "team": "AFA Fillies",
-    "ours": [
-     15,
-     27
-    ],
-    "ecnl": [
-     14,
-     27
-    ]
-   }
   ]
  },
  {
