@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-09T00:22:35Z",
+ "checked": "2026-12-10T04:36:40Z",
  "pages": 60,
  "failed": [
   "https://www.mlssoccer.com/mlsnext/schedule/all/cookie-settings: HTTP Error 404: Not Found",
@@ -19,21 +19,21 @@
     "/mlsnext/schedule/academy_division/index"
    ],
    "first": "2026-11-28",
-   "last": "2026-12-09"
+   "last": "2026-12-10"
   },
   "mls-next-cup-qualifier-roseville-regional": {
    "pages": [
     "/mlsnext/tournaments/cup/qualifiers/standings/roseville_regional"
    ],
    "first": "2026-11-28",
-   "last": "2026-12-09"
+   "last": "2026-12-10"
   },
   "mls-next-cup-qualifier-southeast-regional": {
    "pages": [
     "/mlsnext/tournaments/cup/qualifiers/standings/southeast_regional"
    ],
    "first": "2026-11-28",
-   "last": "2026-12-09"
+   "last": "2026-12-10"
   },
   "mls-next-cup-qualifier-utah-regional": {
    "pages": [
@@ -41,14 +41,14 @@
     "/mlsnext/tournaments/cup/qualifiers/standings/utah_regional"
    ],
    "first": "2026-11-28",
-   "last": "2026-12-09"
+   "last": "2026-12-10"
   },
   "mls-next-fest-allstate-homegrown-division": {
    "pages": [
     "/mlsnext/tournaments/fest/schedule-and-standings"
    ],
    "first": "2026-11-28",
-   "last": "2026-12-09"
+   "last": "2026-12-10"
   },
   "mls-next-league-26-27": {
    "pages": [
@@ -57,7 +57,7 @@
     "/mlsnext/schedule/u13/"
    ],
    "first": "2026-11-28",
-   "last": "2026-12-09"
+   "last": "2026-12-10"
   }
  }
 }
