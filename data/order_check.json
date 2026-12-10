@@ -6491,64 +6491,6 @@
   ]
  },
  {
-  "conf": "u16b-4280-40488",
-  "name": "ECNL Boys Mountain",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 97082,
-    "team": "El Paso Locomotive FC",
-    "ours": [
-     2,
-     0
-    ],
-    "ecnl": [
-     1,
-     0
-    ]
-   }
-  ]
- },
- {
-  "conf": "u16b-4280-40482",
-  "name": "ECNL Boys Mountain",
-  "ours": [
-   69912,
-   133171,
-   132865,
-   134425,
-   112020,
-   133049
-  ],
-  "ecnl": [
-   133171,
-   69912,
-   132865,
-   134425,
-   112020,
-   133049
-  ]
- },
- {
-  "conf": "u16b-4280-40482",
-  "name": "ECNL Boys Mountain",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 69912,
-    "team": "Avalanche",
-    "ours": [
-     8,
-     15
-    ],
-    "ecnl": [
-     7,
-     12
-    ]
-   }
-  ]
- },
- {
   "conf": "u16b-4281-40500",
   "name": "ECNL Boys New England",
   "ours": [
