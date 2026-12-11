@@ -533831,6 +533831,246 @@
     6,
     1
    ]
+  },
+  "6208767": {
+   "date": "2027-01-16",
+   "home": "Capital City North",
+   "away": "SA United SC",
+   "p": [
+    0.437,
+    0.187,
+    0.376
+   ],
+   "pick": "H",
+   "s": [
+    2,
+    1
+   ]
+  },
+  "6208826": {
+   "date": "2027-01-16",
+   "home": "SGA",
+   "away": "Capital City South",
+   "p": [
+    0.685,
+    0.141,
+    0.174
+   ],
+   "pick": "H",
+   "s": [
+    3,
+    1
+   ]
+  },
+  "6208829": {
+   "date": "2027-01-16",
+   "home": "Dallas Hornets North",
+   "away": "Ozark United FC Academy",
+   "p": [
+    0.671,
+    0.153,
+    0.176
+   ],
+   "pick": "H",
+   "s": [
+    3,
+    1
+   ]
+  },
+  "6208880": {
+   "date": "2027-01-16",
+   "home": "Sporting Oklahoma",
+   "away": "Texas Lightning",
+   "p": [
+    0.755,
+    0.121,
+    0.124
+   ],
+   "pick": "H",
+   "s": [
+    3,
+    1
+   ]
+  },
+  "6208904": {
+   "date": "2027-01-16",
+   "home": "Dallas Surf",
+   "away": "Dallas Hornets East",
+   "p": [
+    0.643,
+    0.178,
+    0.179
+   ],
+   "pick": "H",
+   "s": [
+    2,
+    1
+   ]
+  },
+  "6208814": {
+   "date": "2027-01-16",
+   "home": "AC River",
+   "away": "210 FC",
+   "p": [
+    0.221,
+    0.189,
+    0.591
+   ],
+   "pick": "A",
+   "s": [
+    1,
+    2
+   ]
+  },
+  "6208844": {
+   "date": "2027-02-06",
+   "home": "Ozark United FC Academy",
+   "away": "Tulsa Greenwood SC",
+   "p": [
+    0.554,
+    0.169,
+    0.278
+   ],
+   "pick": "H",
+   "s": [
+    3,
+    2
+   ]
+  },
+  "6208898": {
+   "date": "2027-02-06",
+   "home": "Pearland Soccer",
+   "away": "Houston Select",
+   "p": [
+    0.527,
+    0.181,
+    0.292
+   ],
+   "pick": "H",
+   "s": [
+    2,
+    1
+   ]
+  },
+  "6208907": {
+   "date": "2027-02-06",
+   "home": "210 FC",
+   "away": "956 United",
+   "p": [
+    0.156,
+    0.157,
+    0.687
+   ],
+   "pick": "A",
+   "s": [
+    1,
+    2
+   ]
+  },
+  "6208764": {
+   "date": "2027-03-13",
+   "home": "Dallas Hornets East",
+   "away": "Dallas Hornets North",
+   "p": [
+    0.456,
+    0.22,
+    0.324
+   ],
+   "pick": "H",
+   "s": [
+    2,
+    1
+   ]
+  },
+  "6208773": {
+   "date": "2027-03-13",
+   "home": "Houston Rangers",
+   "away": "Houston Futsal Club (HFA)",
+   "p": [
+    0.097,
+    0.096,
+    0.807
+   ],
+   "pick": "A",
+   "s": [
+    1,
+    4
+   ]
+  },
+  "6208811": {
+   "date": "2027-03-13",
+   "home": "Tulsa Greenwood SC",
+   "away": "Sporting Oklahoma",
+   "p": [
+    0.197,
+    0.168,
+    0.634
+   ],
+   "pick": "A",
+   "s": [
+    1,
+    2
+   ]
+  },
+  "6208832": {
+   "date": "2027-03-13",
+   "home": "GFI Academy South",
+   "away": "GFI Academy North",
+   "p": [
+    0.298,
+    0.19,
+    0.512
+   ],
+   "pick": "A",
+   "s": [
+    1,
+    2
+   ]
+  },
+  "6208838": {
+   "date": "2027-03-13",
+   "home": "Capital City South",
+   "away": "Capital City North",
+   "p": [
+    0.109,
+    0.118,
+    0.773
+   ],
+   "pick": "A",
+   "s": [
+    1,
+    3
+   ]
+  },
+  "6208847": {
+   "date": "2027-03-13",
+   "home": "SA United SC",
+   "away": "AC River",
+   "p": [
+    0.896,
+    0.062,
+    0.042
+   ],
+   "pick": "H",
+   "s": [
+    4,
+    1
+   ]
+  },
+  "6208892": {
+   "date": "2027-03-13",
+   "home": "Texas Lightning",
+   "away": "Dallas Surf",
+   "p": [
+    0.039,
+    0.055,
+    0.906
+   ],
+   "pick": "A",
+   "s": [
+    1,
+    5
+   ]
   }
  },
  "a13b-475-475": {
@@ -535318,6 +535558,201 @@
    "s": [
     3,
     2
+   ]
+  },
+  "6208871": {
+   "date": "2026-12-19",
+   "home": "Monarchs AZ",
+   "away": "FC Tucson Youth Soccer Club",
+   "p": [
+    0.042,
+    0.086,
+    0.872
+   ],
+   "pick": "A",
+   "s": [
+    0,
+    3
+   ]
+  },
+  "6208779": {
+   "date": "2027-01-10",
+   "home": "SC Del Sol",
+   "away": "Phoenix Rising FC",
+   "p": [
+    0.209,
+    0.157,
+    0.634
+   ],
+   "pick": "A",
+   "s": [
+    1,
+    3
+   ]
+  },
+  "6208782": {
+   "date": "2027-01-10",
+   "home": "RSL Arizona",
+   "away": "RSL Arizona Mesa",
+   "p": [
+    0.449,
+    0.185,
+    0.365
+   ],
+   "pick": "H",
+   "s": [
+    2,
+    1
+   ]
+  },
+  "6208853": {
+   "date": "2027-01-10",
+   "home": "FC Tucson Youth Soccer Club",
+   "away": "Phoenix Premier FC",
+   "p": [
+    0.822,
+    0.112,
+    0.067
+   ],
+   "pick": "H",
+   "s": [
+    3,
+    0
+   ]
+  },
+  "6208805": {
+   "date": "2027-01-23",
+   "home": "Phoenix Rising FC",
+   "away": "FC Tucson Youth Soccer Club",
+   "p": [
+    0.023,
+    0.045,
+    0.933
+   ],
+   "pick": "A",
+   "s": [
+    0,
+    4
+   ]
+  },
+  "6208823": {
+   "date": "2027-01-23",
+   "home": "SC Del Sol",
+   "away": "Monarchs AZ",
+   "p": [
+    0.188,
+    0.176,
+    0.636
+   ],
+   "pick": "A",
+   "s": [
+    1,
+    2
+   ]
+  },
+  "6208886": {
+   "date": "2027-01-23",
+   "home": "Phoenix Premier FC",
+   "away": "RSL Arizona Mesa",
+   "p": [
+    0.388,
+    0.233,
+    0.38
+   ],
+   "pick": "D",
+   "s": [
+    2,
+    1
+   ]
+  },
+  "6208792": {
+   "date": "2027-02-06",
+   "home": "RSL Arizona",
+   "away": "SC Del Sol",
+   "p": [
+    0.937,
+    0.037,
+    0.026
+   ],
+   "pick": "H",
+   "s": [
+    6,
+    1
+   ]
+  },
+  "6208795": {
+   "date": "2027-02-06",
+   "home": "RSL Arizona Mesa",
+   "away": "Phoenix Rising FC",
+   "p": [
+    0.705,
+    0.15,
+    0.145
+   ],
+   "pick": "H",
+   "s": [
+    2,
+    1
+   ]
+  },
+  "6208868": {
+   "date": "2027-02-06",
+   "home": "Monarchs AZ",
+   "away": "Phoenix Premier FC",
+   "p": [
+    0.263,
+    0.216,
+    0.52
+   ],
+   "pick": "A",
+   "s": [
+    1,
+    2
+   ]
+  },
+  "6208859": {
+   "date": "2027-02-13",
+   "home": "FC Tucson Youth Soccer Club",
+   "away": "RSL Arizona",
+   "p": [
+    0.873,
+    0.072,
+    0.054
+   ],
+   "pick": "H",
+   "s": [
+    4,
+    1
+   ]
+  },
+  "6208808": {
+   "date": "2027-03-13",
+   "home": "Sparta United Soccer Club",
+   "away": "Wasatch SC",
+   "p": [
+    0.722,
+    0.136,
+    0.142
+   ],
+   "pick": "H",
+   "s": [
+    3,
+    1
+   ]
+  },
+  "6208889": {
+   "date": "2027-03-13",
+   "home": "Celtic Storm",
+   "away": "City SC Utah",
+   "p": [
+    0.704,
+    0.142,
+    0.154
+   ],
+   "pick": "H",
+   "s": [
+    3,
+    1
    ]
   }
  },
@@ -559043,6 +559478,171 @@
     3,
     1
    ]
+  },
+  "6208874": {
+   "date": "2026-12-19",
+   "home": "Monarchs AZ",
+   "away": "FC Tucson Youth Soccer Club",
+   "p": [
+    0.308,
+    0.219,
+    0.473
+   ],
+   "pick": "A",
+   "s": [
+    1,
+    2
+   ]
+  },
+  "6208776": {
+   "date": "2027-01-10",
+   "home": "SC Del Sol",
+   "away": "Phoenix Rising FC",
+   "p": [
+    0.14,
+    0.146,
+    0.715
+   ],
+   "pick": "A",
+   "s": [
+    1,
+    3
+   ]
+  },
+  "6208786": {
+   "date": "2027-01-10",
+   "home": "RSL Arizona",
+   "away": "RSL Arizona Mesa",
+   "p": [
+    0.302,
+    0.19,
+    0.508
+   ],
+   "pick": "A",
+   "s": [
+    1,
+    2
+   ]
+  },
+  "6208856": {
+   "date": "2027-01-10",
+   "home": "FC Tucson Youth Soccer Club",
+   "away": "Phoenix Premier FC",
+   "p": [
+    0.804,
+    0.123,
+    0.073
+   ],
+   "pick": "H",
+   "s": [
+    2,
+    0
+   ]
+  },
+  "6208802": {
+   "date": "2027-01-23",
+   "home": "Phoenix Rising FC",
+   "away": "FC Tucson Youth Soccer Club",
+   "p": [
+    0.206,
+    0.177,
+    0.617
+   ],
+   "pick": "A",
+   "s": [
+    1,
+    2
+   ]
+  },
+  "6208820": {
+   "date": "2027-01-23",
+   "home": "SC Del Sol",
+   "away": "Monarchs AZ",
+   "p": [
+    0.087,
+    0.123,
+    0.79
+   ],
+   "pick": "A",
+   "s": [
+    1,
+    3
+   ]
+  },
+  "6208883": {
+   "date": "2027-01-23",
+   "home": "Phoenix Premier FC",
+   "away": "RSL Arizona Mesa",
+   "p": [
+    0.44,
+    0.222,
+    0.338
+   ],
+   "pick": "H",
+   "s": [
+    2,
+    1
+   ]
+  },
+  "6208789": {
+   "date": "2027-02-06",
+   "home": "RSL Arizona",
+   "away": "SC Del Sol",
+   "p": [
+    0.611,
+    0.179,
+    0.21
+   ],
+   "pick": "H",
+   "s": [
+    2,
+    1
+   ]
+  },
+  "6208799": {
+   "date": "2027-02-06",
+   "home": "RSL Arizona Mesa",
+   "away": "Phoenix Rising FC",
+   "p": [
+    0.399,
+    0.194,
+    0.407
+   ],
+   "pick": "D",
+   "s": [
+    1,
+    2
+   ]
+  },
+  "6208865": {
+   "date": "2027-02-06",
+   "home": "Monarchs AZ",
+   "away": "Phoenix Premier FC",
+   "p": [
+    0.695,
+    0.164,
+    0.141
+   ],
+   "pick": "H",
+   "s": [
+    2,
+    1
+   ]
+  },
+  "6208862": {
+   "date": "2027-02-13",
+   "home": "FC Tucson Youth Soccer Club",
+   "away": "RSL Arizona",
+   "p": [
+    0.928,
+    0.048,
+    0.024
+   ],
+   "pick": "H",
+   "s": [
+    4,
+    0
+   ]
   }
  },
  "a14b-554-554": {
@@ -560894,6 +561494,126 @@
    "s": [
     1,
     2
+   ]
+  },
+  "6208901": {
+   "date": "2027-01-16",
+   "home": "Dallas Surf",
+   "away": "Dallas Hornets East",
+   "p": [
+    0.699,
+    0.153,
+    0.148
+   ],
+   "pick": "H",
+   "s": [
+    2,
+    1
+   ]
+  },
+  "6208770": {
+   "date": "2027-01-16",
+   "home": "Capital City North",
+   "away": "SA United SC",
+   "p": [
+    0.394,
+    0.226,
+    0.381
+   ],
+   "pick": "D",
+   "s": [
+    2,
+    1
+   ]
+  },
+  "6208817": {
+   "date": "2027-01-16",
+   "home": "GFI Academy North",
+   "away": "Pearland Soccer",
+   "p": [
+    0.259,
+    0.22,
+    0.521
+   ],
+   "pick": "A",
+   "s": [
+    1,
+    2
+   ]
+  },
+  "6208835": {
+   "date": "2027-01-16",
+   "home": "Aspire FC",
+   "away": "Houston Rangers",
+   "p": [
+    0.897,
+    0.067,
+    0.037
+   ],
+   "pick": "H",
+   "s": [
+    4,
+    0
+   ]
+  },
+  "6208850": {
+   "date": "2027-01-16",
+   "home": "Houston Futsal Club (HFA)",
+   "away": "GFI Academy South",
+   "p": [
+    0.792,
+    0.12,
+    0.089
+   ],
+   "pick": "H",
+   "s": [
+    3,
+    1
+   ]
+  },
+  "6208877": {
+   "date": "2027-01-16",
+   "home": "Sporting Oklahoma",
+   "away": "Texas Lightning",
+   "p": [
+    0.685,
+    0.149,
+    0.166
+   ],
+   "pick": "H",
+   "s": [
+    3,
+    1
+   ]
+  },
+  "6208841": {
+   "date": "2027-02-06",
+   "home": "Ozark United FC Academy",
+   "away": "Tulsa Greenwood SC",
+   "p": [
+    0.649,
+    0.166,
+    0.186
+   ],
+   "pick": "H",
+   "s": [
+    2,
+    1
+   ]
+  },
+  "6208895": {
+   "date": "2027-02-06",
+   "home": "Pearland Soccer",
+   "away": "Houston Select",
+   "p": [
+    0.655,
+    0.186,
+    0.159
+   ],
+   "pick": "H",
+   "s": [
+    2,
+    1
    ]
   }
  },
