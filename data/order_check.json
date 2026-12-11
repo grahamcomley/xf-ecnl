@@ -16670,6 +16670,37 @@
   ]
  },
  {
+  "conf": "u16g-4299-40770",
+  "name": "ECNL RL Girls Frontier",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 135949,
+    "team": "Kansas Rush Blue",
+    "ours": [
+     19,
+     32
+    ],
+    "ecnl": [
+     18,
+     29
+    ]
+   },
+   {
+    "id": 132723,
+    "team": "Toca Fusion Premier",
+    "ours": [
+     20,
+     14
+    ],
+    "ecnl": [
+     19,
+     14
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u16g-4300-40776",
   "name": "ECNL RL Girls Golden State",
   "ours": [
