@@ -16490,6 +16490,57 @@
   ]
  },
  {
+  "conf": "u16g-4269-41863",
+  "name": "ECNL Girls Ohio Valley",
+  "ours": [
+   69945,
+   84176,
+   133465,
+   134641,
+   133002,
+   45765
+  ],
+  "ecnl": [
+   69945,
+   133465,
+   134641,
+   133002,
+   84176,
+   45765
+  ]
+ },
+ {
+  "conf": "u16g-4269-41863",
+  "name": "ECNL Girls Ohio Valley",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 84176,
+    "team": "Indy Eleven",
+    "ours": [
+     1,
+     3
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   },
+   {
+    "id": 45765,
+    "team": "FC Pride Elite",
+    "ours": [
+     2,
+     0
+    ],
+    "ecnl": [
+     1,
+     0
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u16g-4269-41860",
   "name": "ECNL Girls Ohio Valley",
   "ours": [
