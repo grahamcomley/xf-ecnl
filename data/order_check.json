@@ -7456,8 +7456,8 @@
   "name": "ECNL RL Boys Southeast",
   "ours": [
    69008,
-   131457,
    134180,
+   131457,
    68840,
    131904,
    81343,
@@ -7479,6 +7479,37 @@
    81343,
    129035,
    82201
+  ]
+ },
+ {
+  "conf": "u16b-4355-40722",
+  "name": "ECNL RL Boys Southeast",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 69008,
+    "team": "CESA Triumph Summit",
+    "ours": [
+     17,
+     39
+    ],
+    "ecnl": [
+     16,
+     36
+    ]
+   },
+   {
+    "id": 131457,
+    "team": "CESA Triumph Surge",
+    "ours": [
+     16,
+     32
+    ],
+    "ecnl": [
+     15,
+     32
+    ]
+   }
   ]
  },
  {

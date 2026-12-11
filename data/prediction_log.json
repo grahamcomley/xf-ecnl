@@ -33815,7 +33815,9 @@
     0.285,
     0.299
    ],
-   "pick": "H"
+   "pick": "H",
+   "result": "A",
+   "score": "1-4"
   },
   "1066468": {
    "date": "2026-12-19",
@@ -665812,6 +665814,366 @@
     1,
     2
    ]
+  },
+  "1157673": {
+   "date": "2027-02-20",
+   "home": "HTX S Pre-ECNL STXCL B2015/16",
+   "away": "FC Westlake Pre-ECNL STXCL B2015/16 Blue",
+   "p": [
+    0.545,
+    0.202,
+    0.253
+   ],
+   "pick": "H",
+   "s": [
+    2,
+    1
+   ]
+  },
+  "1157675": {
+   "date": "2027-02-20",
+   "home": "Houstonians FC Pre-ECNL STXCL B2015/16",
+   "away": "Lonestar ATX STH Pre-ECNL STXCL B2015/16 Red A",
+   "p": [
+    0.424,
+    0.181,
+    0.394
+   ],
+   "pick": "D",
+   "s": [
+    3,
+    2
+   ]
+  },
+  "1157676": {
+   "date": "2027-02-20",
+   "home": "RISE SC Pre-ECNL STXCL B2015/16 Volt",
+   "away": "Lonestar ATX Pre-ECNL STXCL B2015/16 Red",
+   "p": [
+    0.121,
+    0.138,
+    0.741
+   ],
+   "pick": "A",
+   "s": [
+    1,
+    3
+   ]
+  },
+  "1157687": {
+   "date": "2027-02-20",
+   "home": "AHFC Pre-ECNL STXCL B2015/16",
+   "away": "Barca Academy Austin Pre-ECNL STXCL B2015/16 Blue",
+   "p": [
+    0.892,
+    0.067,
+    0.041
+   ],
+   "pick": "H",
+   "s": [
+    4,
+    1
+   ]
+  },
+  "1157688": {
+   "date": "2027-02-20",
+   "home": "Cedar Stars Rush Houston Pre-ECNL STXCL B2015/16",
+   "away": "Lonestar ATX NW Pre-ECNL STXCL B2015/16 Red A",
+   "p": [
+    0.287,
+    0.205,
+    0.507
+   ],
+   "pick": "A",
+   "s": [
+    1,
+    2
+   ]
+  },
+  "1157699": {
+   "date": "2027-02-20",
+   "home": "HTX N Pre-ECNL STXCL B2015/16",
+   "away": "San Antonio City SC Pre-ECNL STXCL B2015/16 Gold",
+   "p": [
+    0.302,
+    0.215,
+    0.483
+   ],
+   "pick": "A",
+   "s": [
+    1,
+    2
+   ]
+  },
+  "1157709": {
+   "date": "2027-02-21",
+   "home": "RISE SC Pre-ECNL STXCL B2015/16 Volt",
+   "away": "Lonestar ATX NW Pre-ECNL STXCL B2015/16 Red A",
+   "p": [
+    0.399,
+    0.263,
+    0.338
+   ],
+   "pick": "H",
+   "s": [
+    1,
+    0
+   ]
+  },
+  "1157711": {
+   "date": "2027-02-21",
+   "home": "Houstonians FC Pre-ECNL STXCL B2015/16",
+   "away": "Barca Academy Austin Pre-ECNL STXCL B2015/16 Blue",
+   "p": [
+    0.669,
+    0.147,
+    0.184
+   ],
+   "pick": "H",
+   "s": [
+    3,
+    1
+   ]
+  },
+  "1157712": {
+   "date": "2027-02-21",
+   "home": "HTX S Pre-ECNL STXCL B2015/16",
+   "away": "San Antonio City SC Pre-ECNL STXCL B2015/16 Gold",
+   "p": [
+    0.507,
+    0.22,
+    0.273
+   ],
+   "pick": "H",
+   "s": [
+    2,
+    1
+   ]
+  },
+  "1157724": {
+   "date": "2027-02-21",
+   "home": "Cedar Stars Rush Houston Pre-ECNL STXCL B2015/16",
+   "away": "FC Westlake Pre-ECNL STXCL B2015/16 Blue",
+   "p": [
+    0.294,
+    0.174,
+    0.532
+   ],
+   "pick": "A",
+   "s": [
+    2,
+    3
+   ]
+  },
+  "1157735": {
+   "date": "2027-02-21",
+   "home": "AHFC Pre-ECNL STXCL B2015/16",
+   "away": "Lonestar ATX STH Pre-ECNL STXCL B2015/16 Red A",
+   "p": [
+    0.744,
+    0.134,
+    0.123
+   ],
+   "pick": "H",
+   "s": [
+    3,
+    1
+   ]
+  },
+  "1157736": {
+   "date": "2027-02-21",
+   "home": "HTX N Pre-ECNL STXCL B2015/16",
+   "away": "Lonestar ATX Pre-ECNL STXCL B2015/16 Red",
+   "p": [
+    0.061,
+    0.084,
+    0.855
+   ],
+   "pick": "A",
+   "s": [
+    1,
+    4
+   ]
+  },
+  "1157757": {
+   "date": "2027-02-27",
+   "home": "AHFC Pre-ECNL STXCL B2015/16",
+   "away": "Lonestar ATX NW Pre-ECNL STXCL B2015/16 Red A",
+   "p": [
+    0.631,
+    0.215,
+    0.155
+   ],
+   "pick": "H",
+   "s": [
+    1,
+    0
+   ]
+  },
+  "1157758": {
+   "date": "2027-02-27",
+   "home": "HTX N Pre-ECNL STXCL B2015/16",
+   "away": "Lonestar ATX STH Pre-ECNL STXCL B2015/16 Red A",
+   "p": [
+    0.335,
+    0.182,
+    0.483
+   ],
+   "pick": "A",
+   "s": [
+    2,
+    3
+   ]
+  },
+  "1157771": {
+   "date": "2027-02-27",
+   "home": "Houstonians FC Pre-ECNL STXCL B2015/16",
+   "away": "FC Westlake Pre-ECNL STXCL B2015/16 Blue",
+   "p": [
+    0.406,
+    0.204,
+    0.39
+   ],
+   "pick": "D",
+   "s": [
+    2,
+    1
+   ]
+  },
+  "1157772": {
+   "date": "2027-02-27",
+   "home": "HTX S Pre-ECNL STXCL B2015/16",
+   "away": "Lonestar ATX Pre-ECNL STXCL B2015/16 Red",
+   "p": [
+    0.186,
+    0.167,
+    0.647
+   ],
+   "pick": "A",
+   "s": [
+    1,
+    2
+   ]
+  },
+  "1157774": {
+   "date": "2027-02-27",
+   "home": "RISE SC Pre-ECNL STXCL B2015/16 Volt",
+   "away": "San Antonio City SC Pre-ECNL STXCL B2015/16 Gold",
+   "p": [
+    0.401,
+    0.236,
+    0.363
+   ],
+   "pick": "H",
+   "s": [
+    2,
+    1
+   ]
+  },
+  "1157780": {
+   "date": "2027-02-27",
+   "home": "Cedar Stars Rush Houston Pre-ECNL STXCL B2015/16",
+   "away": "Barca Academy Austin Pre-ECNL STXCL B2015/16 Blue",
+   "p": [
+    0.565,
+    0.154,
+    0.281
+   ],
+   "pick": "H",
+   "s": [
+    3,
+    2
+   ]
+  },
+  "1157799": {
+   "date": "2027-02-28",
+   "home": "RISE SC Pre-ECNL STXCL B2015/16 Volt",
+   "away": "Barca Academy Austin Pre-ECNL STXCL B2015/16 Blue",
+   "p": [
+    0.681,
+    0.154,
+    0.164
+   ],
+   "pick": "H",
+   "s": [
+    3,
+    1
+   ]
+  },
+  "1157800": {
+   "date": "2027-02-28",
+   "home": "HTX S Pre-ECNL STXCL B2015/16",
+   "away": "Lonestar ATX STH Pre-ECNL STXCL B2015/16 Red A",
+   "p": [
+    0.581,
+    0.175,
+    0.244
+   ],
+   "pick": "H",
+   "s": [
+    2,
+    1
+   ]
+  },
+  "1157808": {
+   "date": "2027-02-28",
+   "home": "Houstonians FC Pre-ECNL STXCL B2015/16",
+   "away": "Lonestar ATX NW Pre-ECNL STXCL B2015/16 Red A",
+   "p": [
+    0.379,
+    0.241,
+    0.38
+   ],
+   "pick": "D",
+   "s": [
+    1,
+    2
+   ]
+  },
+  "1157821": {
+   "date": "2027-02-28",
+   "home": "AHFC Pre-ECNL STXCL B2015/16",
+   "away": "San Antonio City SC Pre-ECNL STXCL B2015/16 Gold",
+   "p": [
+    0.655,
+    0.188,
+    0.157
+   ],
+   "pick": "H",
+   "s": [
+    2,
+    1
+   ]
+  },
+  "1157822": {
+   "date": "2027-02-28",
+   "home": "HTX N Pre-ECNL STXCL B2015/16",
+   "away": "FC Westlake Pre-ECNL STXCL B2015/16 Blue",
+   "p": [
+    0.327,
+    0.205,
+    0.469
+   ],
+   "pick": "A",
+   "s": [
+    1,
+    2
+   ]
+  },
+  "1157823": {
+   "date": "2027-02-28",
+   "home": "Cedar Stars Rush Houston Pre-ECNL STXCL B2015/16",
+   "away": "Lonestar ATX Pre-ECNL STXCL B2015/16 Red",
+   "p": [
+    0.037,
+    0.05,
+    0.913
+   ],
+   "pick": "A",
+   "s": [
+    1,
+    5
+   ]
   }
  },
  "u11b-4514-43473": {
@@ -666398,6 +666760,366 @@
    "s": [
     1,
     8
+   ]
+  },
+  "1157674": {
+   "date": "2027-02-20",
+   "home": "Challenge United Pre-ECNL STXCL BU2015/16",
+   "away": "San Antonio FC Pre-ECNL STXCL B2015/16",
+   "p": [
+    0.834,
+    0.094,
+    0.071
+   ],
+   "pick": "H",
+   "s": [
+    3,
+    1
+   ]
+  },
+  "1157685": {
+   "date": "2027-02-20",
+   "home": "Challenge United East Pre-ECNL STXCL B2015/16",
+   "away": "Rayados Pflugerville Pre-ECNL STXCL B2015/16",
+   "p": [
+    0.013,
+    0.022,
+    0.965
+   ],
+   "pick": "A",
+   "s": [
+    1,
+    7
+   ]
+  },
+  "1157686": {
+   "date": "2027-02-20",
+   "home": "Imperial SC Pre-ECNL STXCL B2015/16",
+   "away": "San Antonio FC Pre-ECNL STXCL B2015/16 Red",
+   "p": [
+    0.843,
+    0.112,
+    0.045
+   ],
+   "pick": "H",
+   "s": [
+    2,
+    0
+   ]
+  },
+  "1157697": {
+   "date": "2027-02-20",
+   "home": "RISE SC Pre-ECNL STXCL B2015/16 Vivid",
+   "away": "San Antonio City SC Pre-ECNL STXCL B2015/16 Red",
+   "p": [
+    0.703,
+    0.157,
+    0.14
+   ],
+   "pick": "H",
+   "s": [
+    2,
+    1
+   ]
+  },
+  "1157698": {
+   "date": "2027-02-20",
+   "home": "MAFC Pre-ECNL STXCL B2015/16",
+   "away": "Lonestar ATX NTH Pre-ECNL STXCL B2015/16 Red A",
+   "p": [
+    0.959,
+    0.03,
+    0.012
+   ],
+   "pick": "H",
+   "s": [
+    4,
+    0
+   ]
+  },
+  "1157700": {
+   "date": "2027-02-20",
+   "home": "AHFC Pre-ECNL STXCL B2015/16 Elite",
+   "away": "Lonestar SAT Pre-ECNL STXCL B2015/16",
+   "p": [
+    0.187,
+    0.148,
+    0.665
+   ],
+   "pick": "A",
+   "s": [
+    1,
+    3
+   ]
+  },
+  "1157710": {
+   "date": "2027-02-21",
+   "home": "Challenge United Pre-ECNL STXCL BU2015/16",
+   "away": "Lonestar ATX NTH Pre-ECNL STXCL B2015/16 Red A",
+   "p": [
+    0.592,
+    0.211,
+    0.198
+   ],
+   "pick": "H",
+   "s": [
+    2,
+    1
+   ]
+  },
+  "1157721": {
+   "date": "2027-02-21",
+   "home": "AHFC Pre-ECNL STXCL B2015/16 Elite",
+   "away": "Rayados Pflugerville Pre-ECNL STXCL B2015/16",
+   "p": [
+    0.065,
+    0.099,
+    0.835
+   ],
+   "pick": "A",
+   "s": [
+    0,
+    3
+   ]
+  },
+  "1157722": {
+   "date": "2027-02-21",
+   "home": "Imperial SC Pre-ECNL STXCL B2015/16",
+   "away": "San Antonio City SC Pre-ECNL STXCL B2015/16 Red",
+   "p": [
+    0.934,
+    0.048,
+    0.018
+   ],
+   "pick": "H",
+   "s": [
+    4,
+    0
+   ]
+  },
+  "1157723": {
+   "date": "2027-02-21",
+   "home": "Challenge United East Pre-ECNL STXCL B2015/16",
+   "away": "Lonestar SAT Pre-ECNL STXCL B2015/16",
+   "p": [
+    0.069,
+    0.061,
+    0.87
+   ],
+   "pick": "A",
+   "s": [
+    2,
+    6
+   ]
+  },
+  "1157733": {
+   "date": "2027-02-21",
+   "home": "RISE SC Pre-ECNL STXCL B2015/16 Vivid",
+   "away": "San Antonio FC Pre-ECNL STXCL B2015/16",
+   "p": [
+    0.604,
+    0.179,
+    0.216
+   ],
+   "pick": "H",
+   "s": [
+    2,
+    1
+   ]
+  },
+  "1157734": {
+   "date": "2027-02-21",
+   "home": "MAFC Pre-ECNL STXCL B2015/16",
+   "away": "San Antonio FC Pre-ECNL STXCL B2015/16 Red",
+   "p": [
+    0.992,
+    0.007,
+    0.002
+   ],
+   "pick": "H",
+   "s": [
+    6,
+    0
+   ]
+  },
+  "1157759": {
+   "date": "2027-02-27",
+   "home": "Challenge United East Pre-ECNL STXCL B2015/16",
+   "away": "Lonestar ATX NTH Pre-ECNL STXCL B2015/16 Red A",
+   "p": [
+    0.429,
+    0.184,
+    0.387
+   ],
+   "pick": "H",
+   "s": [
+    3,
+    2
+   ]
+  },
+  "1157760": {
+   "date": "2027-02-27",
+   "home": "MAFC Pre-ECNL STXCL B2015/16",
+   "away": "Rayados Pflugerville Pre-ECNL STXCL B2015/16",
+   "p": [
+    0.567,
+    0.177,
+    0.256
+   ],
+   "pick": "H",
+   "s": [
+    2,
+    1
+   ]
+  },
+  "1157773": {
+   "date": "2027-02-27",
+   "home": "AHFC Pre-ECNL STXCL B2015/16 Elite",
+   "away": "San Antonio FC Pre-ECNL STXCL B2015/16 Red",
+   "p": [
+    0.702,
+    0.171,
+    0.128
+   ],
+   "pick": "H",
+   "s": [
+    2,
+    0
+   ]
+  },
+  "1157779": {
+   "date": "2027-02-27",
+   "home": "Challenge United Pre-ECNL STXCL BU2015/16",
+   "away": "San Antonio City SC Pre-ECNL STXCL B2015/16 Red",
+   "p": [
+    0.891,
+    0.069,
+    0.04
+   ],
+   "pick": "H",
+   "s": [
+    4,
+    0
+   ]
+  },
+  "1157781": {
+   "date": "2027-02-27",
+   "home": "RISE SC Pre-ECNL STXCL B2015/16 Vivid",
+   "away": "Lonestar SAT Pre-ECNL STXCL B2015/16",
+   "p": [
+    0.094,
+    0.105,
+    0.801
+   ],
+   "pick": "A",
+   "s": [
+    1,
+    3
+   ]
+  },
+  "1157782": {
+   "date": "2027-02-27",
+   "home": "Imperial SC Pre-ECNL STXCL B2015/16",
+   "away": "San Antonio FC Pre-ECNL STXCL B2015/16",
+   "p": [
+    0.902,
+    0.066,
+    0.032
+   ],
+   "pick": "H",
+   "s": [
+    3,
+    0
+   ]
+  },
+  "1157801": {
+   "date": "2027-02-28",
+   "home": "Challenge United East Pre-ECNL STXCL B2015/16",
+   "away": "San Antonio City SC Pre-ECNL STXCL B2015/16 Red",
+   "p": [
+    0.829,
+    0.083,
+    0.088
+   ],
+   "pick": "H",
+   "s": [
+    5,
+    2
+   ]
+  },
+  "1157802": {
+   "date": "2027-02-28",
+   "home": "RISE SC Pre-ECNL STXCL B2015/16 Vivid",
+   "away": "San Antonio FC Pre-ECNL STXCL B2015/16 Red",
+   "p": [
+    0.56,
+    0.223,
+    0.217
+   ],
+   "pick": "H",
+   "s": [
+    2,
+    1
+   ]
+  },
+  "1157807": {
+   "date": "2027-02-28",
+   "home": "MAFC Pre-ECNL STXCL B2015/16",
+   "away": "San Antonio FC Pre-ECNL STXCL B2015/16",
+   "p": [
+    0.997,
+    0.002,
+    0.001
+   ],
+   "pick": "H",
+   "s": [
+    9,
+    0
+   ]
+  },
+  "1157809": {
+   "date": "2027-02-28",
+   "home": "Challenge United Pre-ECNL STXCL BU2015/16",
+   "away": "Rayados Pflugerville Pre-ECNL STXCL B2015/16",
+   "p": [
+    0.101,
+    0.128,
+    0.771
+   ],
+   "pick": "A",
+   "s": [
+    1,
+    3
+   ]
+  },
+  "1157810": {
+   "date": "2027-02-28",
+   "home": "AHFC Pre-ECNL STXCL B2015/16 Elite",
+   "away": "Lonestar ATX NTH Pre-ECNL STXCL B2015/16 Red A",
+   "p": [
+    0.507,
+    0.233,
+    0.26
+   ],
+   "pick": "H",
+   "s": [
+    2,
+    1
+   ]
+  },
+  "1157824": {
+   "date": "2027-02-28",
+   "home": "Imperial SC Pre-ECNL STXCL B2015/16",
+   "away": "Lonestar SAT Pre-ECNL STXCL B2015/16",
+   "p": [
+    0.458,
+    0.206,
+    0.336
+   ],
+   "pick": "H",
+   "s": [
+    2,
+    1
    ]
   }
  },
@@ -667980,6 +668702,366 @@
     1,
     5
    ]
+  },
+  "1157673": {
+   "date": "2027-02-20",
+   "home": "HTX S Pre-ECNL STXCL B2015/16",
+   "away": "FC Westlake Pre-ECNL STXCL B2015/16 Blue",
+   "p": [
+    0.545,
+    0.202,
+    0.253
+   ],
+   "pick": "H",
+   "s": [
+    2,
+    1
+   ]
+  },
+  "1157675": {
+   "date": "2027-02-20",
+   "home": "Houstonians FC Pre-ECNL STXCL B2015/16",
+   "away": "Lonestar ATX STH Pre-ECNL STXCL B2015/16 Red A",
+   "p": [
+    0.424,
+    0.181,
+    0.394
+   ],
+   "pick": "D",
+   "s": [
+    3,
+    2
+   ]
+  },
+  "1157676": {
+   "date": "2027-02-20",
+   "home": "RISE SC Pre-ECNL STXCL B2015/16 Volt",
+   "away": "Lonestar ATX Pre-ECNL STXCL B2015/16 Red",
+   "p": [
+    0.121,
+    0.138,
+    0.741
+   ],
+   "pick": "A",
+   "s": [
+    1,
+    3
+   ]
+  },
+  "1157687": {
+   "date": "2027-02-20",
+   "home": "AHFC Pre-ECNL STXCL B2015/16",
+   "away": "Barca Academy Austin Pre-ECNL STXCL B2015/16 Blue",
+   "p": [
+    0.892,
+    0.067,
+    0.041
+   ],
+   "pick": "H",
+   "s": [
+    4,
+    1
+   ]
+  },
+  "1157688": {
+   "date": "2027-02-20",
+   "home": "Cedar Stars Rush Houston Pre-ECNL STXCL B2015/16",
+   "away": "Lonestar ATX NW Pre-ECNL STXCL B2015/16 Red A",
+   "p": [
+    0.287,
+    0.205,
+    0.507
+   ],
+   "pick": "A",
+   "s": [
+    1,
+    2
+   ]
+  },
+  "1157699": {
+   "date": "2027-02-20",
+   "home": "HTX N Pre-ECNL STXCL B2015/16",
+   "away": "San Antonio City SC Pre-ECNL STXCL B2015/16 Gold",
+   "p": [
+    0.302,
+    0.215,
+    0.483
+   ],
+   "pick": "A",
+   "s": [
+    1,
+    2
+   ]
+  },
+  "1157709": {
+   "date": "2027-02-21",
+   "home": "RISE SC Pre-ECNL STXCL B2015/16 Volt",
+   "away": "Lonestar ATX NW Pre-ECNL STXCL B2015/16 Red A",
+   "p": [
+    0.399,
+    0.263,
+    0.338
+   ],
+   "pick": "H",
+   "s": [
+    1,
+    0
+   ]
+  },
+  "1157711": {
+   "date": "2027-02-21",
+   "home": "Houstonians FC Pre-ECNL STXCL B2015/16",
+   "away": "Barca Academy Austin Pre-ECNL STXCL B2015/16 Blue",
+   "p": [
+    0.669,
+    0.147,
+    0.184
+   ],
+   "pick": "H",
+   "s": [
+    3,
+    1
+   ]
+  },
+  "1157712": {
+   "date": "2027-02-21",
+   "home": "HTX S Pre-ECNL STXCL B2015/16",
+   "away": "San Antonio City SC Pre-ECNL STXCL B2015/16 Gold",
+   "p": [
+    0.507,
+    0.22,
+    0.273
+   ],
+   "pick": "H",
+   "s": [
+    2,
+    1
+   ]
+  },
+  "1157724": {
+   "date": "2027-02-21",
+   "home": "Cedar Stars Rush Houston Pre-ECNL STXCL B2015/16",
+   "away": "FC Westlake Pre-ECNL STXCL B2015/16 Blue",
+   "p": [
+    0.294,
+    0.174,
+    0.532
+   ],
+   "pick": "A",
+   "s": [
+    2,
+    3
+   ]
+  },
+  "1157735": {
+   "date": "2027-02-21",
+   "home": "AHFC Pre-ECNL STXCL B2015/16",
+   "away": "Lonestar ATX STH Pre-ECNL STXCL B2015/16 Red A",
+   "p": [
+    0.744,
+    0.134,
+    0.123
+   ],
+   "pick": "H",
+   "s": [
+    3,
+    1
+   ]
+  },
+  "1157736": {
+   "date": "2027-02-21",
+   "home": "HTX N Pre-ECNL STXCL B2015/16",
+   "away": "Lonestar ATX Pre-ECNL STXCL B2015/16 Red",
+   "p": [
+    0.061,
+    0.084,
+    0.855
+   ],
+   "pick": "A",
+   "s": [
+    1,
+    4
+   ]
+  },
+  "1157757": {
+   "date": "2027-02-27",
+   "home": "AHFC Pre-ECNL STXCL B2015/16",
+   "away": "Lonestar ATX NW Pre-ECNL STXCL B2015/16 Red A",
+   "p": [
+    0.631,
+    0.215,
+    0.155
+   ],
+   "pick": "H",
+   "s": [
+    1,
+    0
+   ]
+  },
+  "1157758": {
+   "date": "2027-02-27",
+   "home": "HTX N Pre-ECNL STXCL B2015/16",
+   "away": "Lonestar ATX STH Pre-ECNL STXCL B2015/16 Red A",
+   "p": [
+    0.335,
+    0.182,
+    0.483
+   ],
+   "pick": "A",
+   "s": [
+    2,
+    3
+   ]
+  },
+  "1157771": {
+   "date": "2027-02-27",
+   "home": "Houstonians FC Pre-ECNL STXCL B2015/16",
+   "away": "FC Westlake Pre-ECNL STXCL B2015/16 Blue",
+   "p": [
+    0.406,
+    0.204,
+    0.39
+   ],
+   "pick": "D",
+   "s": [
+    2,
+    1
+   ]
+  },
+  "1157772": {
+   "date": "2027-02-27",
+   "home": "HTX S Pre-ECNL STXCL B2015/16",
+   "away": "Lonestar ATX Pre-ECNL STXCL B2015/16 Red",
+   "p": [
+    0.186,
+    0.167,
+    0.647
+   ],
+   "pick": "A",
+   "s": [
+    1,
+    2
+   ]
+  },
+  "1157774": {
+   "date": "2027-02-27",
+   "home": "RISE SC Pre-ECNL STXCL B2015/16 Volt",
+   "away": "San Antonio City SC Pre-ECNL STXCL B2015/16 Gold",
+   "p": [
+    0.401,
+    0.236,
+    0.363
+   ],
+   "pick": "H",
+   "s": [
+    2,
+    1
+   ]
+  },
+  "1157780": {
+   "date": "2027-02-27",
+   "home": "Cedar Stars Rush Houston Pre-ECNL STXCL B2015/16",
+   "away": "Barca Academy Austin Pre-ECNL STXCL B2015/16 Blue",
+   "p": [
+    0.565,
+    0.154,
+    0.281
+   ],
+   "pick": "H",
+   "s": [
+    3,
+    2
+   ]
+  },
+  "1157799": {
+   "date": "2027-02-28",
+   "home": "RISE SC Pre-ECNL STXCL B2015/16 Volt",
+   "away": "Barca Academy Austin Pre-ECNL STXCL B2015/16 Blue",
+   "p": [
+    0.681,
+    0.154,
+    0.164
+   ],
+   "pick": "H",
+   "s": [
+    3,
+    1
+   ]
+  },
+  "1157800": {
+   "date": "2027-02-28",
+   "home": "HTX S Pre-ECNL STXCL B2015/16",
+   "away": "Lonestar ATX STH Pre-ECNL STXCL B2015/16 Red A",
+   "p": [
+    0.581,
+    0.175,
+    0.244
+   ],
+   "pick": "H",
+   "s": [
+    2,
+    1
+   ]
+  },
+  "1157808": {
+   "date": "2027-02-28",
+   "home": "Houstonians FC Pre-ECNL STXCL B2015/16",
+   "away": "Lonestar ATX NW Pre-ECNL STXCL B2015/16 Red A",
+   "p": [
+    0.379,
+    0.241,
+    0.38
+   ],
+   "pick": "D",
+   "s": [
+    1,
+    2
+   ]
+  },
+  "1157821": {
+   "date": "2027-02-28",
+   "home": "AHFC Pre-ECNL STXCL B2015/16",
+   "away": "San Antonio City SC Pre-ECNL STXCL B2015/16 Gold",
+   "p": [
+    0.655,
+    0.188,
+    0.157
+   ],
+   "pick": "H",
+   "s": [
+    2,
+    1
+   ]
+  },
+  "1157822": {
+   "date": "2027-02-28",
+   "home": "HTX N Pre-ECNL STXCL B2015/16",
+   "away": "FC Westlake Pre-ECNL STXCL B2015/16 Blue",
+   "p": [
+    0.327,
+    0.205,
+    0.469
+   ],
+   "pick": "A",
+   "s": [
+    1,
+    2
+   ]
+  },
+  "1157823": {
+   "date": "2027-02-28",
+   "home": "Cedar Stars Rush Houston Pre-ECNL STXCL B2015/16",
+   "away": "Lonestar ATX Pre-ECNL STXCL B2015/16 Red",
+   "p": [
+    0.037,
+    0.05,
+    0.913
+   ],
+   "pick": "A",
+   "s": [
+    1,
+    5
+   ]
   }
  },
  "u11b-4514-43460": {
@@ -668566,6 +669648,366 @@
    "s": [
     1,
     2
+   ]
+  },
+  "1157674": {
+   "date": "2027-02-20",
+   "home": "Challenge United Pre-ECNL STXCL BU2015/16",
+   "away": "San Antonio FC Pre-ECNL STXCL B2015/16",
+   "p": [
+    0.834,
+    0.094,
+    0.071
+   ],
+   "pick": "H",
+   "s": [
+    3,
+    1
+   ]
+  },
+  "1157685": {
+   "date": "2027-02-20",
+   "home": "Challenge United East Pre-ECNL STXCL B2015/16",
+   "away": "Rayados Pflugerville Pre-ECNL STXCL B2015/16",
+   "p": [
+    0.013,
+    0.022,
+    0.965
+   ],
+   "pick": "A",
+   "s": [
+    1,
+    7
+   ]
+  },
+  "1157686": {
+   "date": "2027-02-20",
+   "home": "Imperial SC Pre-ECNL STXCL B2015/16",
+   "away": "San Antonio FC Pre-ECNL STXCL B2015/16 Red",
+   "p": [
+    0.843,
+    0.112,
+    0.045
+   ],
+   "pick": "H",
+   "s": [
+    2,
+    0
+   ]
+  },
+  "1157697": {
+   "date": "2027-02-20",
+   "home": "RISE SC Pre-ECNL STXCL B2015/16 Vivid",
+   "away": "San Antonio City SC Pre-ECNL STXCL B2015/16 Red",
+   "p": [
+    0.703,
+    0.157,
+    0.14
+   ],
+   "pick": "H",
+   "s": [
+    2,
+    1
+   ]
+  },
+  "1157698": {
+   "date": "2027-02-20",
+   "home": "MAFC Pre-ECNL STXCL B2015/16",
+   "away": "Lonestar ATX NTH Pre-ECNL STXCL B2015/16 Red A",
+   "p": [
+    0.959,
+    0.03,
+    0.012
+   ],
+   "pick": "H",
+   "s": [
+    4,
+    0
+   ]
+  },
+  "1157700": {
+   "date": "2027-02-20",
+   "home": "AHFC Pre-ECNL STXCL B2015/16 Elite",
+   "away": "Lonestar SAT Pre-ECNL STXCL B2015/16",
+   "p": [
+    0.187,
+    0.148,
+    0.665
+   ],
+   "pick": "A",
+   "s": [
+    1,
+    3
+   ]
+  },
+  "1157710": {
+   "date": "2027-02-21",
+   "home": "Challenge United Pre-ECNL STXCL BU2015/16",
+   "away": "Lonestar ATX NTH Pre-ECNL STXCL B2015/16 Red A",
+   "p": [
+    0.592,
+    0.211,
+    0.198
+   ],
+   "pick": "H",
+   "s": [
+    2,
+    1
+   ]
+  },
+  "1157721": {
+   "date": "2027-02-21",
+   "home": "AHFC Pre-ECNL STXCL B2015/16 Elite",
+   "away": "Rayados Pflugerville Pre-ECNL STXCL B2015/16",
+   "p": [
+    0.065,
+    0.099,
+    0.835
+   ],
+   "pick": "A",
+   "s": [
+    0,
+    3
+   ]
+  },
+  "1157722": {
+   "date": "2027-02-21",
+   "home": "Imperial SC Pre-ECNL STXCL B2015/16",
+   "away": "San Antonio City SC Pre-ECNL STXCL B2015/16 Red",
+   "p": [
+    0.934,
+    0.048,
+    0.018
+   ],
+   "pick": "H",
+   "s": [
+    4,
+    0
+   ]
+  },
+  "1157723": {
+   "date": "2027-02-21",
+   "home": "Challenge United East Pre-ECNL STXCL B2015/16",
+   "away": "Lonestar SAT Pre-ECNL STXCL B2015/16",
+   "p": [
+    0.069,
+    0.061,
+    0.87
+   ],
+   "pick": "A",
+   "s": [
+    2,
+    6
+   ]
+  },
+  "1157733": {
+   "date": "2027-02-21",
+   "home": "RISE SC Pre-ECNL STXCL B2015/16 Vivid",
+   "away": "San Antonio FC Pre-ECNL STXCL B2015/16",
+   "p": [
+    0.604,
+    0.179,
+    0.216
+   ],
+   "pick": "H",
+   "s": [
+    2,
+    1
+   ]
+  },
+  "1157734": {
+   "date": "2027-02-21",
+   "home": "MAFC Pre-ECNL STXCL B2015/16",
+   "away": "San Antonio FC Pre-ECNL STXCL B2015/16 Red",
+   "p": [
+    0.992,
+    0.007,
+    0.002
+   ],
+   "pick": "H",
+   "s": [
+    6,
+    0
+   ]
+  },
+  "1157759": {
+   "date": "2027-02-27",
+   "home": "Challenge United East Pre-ECNL STXCL B2015/16",
+   "away": "Lonestar ATX NTH Pre-ECNL STXCL B2015/16 Red A",
+   "p": [
+    0.429,
+    0.184,
+    0.387
+   ],
+   "pick": "H",
+   "s": [
+    3,
+    2
+   ]
+  },
+  "1157760": {
+   "date": "2027-02-27",
+   "home": "MAFC Pre-ECNL STXCL B2015/16",
+   "away": "Rayados Pflugerville Pre-ECNL STXCL B2015/16",
+   "p": [
+    0.567,
+    0.177,
+    0.256
+   ],
+   "pick": "H",
+   "s": [
+    2,
+    1
+   ]
+  },
+  "1157773": {
+   "date": "2027-02-27",
+   "home": "AHFC Pre-ECNL STXCL B2015/16 Elite",
+   "away": "San Antonio FC Pre-ECNL STXCL B2015/16 Red",
+   "p": [
+    0.702,
+    0.171,
+    0.128
+   ],
+   "pick": "H",
+   "s": [
+    2,
+    0
+   ]
+  },
+  "1157779": {
+   "date": "2027-02-27",
+   "home": "Challenge United Pre-ECNL STXCL BU2015/16",
+   "away": "San Antonio City SC Pre-ECNL STXCL B2015/16 Red",
+   "p": [
+    0.891,
+    0.069,
+    0.04
+   ],
+   "pick": "H",
+   "s": [
+    4,
+    0
+   ]
+  },
+  "1157781": {
+   "date": "2027-02-27",
+   "home": "RISE SC Pre-ECNL STXCL B2015/16 Vivid",
+   "away": "Lonestar SAT Pre-ECNL STXCL B2015/16",
+   "p": [
+    0.094,
+    0.105,
+    0.801
+   ],
+   "pick": "A",
+   "s": [
+    1,
+    3
+   ]
+  },
+  "1157782": {
+   "date": "2027-02-27",
+   "home": "Imperial SC Pre-ECNL STXCL B2015/16",
+   "away": "San Antonio FC Pre-ECNL STXCL B2015/16",
+   "p": [
+    0.902,
+    0.066,
+    0.032
+   ],
+   "pick": "H",
+   "s": [
+    3,
+    0
+   ]
+  },
+  "1157801": {
+   "date": "2027-02-28",
+   "home": "Challenge United East Pre-ECNL STXCL B2015/16",
+   "away": "San Antonio City SC Pre-ECNL STXCL B2015/16 Red",
+   "p": [
+    0.829,
+    0.083,
+    0.088
+   ],
+   "pick": "H",
+   "s": [
+    5,
+    2
+   ]
+  },
+  "1157802": {
+   "date": "2027-02-28",
+   "home": "RISE SC Pre-ECNL STXCL B2015/16 Vivid",
+   "away": "San Antonio FC Pre-ECNL STXCL B2015/16 Red",
+   "p": [
+    0.56,
+    0.223,
+    0.217
+   ],
+   "pick": "H",
+   "s": [
+    2,
+    1
+   ]
+  },
+  "1157807": {
+   "date": "2027-02-28",
+   "home": "MAFC Pre-ECNL STXCL B2015/16",
+   "away": "San Antonio FC Pre-ECNL STXCL B2015/16",
+   "p": [
+    0.997,
+    0.002,
+    0.001
+   ],
+   "pick": "H",
+   "s": [
+    9,
+    0
+   ]
+  },
+  "1157809": {
+   "date": "2027-02-28",
+   "home": "Challenge United Pre-ECNL STXCL BU2015/16",
+   "away": "Rayados Pflugerville Pre-ECNL STXCL B2015/16",
+   "p": [
+    0.101,
+    0.128,
+    0.771
+   ],
+   "pick": "A",
+   "s": [
+    1,
+    3
+   ]
+  },
+  "1157810": {
+   "date": "2027-02-28",
+   "home": "AHFC Pre-ECNL STXCL B2015/16 Elite",
+   "away": "Lonestar ATX NTH Pre-ECNL STXCL B2015/16 Red A",
+   "p": [
+    0.507,
+    0.233,
+    0.26
+   ],
+   "pick": "H",
+   "s": [
+    2,
+    1
+   ]
+  },
+  "1157824": {
+   "date": "2027-02-28",
+   "home": "Imperial SC Pre-ECNL STXCL B2015/16",
+   "away": "Lonestar SAT Pre-ECNL STXCL B2015/16",
+   "p": [
+    0.458,
+    0.206,
+    0.336
+   ],
+   "pick": "H",
+   "s": [
+    2,
+    1
    ]
   }
  },
@@ -670148,6 +671590,366 @@
     1,
     3
    ]
+  },
+  "1157677": {
+   "date": "2027-02-20",
+   "home": "SG1 Pre-ECNL STXCL B2014/15",
+   "away": "LTFC Pre-ECNL STXCL B2014/15",
+   "p": [
+    0.641,
+    0.186,
+    0.173
+   ],
+   "pick": "H",
+   "s": [
+    2,
+    1
+   ]
+  },
+  "1157678": {
+   "date": "2027-02-20",
+   "home": "HTX N Pre-ECNL STXCL B2014/15 I",
+   "away": "San Antonio City SC Pre-ECNL STXCL B2014/15 Gold",
+   "p": [
+    0.841,
+    0.093,
+    0.066
+   ],
+   "pick": "H",
+   "s": [
+    3,
+    1
+   ]
+  },
+  "1157680": {
+   "date": "2027-02-20",
+   "home": "AHFC Pre-ECNL STXCL B2014/15",
+   "away": "Lonestar ATX NE Pre-ECNL STXCL B2014/15 Red A",
+   "p": [
+    0.031,
+    0.061,
+    0.908
+   ],
+   "pick": "A",
+   "s": [
+    0,
+    4
+   ]
+  },
+  "1157690": {
+   "date": "2027-02-20",
+   "home": "Houstonians FC Pre-ECNL STXCL B2014/15",
+   "away": "FC Westlake Pre-ECNL STXCL B2014/15 Blue",
+   "p": [
+    0.275,
+    0.174,
+    0.551
+   ],
+   "pick": "A",
+   "s": [
+    1,
+    2
+   ]
+  },
+  "1157691": {
+   "date": "2027-02-20",
+   "home": "RISE SC Pre-ECNL STXCL B2014/15 Volt",
+   "away": "Lonestar ATX NE Pre-ECNL STXCL B2014/15 Red B",
+   "p": [
+    0.16,
+    0.219,
+    0.622
+   ],
+   "pick": "A",
+   "s": [
+    0,
+    1
+   ]
+  },
+  "1157692": {
+   "date": "2027-02-20",
+   "home": "HTX S Pre-ECNL STXCL B2014/15 I",
+   "away": "San Antonio FC Pre-ECNL STXCL B2014/15",
+   "p": [
+    0.559,
+    0.207,
+    0.234
+   ],
+   "pick": "H",
+   "s": [
+    2,
+    1
+   ]
+  },
+  "1157713": {
+   "date": "2027-02-21",
+   "home": "SG1 Pre-ECNL STXCL B2014/15",
+   "away": "San Antonio FC Pre-ECNL STXCL B2014/15",
+   "p": [
+    0.745,
+    0.134,
+    0.121
+   ],
+   "pick": "H",
+   "s": [
+    3,
+    1
+   ]
+  },
+  "1157714": {
+   "date": "2027-02-21",
+   "home": "HTX N Pre-ECNL STXCL B2014/15 I",
+   "away": "Lonestar ATX NE Pre-ECNL STXCL B2014/15 Red A",
+   "p": [
+    0.159,
+    0.168,
+    0.673
+   ],
+   "pick": "A",
+   "s": [
+    1,
+    2
+   ]
+  },
+  "1157715": {
+   "date": "2027-02-21",
+   "home": "RISE SC Pre-ECNL STXCL B2014/15 Volt",
+   "away": "LTFC Pre-ECNL STXCL B2014/15",
+   "p": [
+    0.368,
+    0.254,
+    0.378
+   ],
+   "pick": "D",
+   "s": [
+    0,
+    1
+   ]
+  },
+  "1157716": {
+   "date": "2027-02-21",
+   "home": "AHFC Pre-ECNL STXCL B2014/15",
+   "away": "FC Westlake Pre-ECNL STXCL B2014/15 Blue",
+   "p": [
+    0.26,
+    0.198,
+    0.542
+   ],
+   "pick": "A",
+   "s": [
+    1,
+    2
+   ]
+  },
+  "1157725": {
+   "date": "2027-02-21",
+   "home": "HTX S Pre-ECNL STXCL B2014/15 I",
+   "away": "Lonestar ATX NE Pre-ECNL STXCL B2014/15 Red B",
+   "p": [
+    0.226,
+    0.254,
+    0.52
+   ],
+   "pick": "A",
+   "s": [
+    0,
+    1
+   ]
+  },
+  "1157726": {
+   "date": "2027-02-21",
+   "home": "Houstonians FC Pre-ECNL STXCL B2014/15",
+   "away": "San Antonio City SC Pre-ECNL STXCL B2014/15 Gold",
+   "p": [
+    0.598,
+    0.158,
+    0.244
+   ],
+   "pick": "H",
+   "s": [
+    3,
+    2
+   ]
+  },
+  "1157761": {
+   "date": "2027-02-27",
+   "home": "SG1 Pre-ECNL STXCL B2014/15",
+   "away": "Lonestar ATX NE Pre-ECNL STXCL B2014/15 Red A",
+   "p": [
+    0.205,
+    0.187,
+    0.608
+   ],
+   "pick": "A",
+   "s": [
+    1,
+    2
+   ]
+  },
+  "1157764": {
+   "date": "2027-02-27",
+   "home": "RISE SC Pre-ECNL STXCL B2014/15 Volt",
+   "away": "FC Westlake Pre-ECNL STXCL B2014/15 Blue",
+   "p": [
+    0.362,
+    0.235,
+    0.404
+   ],
+   "pick": "A",
+   "s": [
+    1,
+    2
+   ]
+  },
+  "1157765": {
+   "date": "2027-02-27",
+   "home": "AHFC Pre-ECNL STXCL B2014/15",
+   "away": "San Antonio FC Pre-ECNL STXCL B2014/15",
+   "p": [
+    0.34,
+    0.201,
+    0.46
+   ],
+   "pick": "A",
+   "s": [
+    1,
+    2
+   ]
+  },
+  "1157766": {
+   "date": "2027-02-27",
+   "home": "Houstonians FC Pre-ECNL STXCL B2014/15",
+   "away": "LTFC Pre-ECNL STXCL B2014/15",
+   "p": [
+    0.292,
+    0.192,
+    0.516
+   ],
+   "pick": "A",
+   "s": [
+    1,
+    2
+   ]
+  },
+  "1157783": {
+   "date": "2027-02-27",
+   "home": "HTX N Pre-ECNL STXCL B2014/15 I",
+   "away": "Lonestar ATX NE Pre-ECNL STXCL B2014/15 Red B",
+   "p": [
+    0.29,
+    0.239,
+    0.471
+   ],
+   "pick": "A",
+   "s": [
+    1,
+    2
+   ]
+  },
+  "1157788": {
+   "date": "2027-02-27",
+   "home": "HTX S Pre-ECNL STXCL B2014/15 I",
+   "away": "San Antonio City SC Pre-ECNL STXCL B2014/15 Gold",
+   "p": [
+    0.737,
+    0.148,
+    0.115
+   ],
+   "pick": "H",
+   "s": [
+    2,
+    1
+   ]
+  },
+  "1157789": {
+   "date": "2027-02-28",
+   "home": "SG1 Pre-ECNL STXCL B2014/15",
+   "away": "Lonestar ATX NE Pre-ECNL STXCL B2014/15 Red B",
+   "p": [
+    0.348,
+    0.243,
+    0.409
+   ],
+   "pick": "A",
+   "s": [
+    1,
+    2
+   ]
+  },
+  "1157790": {
+   "date": "2027-02-28",
+   "home": "Houstonians FC Pre-ECNL STXCL B2014/15",
+   "away": "Lonestar ATX NE Pre-ECNL STXCL B2014/15 Red A",
+   "p": [
+    0.025,
+    0.043,
+    0.933
+   ],
+   "pick": "A",
+   "s": [
+    1,
+    5
+   ]
+  },
+  "1157791": {
+   "date": "2027-02-28",
+   "home": "HTX N Pre-ECNL STXCL B2014/15 I",
+   "away": "FC Westlake Pre-ECNL STXCL B2014/15 Blue",
+   "p": [
+    0.576,
+    0.193,
+    0.231
+   ],
+   "pick": "H",
+   "s": [
+    2,
+    1
+   ]
+  },
+  "1157792": {
+   "date": "2027-02-28",
+   "home": "RISE SC Pre-ECNL STXCL B2014/15 Volt",
+   "away": "San Antonio FC Pre-ECNL STXCL B2014/15",
+   "p": [
+    0.449,
+    0.222,
+    0.329
+   ],
+   "pick": "H",
+   "s": [
+    2,
+    1
+   ]
+  },
+  "1157793": {
+   "date": "2027-02-28",
+   "home": "AHFC Pre-ECNL STXCL B2014/15",
+   "away": "San Antonio City SC Pre-ECNL STXCL B2014/15 Gold",
+   "p": [
+    0.543,
+    0.188,
+    0.269
+   ],
+   "pick": "H",
+   "s": [
+    2,
+    1
+   ]
+  },
+  "1157811": {
+   "date": "2027-02-28",
+   "home": "HTX S Pre-ECNL STXCL B2014/15 I",
+   "away": "LTFC Pre-ECNL STXCL B2014/15",
+   "p": [
+    0.465,
+    0.251,
+    0.284
+   ],
+   "pick": "H",
+   "s": [
+    1,
+    0
+   ]
   }
  },
  "u12b-4514-43474": {
@@ -670734,6 +672536,366 @@
    "s": [
     1,
     3
+   ]
+  },
+  "1157679": {
+   "date": "2027-02-20",
+   "home": "HTX N Pre-ECNL STXCL B2014/15 II",
+   "away": "San Antonio FC Pre-ECNL STXCL B2014/15 Black",
+   "p": [
+    0.841,
+    0.095,
+    0.064
+   ],
+   "pick": "H",
+   "s": [
+    3,
+    1
+   ]
+  },
+  "1157689": {
+   "date": "2027-02-20",
+   "home": "Challenge United Pre-ECNL STXCL B2014/15",
+   "away": "Lonestar SAT Pre-ECNL STXCL B2014/15",
+   "p": [
+    0.219,
+    0.203,
+    0.578
+   ],
+   "pick": "A",
+   "s": [
+    1,
+    2
+   ]
+  },
+  "1157701": {
+   "date": "2027-02-20",
+   "home": "RISE SC Pre-ECNL STXCL B2014/15 Sky",
+   "away": "Pflugerville FC Pre-ECNL STXCL B2014/15 Green",
+   "p": [
+    0.64,
+    0.177,
+    0.183
+   ],
+   "pick": "H",
+   "s": [
+    2,
+    1
+   ]
+  },
+  "1157702": {
+   "date": "2027-02-20",
+   "home": "AHFC Pre-ECNL STXCL B2014/15 Elite",
+   "away": "Barca Academy Austin Pre-ECNL STXCL B2014/15 Blue",
+   "p": [
+    0.153,
+    0.145,
+    0.702
+   ],
+   "pick": "A",
+   "s": [
+    1,
+    3
+   ]
+  },
+  "1157703": {
+   "date": "2027-02-20",
+   "home": "Challenge United East Pre-ECNL STXCL B2014/15",
+   "away": "Lonestar ATX NW Pre-ECNL STXCL B2014/15 Red A",
+   "p": [
+    0.116,
+    0.184,
+    0.7
+   ],
+   "pick": "A",
+   "s": [
+    0,
+    2
+   ]
+  },
+  "1157704": {
+   "date": "2027-02-20",
+   "home": "MAFC Pre-ECNL STXCL B2014/15",
+   "away": "FC Westlake Pre-ECNL STXCL B2014/15 White",
+   "p": [
+    0.959,
+    0.028,
+    0.013
+   ],
+   "pick": "H",
+   "s": [
+    5,
+    0
+   ]
+  },
+  "1157727": {
+   "date": "2027-02-21",
+   "home": "Challenge United Pre-ECNL STXCL B2014/15",
+   "away": "San Antonio FC Pre-ECNL STXCL B2014/15 Black",
+   "p": [
+    0.753,
+    0.123,
+    0.124
+   ],
+   "pick": "H",
+   "s": [
+    3,
+    1
+   ]
+  },
+  "1157728": {
+   "date": "2027-02-21",
+   "home": "AHFC Pre-ECNL STXCL B2014/15 Elite",
+   "away": "Pflugerville FC Pre-ECNL STXCL B2014/15 Green",
+   "p": [
+    0.756,
+    0.128,
+    0.116
+   ],
+   "pick": "H",
+   "s": [
+    3,
+    1
+   ]
+  },
+  "1157737": {
+   "date": "2027-02-21",
+   "home": "Challenge United East Pre-ECNL STXCL B2014/15",
+   "away": "Lonestar SAT Pre-ECNL STXCL B2014/15",
+   "p": [
+    0.046,
+    0.088,
+    0.865
+   ],
+   "pick": "A",
+   "s": [
+    0,
+    3
+   ]
+  },
+  "1157738": {
+   "date": "2027-02-21",
+   "home": "RISE SC Pre-ECNL STXCL B2014/15 Sky",
+   "away": "FC Westlake Pre-ECNL STXCL B2014/15 White",
+   "p": [
+    0.407,
+    0.206,
+    0.388
+   ],
+   "pick": "D",
+   "s": [
+    2,
+    1
+   ]
+  },
+  "1157739": {
+   "date": "2027-02-21",
+   "home": "HTX N Pre-ECNL STXCL B2014/15 II",
+   "away": "Lonestar ATX NW Pre-ECNL STXCL B2014/15 Red A",
+   "p": [
+    0.448,
+    0.287,
+    0.264
+   ],
+   "pick": "H",
+   "s": [
+    1,
+    0
+   ]
+  },
+  "1157740": {
+   "date": "2027-02-21",
+   "home": "MAFC Pre-ECNL STXCL B2014/15",
+   "away": "Barca Academy Austin Pre-ECNL STXCL B2014/15 Blue",
+   "p": [
+    0.719,
+    0.141,
+    0.14
+   ],
+   "pick": "H",
+   "s": [
+    3,
+    1
+   ]
+  },
+  "1157762": {
+   "date": "2027-02-27",
+   "home": "MAFC Pre-ECNL STXCL B2014/15",
+   "away": "Lonestar SAT Pre-ECNL STXCL B2014/15",
+   "p": [
+    0.641,
+    0.17,
+    0.19
+   ],
+   "pick": "H",
+   "s": [
+    2,
+    1
+   ]
+  },
+  "1157763": {
+   "date": "2027-02-27",
+   "home": "Challenge United Pre-ECNL STXCL B2014/15",
+   "away": "Pflugerville FC Pre-ECNL STXCL B2014/15 Green",
+   "p": [
+    0.824,
+    0.109,
+    0.068
+   ],
+   "pick": "H",
+   "s": [
+    3,
+    0
+   ]
+  },
+  "1157784": {
+   "date": "2027-02-27",
+   "home": "HTX N Pre-ECNL STXCL B2014/15 II",
+   "away": "Barca Academy Austin Pre-ECNL STXCL B2014/15 Blue",
+   "p": [
+    0.4,
+    0.248,
+    0.352
+   ],
+   "pick": "H",
+   "s": [
+    2,
+    1
+   ]
+  },
+  "1157785": {
+   "date": "2027-02-27",
+   "home": "AHFC Pre-ECNL STXCL B2014/15 Elite",
+   "away": "Lonestar ATX NW Pre-ECNL STXCL B2014/15 Red A",
+   "p": [
+    0.237,
+    0.211,
+    0.553
+   ],
+   "pick": "A",
+   "s": [
+    1,
+    2
+   ]
+  },
+  "1157786": {
+   "date": "2027-02-27",
+   "home": "Challenge United East Pre-ECNL STXCL B2014/15",
+   "away": "FC Westlake Pre-ECNL STXCL B2014/15 White",
+   "p": [
+    0.28,
+    0.207,
+    0.513
+   ],
+   "pick": "A",
+   "s": [
+    1,
+    2
+   ]
+  },
+  "1157787": {
+   "date": "2027-02-27",
+   "home": "RISE SC Pre-ECNL STXCL B2014/15 Sky",
+   "away": "San Antonio FC Pre-ECNL STXCL B2014/15 Black",
+   "p": [
+    0.501,
+    0.176,
+    0.323
+   ],
+   "pick": "H",
+   "s": [
+    3,
+    2
+   ]
+  },
+  "1157794": {
+   "date": "2027-02-28",
+   "home": "Challenge United Pre-ECNL STXCL B2014/15",
+   "away": "Lonestar ATX NW Pre-ECNL STXCL B2014/15 Red A",
+   "p": [
+    0.344,
+    0.262,
+    0.395
+   ],
+   "pick": "A",
+   "s": [
+    0,
+    1
+   ]
+  },
+  "1157812": {
+   "date": "2027-02-28",
+   "home": "MAFC Pre-ECNL STXCL B2014/15",
+   "away": "Pflugerville FC Pre-ECNL STXCL B2014/15 Green",
+   "p": [
+    0.991,
+    0.007,
+    0.002
+   ],
+   "pick": "H",
+   "s": [
+    7,
+    0
+   ]
+  },
+  "1157813": {
+   "date": "2027-02-28",
+   "home": "AHFC Pre-ECNL STXCL B2014/15 Elite",
+   "away": "FC Westlake Pre-ECNL STXCL B2014/15 White",
+   "p": [
+    0.523,
+    0.181,
+    0.296
+   ],
+   "pick": "H",
+   "s": [
+    2,
+    1
+   ]
+  },
+  "1157814": {
+   "date": "2027-02-28",
+   "home": "Challenge United East Pre-ECNL STXCL B2014/15",
+   "away": "San Antonio FC Pre-ECNL STXCL B2014/15 Black",
+   "p": [
+    0.347,
+    0.188,
+    0.465
+   ],
+   "pick": "A",
+   "s": [
+    1,
+    2
+   ]
+  },
+  "1157815": {
+   "date": "2027-02-28",
+   "home": "RISE SC Pre-ECNL STXCL B2014/15 Sky",
+   "away": "Barca Academy Austin Pre-ECNL STXCL B2014/15 Blue",
+   "p": [
+    0.108,
+    0.133,
+    0.759
+   ],
+   "pick": "A",
+   "s": [
+    1,
+    3
+   ]
+  },
+  "1157816": {
+   "date": "2027-02-28",
+   "home": "HTX N Pre-ECNL STXCL B2014/15 II",
+   "away": "Lonestar SAT Pre-ECNL STXCL B2014/15",
+   "p": [
+    0.338,
+    0.257,
+    0.405
+   ],
+   "pick": "A",
+   "s": [
+    0,
+    1
    ]
   }
  },
@@ -672316,6 +674478,366 @@
     2,
     1
    ]
+  },
+  "1157677": {
+   "date": "2027-02-20",
+   "home": "SG1 Pre-ECNL STXCL B2014/15",
+   "away": "LTFC Pre-ECNL STXCL B2014/15",
+   "p": [
+    0.641,
+    0.186,
+    0.173
+   ],
+   "pick": "H",
+   "s": [
+    2,
+    1
+   ]
+  },
+  "1157678": {
+   "date": "2027-02-20",
+   "home": "HTX N Pre-ECNL STXCL B2014/15 I",
+   "away": "San Antonio City SC Pre-ECNL STXCL B2014/15 Gold",
+   "p": [
+    0.841,
+    0.093,
+    0.066
+   ],
+   "pick": "H",
+   "s": [
+    3,
+    1
+   ]
+  },
+  "1157680": {
+   "date": "2027-02-20",
+   "home": "AHFC Pre-ECNL STXCL B2014/15",
+   "away": "Lonestar ATX NE Pre-ECNL STXCL B2014/15 Red A",
+   "p": [
+    0.031,
+    0.061,
+    0.908
+   ],
+   "pick": "A",
+   "s": [
+    0,
+    4
+   ]
+  },
+  "1157690": {
+   "date": "2027-02-20",
+   "home": "Houstonians FC Pre-ECNL STXCL B2014/15",
+   "away": "FC Westlake Pre-ECNL STXCL B2014/15 Blue",
+   "p": [
+    0.275,
+    0.174,
+    0.551
+   ],
+   "pick": "A",
+   "s": [
+    1,
+    2
+   ]
+  },
+  "1157691": {
+   "date": "2027-02-20",
+   "home": "RISE SC Pre-ECNL STXCL B2014/15 Volt",
+   "away": "Lonestar ATX NE Pre-ECNL STXCL B2014/15 Red B",
+   "p": [
+    0.16,
+    0.219,
+    0.622
+   ],
+   "pick": "A",
+   "s": [
+    0,
+    1
+   ]
+  },
+  "1157692": {
+   "date": "2027-02-20",
+   "home": "HTX S Pre-ECNL STXCL B2014/15 I",
+   "away": "San Antonio FC Pre-ECNL STXCL B2014/15",
+   "p": [
+    0.559,
+    0.207,
+    0.234
+   ],
+   "pick": "H",
+   "s": [
+    2,
+    1
+   ]
+  },
+  "1157713": {
+   "date": "2027-02-21",
+   "home": "SG1 Pre-ECNL STXCL B2014/15",
+   "away": "San Antonio FC Pre-ECNL STXCL B2014/15",
+   "p": [
+    0.745,
+    0.134,
+    0.121
+   ],
+   "pick": "H",
+   "s": [
+    3,
+    1
+   ]
+  },
+  "1157714": {
+   "date": "2027-02-21",
+   "home": "HTX N Pre-ECNL STXCL B2014/15 I",
+   "away": "Lonestar ATX NE Pre-ECNL STXCL B2014/15 Red A",
+   "p": [
+    0.159,
+    0.168,
+    0.673
+   ],
+   "pick": "A",
+   "s": [
+    1,
+    2
+   ]
+  },
+  "1157715": {
+   "date": "2027-02-21",
+   "home": "RISE SC Pre-ECNL STXCL B2014/15 Volt",
+   "away": "LTFC Pre-ECNL STXCL B2014/15",
+   "p": [
+    0.368,
+    0.254,
+    0.378
+   ],
+   "pick": "D",
+   "s": [
+    0,
+    1
+   ]
+  },
+  "1157716": {
+   "date": "2027-02-21",
+   "home": "AHFC Pre-ECNL STXCL B2014/15",
+   "away": "FC Westlake Pre-ECNL STXCL B2014/15 Blue",
+   "p": [
+    0.26,
+    0.198,
+    0.542
+   ],
+   "pick": "A",
+   "s": [
+    1,
+    2
+   ]
+  },
+  "1157725": {
+   "date": "2027-02-21",
+   "home": "HTX S Pre-ECNL STXCL B2014/15 I",
+   "away": "Lonestar ATX NE Pre-ECNL STXCL B2014/15 Red B",
+   "p": [
+    0.226,
+    0.254,
+    0.52
+   ],
+   "pick": "A",
+   "s": [
+    0,
+    1
+   ]
+  },
+  "1157726": {
+   "date": "2027-02-21",
+   "home": "Houstonians FC Pre-ECNL STXCL B2014/15",
+   "away": "San Antonio City SC Pre-ECNL STXCL B2014/15 Gold",
+   "p": [
+    0.598,
+    0.158,
+    0.244
+   ],
+   "pick": "H",
+   "s": [
+    3,
+    2
+   ]
+  },
+  "1157761": {
+   "date": "2027-02-27",
+   "home": "SG1 Pre-ECNL STXCL B2014/15",
+   "away": "Lonestar ATX NE Pre-ECNL STXCL B2014/15 Red A",
+   "p": [
+    0.205,
+    0.187,
+    0.608
+   ],
+   "pick": "A",
+   "s": [
+    1,
+    2
+   ]
+  },
+  "1157764": {
+   "date": "2027-02-27",
+   "home": "RISE SC Pre-ECNL STXCL B2014/15 Volt",
+   "away": "FC Westlake Pre-ECNL STXCL B2014/15 Blue",
+   "p": [
+    0.362,
+    0.235,
+    0.404
+   ],
+   "pick": "A",
+   "s": [
+    1,
+    2
+   ]
+  },
+  "1157765": {
+   "date": "2027-02-27",
+   "home": "AHFC Pre-ECNL STXCL B2014/15",
+   "away": "San Antonio FC Pre-ECNL STXCL B2014/15",
+   "p": [
+    0.34,
+    0.201,
+    0.46
+   ],
+   "pick": "A",
+   "s": [
+    1,
+    2
+   ]
+  },
+  "1157766": {
+   "date": "2027-02-27",
+   "home": "Houstonians FC Pre-ECNL STXCL B2014/15",
+   "away": "LTFC Pre-ECNL STXCL B2014/15",
+   "p": [
+    0.292,
+    0.192,
+    0.516
+   ],
+   "pick": "A",
+   "s": [
+    1,
+    2
+   ]
+  },
+  "1157783": {
+   "date": "2027-02-27",
+   "home": "HTX N Pre-ECNL STXCL B2014/15 I",
+   "away": "Lonestar ATX NE Pre-ECNL STXCL B2014/15 Red B",
+   "p": [
+    0.29,
+    0.239,
+    0.471
+   ],
+   "pick": "A",
+   "s": [
+    1,
+    2
+   ]
+  },
+  "1157788": {
+   "date": "2027-02-27",
+   "home": "HTX S Pre-ECNL STXCL B2014/15 I",
+   "away": "San Antonio City SC Pre-ECNL STXCL B2014/15 Gold",
+   "p": [
+    0.737,
+    0.148,
+    0.115
+   ],
+   "pick": "H",
+   "s": [
+    2,
+    1
+   ]
+  },
+  "1157789": {
+   "date": "2027-02-28",
+   "home": "SG1 Pre-ECNL STXCL B2014/15",
+   "away": "Lonestar ATX NE Pre-ECNL STXCL B2014/15 Red B",
+   "p": [
+    0.348,
+    0.243,
+    0.409
+   ],
+   "pick": "A",
+   "s": [
+    1,
+    2
+   ]
+  },
+  "1157790": {
+   "date": "2027-02-28",
+   "home": "Houstonians FC Pre-ECNL STXCL B2014/15",
+   "away": "Lonestar ATX NE Pre-ECNL STXCL B2014/15 Red A",
+   "p": [
+    0.025,
+    0.043,
+    0.933
+   ],
+   "pick": "A",
+   "s": [
+    1,
+    5
+   ]
+  },
+  "1157791": {
+   "date": "2027-02-28",
+   "home": "HTX N Pre-ECNL STXCL B2014/15 I",
+   "away": "FC Westlake Pre-ECNL STXCL B2014/15 Blue",
+   "p": [
+    0.576,
+    0.193,
+    0.231
+   ],
+   "pick": "H",
+   "s": [
+    2,
+    1
+   ]
+  },
+  "1157792": {
+   "date": "2027-02-28",
+   "home": "RISE SC Pre-ECNL STXCL B2014/15 Volt",
+   "away": "San Antonio FC Pre-ECNL STXCL B2014/15",
+   "p": [
+    0.449,
+    0.222,
+    0.329
+   ],
+   "pick": "H",
+   "s": [
+    2,
+    1
+   ]
+  },
+  "1157793": {
+   "date": "2027-02-28",
+   "home": "AHFC Pre-ECNL STXCL B2014/15",
+   "away": "San Antonio City SC Pre-ECNL STXCL B2014/15 Gold",
+   "p": [
+    0.543,
+    0.188,
+    0.269
+   ],
+   "pick": "H",
+   "s": [
+    2,
+    1
+   ]
+  },
+  "1157811": {
+   "date": "2027-02-28",
+   "home": "HTX S Pre-ECNL STXCL B2014/15 I",
+   "away": "LTFC Pre-ECNL STXCL B2014/15",
+   "p": [
+    0.465,
+    0.251,
+    0.284
+   ],
+   "pick": "H",
+   "s": [
+    1,
+    0
+   ]
   }
  },
  "u12b-4514-43461": {
@@ -672902,6 +675424,366 @@
    "s": [
     0,
     4
+   ]
+  },
+  "1157679": {
+   "date": "2027-02-20",
+   "home": "HTX N Pre-ECNL STXCL B2014/15 II",
+   "away": "San Antonio FC Pre-ECNL STXCL B2014/15 Black",
+   "p": [
+    0.841,
+    0.095,
+    0.064
+   ],
+   "pick": "H",
+   "s": [
+    3,
+    1
+   ]
+  },
+  "1157689": {
+   "date": "2027-02-20",
+   "home": "Challenge United Pre-ECNL STXCL B2014/15",
+   "away": "Lonestar SAT Pre-ECNL STXCL B2014/15",
+   "p": [
+    0.219,
+    0.203,
+    0.578
+   ],
+   "pick": "A",
+   "s": [
+    1,
+    2
+   ]
+  },
+  "1157701": {
+   "date": "2027-02-20",
+   "home": "RISE SC Pre-ECNL STXCL B2014/15 Sky",
+   "away": "Pflugerville FC Pre-ECNL STXCL B2014/15 Green",
+   "p": [
+    0.64,
+    0.177,
+    0.183
+   ],
+   "pick": "H",
+   "s": [
+    2,
+    1
+   ]
+  },
+  "1157702": {
+   "date": "2027-02-20",
+   "home": "AHFC Pre-ECNL STXCL B2014/15 Elite",
+   "away": "Barca Academy Austin Pre-ECNL STXCL B2014/15 Blue",
+   "p": [
+    0.153,
+    0.145,
+    0.702
+   ],
+   "pick": "A",
+   "s": [
+    1,
+    3
+   ]
+  },
+  "1157703": {
+   "date": "2027-02-20",
+   "home": "Challenge United East Pre-ECNL STXCL B2014/15",
+   "away": "Lonestar ATX NW Pre-ECNL STXCL B2014/15 Red A",
+   "p": [
+    0.116,
+    0.184,
+    0.7
+   ],
+   "pick": "A",
+   "s": [
+    0,
+    2
+   ]
+  },
+  "1157704": {
+   "date": "2027-02-20",
+   "home": "MAFC Pre-ECNL STXCL B2014/15",
+   "away": "FC Westlake Pre-ECNL STXCL B2014/15 White",
+   "p": [
+    0.959,
+    0.028,
+    0.013
+   ],
+   "pick": "H",
+   "s": [
+    5,
+    0
+   ]
+  },
+  "1157727": {
+   "date": "2027-02-21",
+   "home": "Challenge United Pre-ECNL STXCL B2014/15",
+   "away": "San Antonio FC Pre-ECNL STXCL B2014/15 Black",
+   "p": [
+    0.753,
+    0.123,
+    0.124
+   ],
+   "pick": "H",
+   "s": [
+    3,
+    1
+   ]
+  },
+  "1157728": {
+   "date": "2027-02-21",
+   "home": "AHFC Pre-ECNL STXCL B2014/15 Elite",
+   "away": "Pflugerville FC Pre-ECNL STXCL B2014/15 Green",
+   "p": [
+    0.756,
+    0.128,
+    0.116
+   ],
+   "pick": "H",
+   "s": [
+    3,
+    1
+   ]
+  },
+  "1157737": {
+   "date": "2027-02-21",
+   "home": "Challenge United East Pre-ECNL STXCL B2014/15",
+   "away": "Lonestar SAT Pre-ECNL STXCL B2014/15",
+   "p": [
+    0.046,
+    0.088,
+    0.865
+   ],
+   "pick": "A",
+   "s": [
+    0,
+    3
+   ]
+  },
+  "1157738": {
+   "date": "2027-02-21",
+   "home": "RISE SC Pre-ECNL STXCL B2014/15 Sky",
+   "away": "FC Westlake Pre-ECNL STXCL B2014/15 White",
+   "p": [
+    0.407,
+    0.206,
+    0.388
+   ],
+   "pick": "D",
+   "s": [
+    2,
+    1
+   ]
+  },
+  "1157739": {
+   "date": "2027-02-21",
+   "home": "HTX N Pre-ECNL STXCL B2014/15 II",
+   "away": "Lonestar ATX NW Pre-ECNL STXCL B2014/15 Red A",
+   "p": [
+    0.448,
+    0.287,
+    0.264
+   ],
+   "pick": "H",
+   "s": [
+    1,
+    0
+   ]
+  },
+  "1157740": {
+   "date": "2027-02-21",
+   "home": "MAFC Pre-ECNL STXCL B2014/15",
+   "away": "Barca Academy Austin Pre-ECNL STXCL B2014/15 Blue",
+   "p": [
+    0.719,
+    0.141,
+    0.14
+   ],
+   "pick": "H",
+   "s": [
+    3,
+    1
+   ]
+  },
+  "1157762": {
+   "date": "2027-02-27",
+   "home": "MAFC Pre-ECNL STXCL B2014/15",
+   "away": "Lonestar SAT Pre-ECNL STXCL B2014/15",
+   "p": [
+    0.641,
+    0.17,
+    0.19
+   ],
+   "pick": "H",
+   "s": [
+    2,
+    1
+   ]
+  },
+  "1157763": {
+   "date": "2027-02-27",
+   "home": "Challenge United Pre-ECNL STXCL B2014/15",
+   "away": "Pflugerville FC Pre-ECNL STXCL B2014/15 Green",
+   "p": [
+    0.824,
+    0.109,
+    0.068
+   ],
+   "pick": "H",
+   "s": [
+    3,
+    0
+   ]
+  },
+  "1157784": {
+   "date": "2027-02-27",
+   "home": "HTX N Pre-ECNL STXCL B2014/15 II",
+   "away": "Barca Academy Austin Pre-ECNL STXCL B2014/15 Blue",
+   "p": [
+    0.4,
+    0.248,
+    0.352
+   ],
+   "pick": "H",
+   "s": [
+    2,
+    1
+   ]
+  },
+  "1157785": {
+   "date": "2027-02-27",
+   "home": "AHFC Pre-ECNL STXCL B2014/15 Elite",
+   "away": "Lonestar ATX NW Pre-ECNL STXCL B2014/15 Red A",
+   "p": [
+    0.237,
+    0.211,
+    0.553
+   ],
+   "pick": "A",
+   "s": [
+    1,
+    2
+   ]
+  },
+  "1157786": {
+   "date": "2027-02-27",
+   "home": "Challenge United East Pre-ECNL STXCL B2014/15",
+   "away": "FC Westlake Pre-ECNL STXCL B2014/15 White",
+   "p": [
+    0.28,
+    0.207,
+    0.513
+   ],
+   "pick": "A",
+   "s": [
+    1,
+    2
+   ]
+  },
+  "1157787": {
+   "date": "2027-02-27",
+   "home": "RISE SC Pre-ECNL STXCL B2014/15 Sky",
+   "away": "San Antonio FC Pre-ECNL STXCL B2014/15 Black",
+   "p": [
+    0.501,
+    0.176,
+    0.323
+   ],
+   "pick": "H",
+   "s": [
+    3,
+    2
+   ]
+  },
+  "1157794": {
+   "date": "2027-02-28",
+   "home": "Challenge United Pre-ECNL STXCL B2014/15",
+   "away": "Lonestar ATX NW Pre-ECNL STXCL B2014/15 Red A",
+   "p": [
+    0.344,
+    0.262,
+    0.395
+   ],
+   "pick": "A",
+   "s": [
+    0,
+    1
+   ]
+  },
+  "1157812": {
+   "date": "2027-02-28",
+   "home": "MAFC Pre-ECNL STXCL B2014/15",
+   "away": "Pflugerville FC Pre-ECNL STXCL B2014/15 Green",
+   "p": [
+    0.991,
+    0.007,
+    0.002
+   ],
+   "pick": "H",
+   "s": [
+    7,
+    0
+   ]
+  },
+  "1157813": {
+   "date": "2027-02-28",
+   "home": "AHFC Pre-ECNL STXCL B2014/15 Elite",
+   "away": "FC Westlake Pre-ECNL STXCL B2014/15 White",
+   "p": [
+    0.523,
+    0.181,
+    0.296
+   ],
+   "pick": "H",
+   "s": [
+    2,
+    1
+   ]
+  },
+  "1157814": {
+   "date": "2027-02-28",
+   "home": "Challenge United East Pre-ECNL STXCL B2014/15",
+   "away": "San Antonio FC Pre-ECNL STXCL B2014/15 Black",
+   "p": [
+    0.347,
+    0.188,
+    0.465
+   ],
+   "pick": "A",
+   "s": [
+    1,
+    2
+   ]
+  },
+  "1157815": {
+   "date": "2027-02-28",
+   "home": "RISE SC Pre-ECNL STXCL B2014/15 Sky",
+   "away": "Barca Academy Austin Pre-ECNL STXCL B2014/15 Blue",
+   "p": [
+    0.108,
+    0.133,
+    0.759
+   ],
+   "pick": "A",
+   "s": [
+    1,
+    3
+   ]
+  },
+  "1157816": {
+   "date": "2027-02-28",
+   "home": "HTX N Pre-ECNL STXCL B2014/15 II",
+   "away": "Lonestar SAT Pre-ECNL STXCL B2014/15",
+   "p": [
+    0.338,
+    0.257,
+    0.405
+   ],
+   "pick": "A",
+   "s": [
+    0,
+    1
    ]
   }
  },
