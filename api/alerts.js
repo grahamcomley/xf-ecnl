@@ -604,7 +604,9 @@ export async function coverageAlert(env, now) {
   const day = Math.floor(now / (24 * HOUR));   // "last seen" by day, so the store is written at most daily when nothing changes
   for (const g of gaps) { seen[g.k] = seen[g.k] || {at: now}; seen[g.k].last = day; }
   for (const k of Object.keys(seen)) if (day - (seen[k].last || 0) > 30) delete seen[k];
-  const fresh = gaps.filter(g => !seen[g.k].sent && (site(env) === "live" || now - seen[g.k].at > 15 * 60 * 1000));
+  // Only gaps that need action buzz the phone (Graham, Dec 10): missing games or a new MLS NEXT source.
+  // "Watch" items (coming up, no schedule yet) are listed in Admin > Coverage only.
+  const fresh = gaps.filter(g => g.sev !== "watch" && !seen[g.k].sent && (site(env) === "live" || now - seen[g.k].at > 15 * 60 * 1000));
   let n = 0;
   if (fresh.length) {
     const owner = await env.USERS.get("cfg:owner");
