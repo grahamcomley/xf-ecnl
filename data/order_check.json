@@ -5620,6 +5620,25 @@
   ]
  },
  {
+  "conf": "u15b-4275-40457",
+  "name": "ECNL Boys Heartland",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 94442,
+    "team": "OK Energy FC",
+    "ours": [
+     11,
+     20
+    ],
+    "ecnl": [
+     10,
+     20
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u15b-4275-40451",
   "name": "ECNL Boys Heartland",
   "ours": [
@@ -5637,6 +5656,25 @@
    95651,
    82020,
    136339
+  ]
+ },
+ {
+  "conf": "u15b-4275-40451",
+  "name": "ECNL Boys Heartland",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 112787,
+    "team": "St. Louis Stars SC",
+    "ours": [
+     3,
+     6
+    ],
+    "ecnl": [
+     2,
+     3
+    ]
+   }
   ]
  },
  {
@@ -23119,6 +23157,18 @@
   "kind": "points",
   "teams": [
    {
+    "id": 131170,
+    "team": "Charlotte SA Blue",
+    "ours": [
+     11,
+     33
+    ],
+    "ecnl": [
+     10,
+     30
+    ]
+   },
+   {
     "id": 131307,
     "team": "Charlotte SA White",
     "ours": [
@@ -23128,6 +23178,18 @@
     "ecnl": [
      10,
      27
+    ]
+   },
+   {
+    "id": 69195,
+    "team": "NCFC Youth Elite",
+    "ours": [
+     10,
+     19
+    ],
+    "ecnl": [
+     9,
+     19
     ]
    },
    {
