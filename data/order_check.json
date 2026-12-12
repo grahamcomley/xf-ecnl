@@ -18111,10 +18111,10 @@
   "name": "ECNL RL Girls North Atlantic League Cup",
   "ours": [
    128083,
-   134974,
    52929,
    55345,
-   81397
+   81397,
+   134974
   ],
   "ecnl": [
    81397,
@@ -18122,6 +18122,37 @@
    128083,
    134974,
    55345
+  ]
+ },
+ {
+  "conf": "u16g-4405-41308",
+  "name": "ECNL RL Girls North Atlantic League Cup",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 128083,
+    "team": "PDA Blue",
+    "ours": [
+     1,
+     3
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   },
+   {
+    "id": 134974,
+    "team": "Philadelphia Ukrainian Nationals",
+    "ours": [
+     1,
+     0
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   }
   ]
  },
  {
