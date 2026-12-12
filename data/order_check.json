@@ -9794,8 +9794,8 @@
   "conf": "u19b-4339-40742",
   "name": "ECNL RL Boys Twin Cities",
   "ours": [
-   111570,
    137522,
+   111570,
    119076,
    103774,
    119416,
@@ -9820,6 +9820,37 @@
    119452,
    137617,
    136507
+  ]
+ },
+ {
+  "conf": "u19b-4339-40742",
+  "name": "ECNL RL Boys Twin Cities",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 137522,
+    "team": "Tonka United SA",
+    "ours": [
+     2,
+     6
+    ],
+    "ecnl": [
+     1,
+     3
+    ]
+   },
+   {
+    "id": 136507,
+    "team": "MN Thunder Academy",
+    "ours": [
+     2,
+     0
+    ],
+    "ecnl": [
+     1,
+     0
+    ]
+   }
   ]
  },
  {
