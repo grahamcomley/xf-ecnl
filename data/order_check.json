@@ -11774,12 +11774,12 @@
    132418,
    136016,
    134367,
+   134906,
    132869,
    112797,
    116014,
    131546,
-   134432,
-   134906
+   134432
   ],
   "ecnl": [
    113620,
@@ -11809,6 +11809,30 @@
     "ecnl": [
      15,
      28
+    ]
+   },
+   {
+    "id": 112797,
+    "team": "NUU Avalanche",
+    "ours": [
+     16,
+     14
+    ],
+    "ecnl": [
+     15,
+     14
+    ]
+   },
+   {
+    "id": 134906,
+    "team": "NM Rapids SC",
+    "ours": [
+     2,
+     3
+    ],
+    "ecnl": [
+     1,
+     0
     ]
    },
    {
@@ -12649,12 +12673,12 @@
   "conf": "u19b-4281-40502",
   "name": "ECNL Boys New England",
   "ours": [
+   84149,
    117476,
    59748,
    114724,
    134839,
-   135301,
-   84149
+   135301
   ],
   "ecnl": [
    84149,
@@ -12670,6 +12694,18 @@
   "name": "ECNL Boys New England",
   "kind": "points",
   "teams": [
+   {
+    "id": 84149,
+    "team": "AC Connecticut",
+    "ours": [
+     1,
+     3
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   },
    {
     "id": 117476,
     "team": "East Coast Surf SC",
@@ -12700,6 +12736,18 @@
     "ours": [
      1,
      1
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   },
+   {
+    "id": 135301,
+    "team": "Oakwood Soccer Club",
+    "ours": [
+     1,
+     0
     ],
     "ecnl": [
      0,
@@ -13666,6 +13714,37 @@
    133387,
    133064,
    113319
+  ]
+ },
+ {
+  "conf": "u19b-4343-40676",
+  "name": "ECNL RL Boys Mountain",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 136018,
+    "team": "Utah Athletic",
+    "ours": [
+     16,
+     44
+    ],
+    "ecnl": [
+     15,
+     43
+    ]
+   },
+   {
+    "id": 116015,
+    "team": "El Paso Locomotive",
+    "ours": [
+     5,
+     10
+    ],
+    "ecnl": [
+     4,
+     9
+    ]
+   }
   ]
  },
  {
@@ -30770,6 +30849,37 @@
    81272,
    68999,
    131269
+  ]
+ },
+ {
+  "conf": "u19g-4317-41393",
+  "name": "ECNL RL Girls Texas",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 59563,
+    "team": "SOLAR SC",
+    "ours": [
+     10,
+     28
+    ],
+    "ecnl": [
+     9,
+     25
+    ]
+   },
+   {
+    "id": 59496,
+    "team": "OK Energy FC Texas",
+    "ours": [
+     12,
+     7
+    ],
+    "ecnl": [
+     11,
+     7
+    ]
+   }
   ]
  },
  {
