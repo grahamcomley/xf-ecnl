@@ -6773,8 +6773,8 @@
   "name": "ECNL RL Boys Heartland",
   "ours": [
    132804,
-   116240,
    132547,
+   116240,
    116979,
    82872,
    136340,
@@ -6801,6 +6801,30 @@
   "name": "ECNL RL Boys Heartland",
   "kind": "points",
   "teams": [
+   {
+    "id": 132804,
+    "team": "Toca Fusion Elite",
+    "ours": [
+     3,
+     9
+    ],
+    "ecnl": [
+     2,
+     6
+    ]
+   },
+   {
+    "id": 116240,
+    "team": "Kansas City Athletics",
+    "ours": [
+     2,
+     3
+    ],
+    "ecnl": [
+     1,
+     3
+    ]
+   },
    {
     "id": 132547,
     "team": "Kansas City Surf",
