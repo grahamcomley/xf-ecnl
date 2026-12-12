@@ -4692,6 +4692,37 @@
   ]
  },
  {
+  "conf": "u14b-4324-41507",
+  "name": "ECNL RL Boys GLA",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 133891,
+    "team": "Liverpool FC-IA Michigan Central",
+    "ours": [
+     7,
+     13
+    ],
+    "ecnl": [
+     6,
+     12
+    ]
+   },
+   {
+    "id": 130473,
+    "team": "Cuyahoga Valley Soccer Academy",
+    "ours": [
+     9,
+     5
+    ],
+    "ecnl": [
+     8,
+     4
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u14b-4324-41512",
   "name": "ECNL RL Boys GLA",
   "ours": [
@@ -29195,46 +29226,15 @@
   ],
   "ecnl": [
    58149,
-   59556,
+   46755,
    59855,
+   54576,
+   59556,
    134116,
    130026,
-   46755,
    129742,
    39162,
-   60436,
-   54576
-  ]
- },
- {
-  "conf": "u19g-4268-40586",
-  "name": "ECNL Girls Northwest",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 59855,
-    "team": "Eastside FC",
-    "ours": [
-     1,
-     0
-    ],
-    "ecnl": [
-     0,
-     0
-    ]
-   },
-   {
-    "id": 46755,
-    "team": "PacNW",
-    "ours": [
-     1,
-     3
-    ],
-    "ecnl": [
-     0,
-     0
-    ]
-   }
+   60436
   ]
  },
  {
@@ -31200,9 +31200,9 @@
   "name": "ECNL Girls North Atlantic League Cup",
   "ours": [
    46947,
-   128086,
    134963,
    45827,
+   128086,
    46944
   ],
   "ecnl": [
@@ -31233,6 +31233,30 @@
    {
     "id": 46947,
     "team": "Match Fit Surf",
+    "ours": [
+     1,
+     3
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   },
+   {
+    "id": 128086,
+    "team": "PDA Blue",
+    "ours": [
+     1,
+     0
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   },
+   {
+    "id": 134963,
+    "team": "Philadelphia Ukrainian Nationals",
     "ours": [
      1,
      3
