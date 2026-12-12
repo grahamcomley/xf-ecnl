@@ -4548,11 +4548,11 @@
    111508,
    95017,
    135480,
+   134214,
    95154,
    92201,
-   134214,
-   133145,
    134271,
+   133145,
    134991,
    131790,
    115026,
@@ -4582,6 +4582,30 @@
   "name": "ECNL RL Boys North Atlantic",
   "kind": "points",
   "teams": [
+   {
+    "id": 134214,
+    "team": "Delaware FC",
+    "ours": [
+     12,
+     25
+    ],
+    "ecnl": [
+     11,
+     22
+    ]
+   },
+   {
+    "id": 133145,
+    "team": "STA",
+    "ours": [
+     12,
+     19
+    ],
+    "ecnl": [
+     11,
+     19
+    ]
+   },
    {
     "id": 94096,
     "team": "Baltimore Celtic",
@@ -9509,9 +9533,9 @@
    130578,
    130402,
    81005,
+   130476,
    83052,
    70532,
-   130476,
    133887
   ],
   "ecnl": [
@@ -9524,6 +9548,37 @@
    133887,
    130402,
    70532
+  ]
+ },
+ {
+  "conf": "u17b-4324-41510",
+  "name": "ECNL RL Boys GLA",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 130476,
+    "team": "Cuyahoga Valley Soccer Academy",
+    "ours": [
+     3,
+     3
+    ],
+    "ecnl": [
+     2,
+     0
+    ]
+   },
+   {
+    "id": 133887,
+    "team": "Liverpool FC IA Michigan Central",
+    "ours": [
+     4,
+     0
+    ],
+    "ecnl": [
+     3,
+     0
+    ]
+   }
   ]
  },
  {
@@ -15455,6 +15510,37 @@
   ]
  },
  {
+  "conf": "u14g-4272-40606",
+  "name": "ECNL Girls Texas",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 82159,
+    "team": "Sting Black",
+    "ours": [
+     8,
+     18
+    ],
+    "ecnl": [
+     7,
+     15
+    ]
+   },
+   {
+    "id": 99153,
+    "team": "Real Colorado Athletico",
+    "ours": [
+     12,
+     2
+    ],
+    "ecnl": [
+     11,
+     2
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u14g-4297-40995",
   "name": "ECNL RL Girls Florida",
   "ours": [
@@ -17060,8 +17146,8 @@
   "ours": [
    46056,
    89731,
-   131998,
    89720,
+   131998,
    89665,
    83371,
    78145,
@@ -17092,6 +17178,37 @@
    131499,
    69068,
    81903
+  ]
+ },
+ {
+  "conf": "u15g-4270-40595",
+  "name": "ECNL Girls Southeast",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 89720,
+    "team": "Concorde Fire Premier",
+    "ours": [
+     15,
+     32
+    ],
+    "ecnl": [
+     14,
+     29
+    ]
+   },
+   {
+    "id": 65968,
+    "team": "Alabama FC",
+    "ours": [
+     15,
+     16
+    ],
+    "ecnl": [
+     14,
+     16
+    ]
+   }
   ]
  },
  {
@@ -17594,8 +17711,32 @@
   "kind": "points",
   "teams": [
    {
+    "id": 94937,
+    "team": "Germantown Legends",
+    "ours": [
+     3,
+     9
+    ],
+    "ecnl": [
+     2,
+     6
+    ]
+   },
+   {
     "id": 134652,
     "team": "FC Alliance TN",
+    "ours": [
+     1,
+     0
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   },
+   {
+    "id": 97319,
+    "team": "Indy Eleven Spirit",
     "ours": [
      1,
      0
@@ -19884,12 +20025,12 @@
   "conf": "u16g-4301-41613",
   "name": "ECNL RL Girls GLA",
   "ours": [
-   113318,
-   131149,
-   133378,
    80951,
+   113318,
+   133378,
    94724,
-   95223
+   95223,
+   131149
   ],
   "ecnl": [
    94724,
@@ -19898,6 +20039,37 @@
    131149,
    80951,
    95223
+  ]
+ },
+ {
+  "conf": "u16g-4301-41613",
+  "name": "ECNL RL Girls GLA",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 131149,
+    "team": "Elite FC",
+    "ours": [
+     1,
+     0
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   },
+   {
+    "id": 80951,
+    "team": "FC Dayton",
+    "ours": [
+     1,
+     3
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   }
   ]
  },
  {
@@ -20014,8 +20186,8 @@
   "name": "ECNL RL Girls Mid-America",
   "ours": [
    133993,
-   132274,
    94936,
+   132274,
    133192,
    133934,
    134653,
@@ -20033,6 +20205,37 @@
    133192,
    133934,
    134090
+  ]
+ },
+ {
+  "conf": "u16g-4305-40800",
+  "name": "ECNL RL Girls Mid-America",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 94936,
+    "team": "Germantown Legends",
+    "ours": [
+     2,
+     4
+    ],
+    "ecnl": [
+     1,
+     1
+    ]
+   },
+   {
+    "id": 81461,
+    "team": "Indy Eleven Spirit",
+    "ours": [
+     1,
+     0
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   }
   ]
  },
  {
@@ -20486,8 +20689,8 @@
   "ours": [
    79045,
    112808,
-   81255,
    133473,
+   81255,
    83206,
    81299,
    133003,
@@ -20554,6 +20757,30 @@
     ],
     "ecnl": [
      0,
+     0
+    ]
+   },
+   {
+    "id": 133473,
+    "team": "Tennessee SC",
+    "ours": [
+     1,
+     3
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   },
+   {
+    "id": 134005,
+    "team": "Mercury",
+    "ours": [
+     2,
+     0
+    ],
+    "ecnl": [
+     1,
      0
     ]
    }
@@ -20769,6 +20996,18 @@
   "kind": "points",
   "teams": [
    {
+    "id": 133848,
+    "team": "Richmond United Orange",
+    "ours": [
+     9,
+     22
+    ],
+    "ecnl": [
+     8,
+     22
+    ]
+   },
+   {
     "id": 135209,
     "team": "SOCA Elite",
     "ours": [
@@ -20787,6 +21026,18 @@
   "name": "ECNL RL Girls Virginia",
   "kind": "points",
   "teams": [
+   {
+    "id": 134256,
+    "team": "Arlington Soccer Association",
+    "ours": [
+     9,
+     24
+    ],
+    "ecnl": [
+     8,
+     21
+    ]
+   },
    {
     "id": 135115,
     "team": "BRYC Academy",
@@ -20847,11 +21098,11 @@
   "conf": "u16g-4404-41518",
   "name": "ECNL Girls North Atlantic League Cup",
   "ours": [
-   128283,
-   135174,
    135489,
+   128283,
    68932,
-   131595
+   131595,
+   135174
   ],
   "ecnl": [
    135174,
@@ -20867,6 +21118,18 @@
   "kind": "points",
   "teams": [
    {
+    "id": 135174,
+    "team": "Bethesda SC",
+    "ours": [
+     1,
+     0
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   },
+   {
     "id": 131595,
     "team": "HEX FC Bucks",
     "ours": [
@@ -20881,6 +21144,18 @@
    {
     "id": 128283,
     "team": "PDA White",
+    "ours": [
+     1,
+     3
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   },
+   {
+    "id": 135489,
+    "team": "Penn Fusion Soccer Academy",
     "ours": [
      1,
      3
