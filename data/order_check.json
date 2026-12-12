@@ -9597,8 +9597,8 @@
    75519,
    133295,
    93727,
-   50712,
    87681,
+   50712,
    133293,
    113587,
    131206,
@@ -9621,6 +9621,37 @@
    128363,
    131491,
    50712
+  ]
+ },
+ {
+  "conf": "u17b-4261-41137",
+  "name": "ECNL RL Boys STXCL",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 95357,
+    "team": "MAFC ECNL RL STXCL B2009/10",
+    "ours": [
+     12,
+     34
+    ],
+    "ecnl": [
+     11,
+     31
+    ]
+   },
+   {
+    "id": 50712,
+    "team": "Houstonians FC ECNL RL STXCL B2009/10",
+    "ours": [
+     12,
+     14
+    ],
+    "ecnl": [
+     11,
+     14
+    ]
+   }
   ]
  },
  {
@@ -23982,13 +24013,13 @@
   "ours": [
    134374,
    36636,
+   59799,
    134805,
    14328,
-   36635,
    59680,
    68939,
-   60791,
-   59799
+   36635,
+   60791
   ],
   "ecnl": [
    134374,
@@ -24020,6 +24051,18 @@
     ]
    },
    {
+    "id": 36635,
+    "team": "FC Stars White",
+    "ours": [
+     1,
+     0
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   },
+   {
     "id": 60791,
     "team": "FSA FC",
     "ours": [
@@ -24028,6 +24071,18 @@
     ],
     "ecnl": [
      0,
+     0
+    ]
+   },
+   {
+    "id": 59799,
+    "team": "Scorpions SC",
+    "ours": [
+     2,
+     3
+    ],
+    "ecnl": [
+     1,
      0
     ]
    }
@@ -25506,6 +25561,37 @@
   ]
  },
  {
+  "conf": "u17g-4317-41392",
+  "name": "ECNL RL Girls Texas",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 69577,
+    "team": "SOLAR SC",
+    "ours": [
+     8,
+     19
+    ],
+    "ecnl": [
+     7,
+     19
+    ]
+   },
+   {
+    "id": 69199,
+    "team": "OK Energy FC Texas",
+    "ours": [
+     12,
+     11
+    ],
+    "ecnl": [
+     11,
+     8
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u17g-4318-42311",
   "name": "ECNL RL Girls Twin Cities",
   "ours": [
@@ -25795,10 +25881,10 @@
   "name": "ECNL RL Girls North Atlantic League Cup",
   "ours": [
    128085,
-   134973,
    55349,
    69500,
-   81693
+   81693,
+   134973
   ],
   "ecnl": [
    69500,
@@ -25806,6 +25892,37 @@
    128085,
    134973,
    55349
+  ]
+ },
+ {
+  "conf": "u17g-4405-41309",
+  "name": "ECNL RL Girls North Atlantic League Cup",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 128085,
+    "team": "PDA Blue",
+    "ours": [
+     1,
+     3
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   },
+   {
+    "id": 134973,
+    "team": "Philadelphia Ukrainian Nationals",
+    "ours": [
+     1,
+     0
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   }
   ]
  },
  {
@@ -26179,9 +26296,9 @@
    114124,
    60821,
    43957,
+   133267,
    113187,
    59402,
-   133267,
    133617
   ],
   "ecnl": [
@@ -26194,6 +26311,37 @@
    133617,
    43957,
    113187
+  ]
+ },
+ {
+  "conf": "u19g-4260-41142",
+  "name": "ECNL RL Girls STXCL",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 59402,
+    "team": "Lonestar SAT ECNL RL STXCL G2008/09",
+    "ours": [
+     8,
+     7
+    ],
+    "ecnl": [
+     7,
+     7
+    ]
+   },
+   {
+    "id": 133267,
+    "team": "LTFC ECNL RL STXCL G2008/09",
+    "ours": [
+     8,
+     10
+    ],
+    "ecnl": [
+     7,
+     7
+    ]
+   }
   ]
  },
  {
