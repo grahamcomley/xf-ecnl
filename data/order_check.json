@@ -13587,9 +13587,9 @@
    133330,
    133736,
    133940,
-   134062,
    75561,
-   134443
+   134443,
+   134062
   ],
   "ecnl": [
    134062,
@@ -13605,6 +13605,18 @@
   "name": "ECNL RL Boys Northeast",
   "kind": "points",
   "teams": [
+   {
+    "id": 134062,
+    "team": "BWP Football Academy",
+    "ours": [
+     1,
+     0
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   },
    {
     "id": 134443,
     "team": "Fox Soccer Academy",
@@ -13623,11 +13635,11 @@
   "conf": "u19b-4341-40700",
   "name": "ECNL RL Boys Northeast",
   "ours": [
+   96588,
    111790,
    114956,
    136716,
-   137893,
-   96588
+   137893
   ],
   "ecnl": [
    111790,
@@ -13645,6 +13657,18 @@
    {
     "id": 111790,
     "team": "Brentwood SC",
+    "ours": [
+     1,
+     3
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   },
+   {
+    "id": 96588,
+    "team": "Eastern FC",
     "ours": [
      1,
      3
@@ -28545,8 +28569,8 @@
   "name": "ECNL RL Girls North Atlantic League Cup",
   "ours": [
    128085,
-   55349,
    69500,
+   55349,
    81693,
    134973
   ],
@@ -28563,6 +28587,30 @@
   "name": "ECNL RL Girls North Atlantic League Cup",
   "kind": "points",
   "teams": [
+   {
+    "id": 69500,
+    "team": "Maryland United FC",
+    "ours": [
+     1,
+     3
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   },
+   {
+    "id": 81693,
+    "team": "Match Fit Surf",
+    "ours": [
+     1,
+     0
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   },
    {
     "id": 128085,
     "team": "PDA Blue",
