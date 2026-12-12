@@ -13902,6 +13902,37 @@
   ]
  },
  {
+  "conf": "u14g-4310-41915",
+  "name": "ECNL RL Girls Northeast",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 97112,
+    "team": "Connecticut FC Legacy",
+    "ours": [
+     11,
+     22
+    ],
+    "ecnl": [
+     10,
+     19
+    ]
+   },
+   {
+    "id": 94744,
+    "team": "Scorpions SC South",
+    "ours": [
+     11,
+     13
+    ],
+    "ecnl": [
+     10,
+     13
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u14g-4310-41900",
   "name": "ECNL RL Girls Northeast",
   "ours": [
