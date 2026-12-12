@@ -5394,18 +5394,18 @@
   "conf": "u15b-4282-40505",
   "name": "ECNL Boys North Atlantic",
   "ours": [
+   94666,
    112983,
    133138,
    134191,
    134263,
    134941,
-   134985,
    135483,
    66811,
    80788,
    82608,
    94640,
-   94666
+   134985
   ],
   "ecnl": [
    80788,
@@ -5420,6 +5420,37 @@
    133138,
    94666,
    82608
+  ]
+ },
+ {
+  "conf": "u15b-4282-40505",
+  "name": "ECNL Boys North Atlantic",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 134985,
+    "team": "Philadelphia Ukrainian Nationals",
+    "ours": [
+     1,
+     0
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   },
+   {
+    "id": 94666,
+    "team": "World Class FC",
+    "ours": [
+     1,
+     3
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   }
   ]
  },
  {
@@ -5901,12 +5932,12 @@
   "conf": "u15b-4340-41816",
   "name": "ECNL RL Boys New England",
   "ours": [
+   95587,
    135063,
    116994,
    135319,
-   95285,
-   95587,
-   95341
+   95341,
+   95285
   ],
   "ecnl": [
    135063,
@@ -5915,6 +5946,37 @@
    95285,
    135319,
    95341
+  ]
+ },
+ {
+  "conf": "u15b-4340-41816",
+  "name": "ECNL RL Boys New England",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 95587,
+    "team": "East Coast Surf SC",
+    "ours": [
+     1,
+     3
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   },
+   {
+    "id": 95285,
+    "team": "Manhattan SC",
+    "ours": [
+     1,
+     0
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   }
   ]
  },
  {
@@ -7090,10 +7152,10 @@
   "name": "ECNL Boys New England",
   "ours": [
    68685,
+   82496,
    116953,
    69505,
    134880,
-   82496,
    69751
   ],
   "ecnl": [
@@ -7152,6 +7214,30 @@
     "ours": [
      1,
      1
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   },
+   {
+    "id": 134880,
+    "team": "Select",
+    "ours": [
+     1,
+     0
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   },
+   {
+    "id": 82496,
+    "team": "SUSA FC ACADEMY",
+    "ours": [
+     1,
+     3
     ],
     "ecnl": [
      0,
@@ -7483,11 +7569,11 @@
   "ours": [
    94775,
    130709,
-   81156,
    69119,
+   81156,
    81788,
-   130378,
    131150,
+   130378,
    81158,
    81033,
    84002
@@ -7520,6 +7606,30 @@
     "ecnl": [
      2,
      6
+    ]
+   },
+   {
+    "id": 69119,
+    "team": "Louisville City Academy",
+    "ours": [
+     3,
+     6
+    ],
+    "ecnl": [
+     2,
+     3
+    ]
+   },
+   {
+    "id": 130378,
+    "team": "Blast FC Academy",
+    "ours": [
+     1,
+     0
+    ],
+    "ecnl": [
+     0,
+     0
     ]
    },
    {
@@ -7785,21 +7895,20 @@
  {
   "conf": "u16b-4341-40704",
   "name": "ECNL RL Boys Northeast",
-  "ours": [
-   133943,
-   133333,
-   133734,
-   134069,
-   82121,
-   134445
-  ],
-  "ecnl": [
-   133943,
-   133333,
-   134069,
-   133734,
-   82121,
-   134445
+  "kind": "points",
+  "teams": [
+   {
+    "id": 134069,
+    "team": "BWP Football Academy",
+    "ours": [
+     1,
+     1
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   }
   ]
  },
  {
@@ -7807,9 +7916,9 @@
   "name": "ECNL RL Boys Northeast",
   "ours": [
    111792,
+   96586,
    134215,
    137891,
-   96586,
    114954,
    136448
   ],
@@ -7820,6 +7929,25 @@
    96586,
    137891,
    134215
+  ]
+ },
+ {
+  "conf": "u16b-4341-40698",
+  "name": "ECNL RL Boys Northeast",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 96586,
+    "team": "Eastern FC",
+    "ours": [
+     1,
+     1
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   }
   ]
  },
  {
@@ -9332,11 +9460,11 @@
   "conf": "u17b-4341-40711",
   "name": "ECNL RL Boys Northeast",
   "ours": [
-   94906,
    113945,
    134287,
-   115511,
    133157,
+   94906,
+   115511,
    129981,
    96963,
    113710
@@ -9353,15 +9481,46 @@
   ]
  },
  {
+  "conf": "u17b-4341-40711",
+  "name": "ECNL RL Boys Northeast",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 94906,
+    "team": "FC Copa Academy",
+    "ours": [
+     2,
+     3
+    ],
+    "ecnl": [
+     1,
+     3
+    ]
+   },
+   {
+    "id": 133157,
+    "team": "Keystone Athletic",
+    "ours": [
+     1,
+     3
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u17b-4341-40705",
   "name": "ECNL RL Boys Northeast",
   "ours": [
    133735,
    134066,
-   134444,
    82120,
    133941,
-   133332
+   133332,
+   134444
   ],
   "ecnl": [
    134066,
@@ -9373,12 +9532,31 @@
   ]
  },
  {
+  "conf": "u17b-4341-40705",
+  "name": "ECNL RL Boys Northeast",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 134444,
+    "team": "Fox Soccer Academy",
+    "ours": [
+     1,
+     0
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u17b-4341-40699",
   "name": "ECNL RL Boys Northeast",
   "ours": [
    136449,
-   114955,
    111791,
+   114955,
    134207,
    137892,
    96587
@@ -9390,6 +9568,25 @@
    96587,
    137892,
    134207
+  ]
+ },
+ {
+  "conf": "u17b-4341-40699",
+  "name": "ECNL RL Boys Northeast",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 111791,
+    "team": "Brentwood SC",
+    "ours": [
+     1,
+     3
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   }
   ]
  },
  {
@@ -17566,6 +17763,37 @@
   ]
  },
  {
+  "conf": "u15g-4314-41411",
+  "name": "ECNL RL Girls Southeast",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 95348,
+    "team": "Concorde Fire Premier",
+    "ours": [
+     14,
+     23
+    ],
+    "ecnl": [
+     13,
+     20
+    ]
+   },
+   {
+    "id": 79872,
+    "team": "Atlanta Fire United",
+    "ours": [
+     15,
+     12
+    ],
+    "ecnl": [
+     14,
+     12
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u15g-4315-41749",
   "name": "ECNL RL Girls Southern Cal",
   "ours": [
@@ -18570,6 +18798,57 @@
    62229,
    82131,
    81526
+  ]
+ },
+ {
+  "conf": "u16g-4269-41863",
+  "name": "ECNL Girls Ohio Valley",
+  "ours": [
+   69945,
+   84176,
+   133465,
+   133002,
+   134641,
+   45765
+  ],
+  "ecnl": [
+   69945,
+   84176,
+   133465,
+   134641,
+   133002,
+   45765
+  ]
+ },
+ {
+  "conf": "u16g-4269-41863",
+  "name": "ECNL Girls Ohio Valley",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 69945,
+    "team": "Ohio Elite SA",
+    "ours": [
+     2,
+     6
+    ],
+    "ecnl": [
+     1,
+     3
+    ]
+   },
+   {
+    "id": 134641,
+    "team": "FC Alliance TN",
+    "ours": [
+     3,
+     3
+    ],
+    "ecnl": [
+     2,
+     3
+    ]
+   }
   ]
  },
  {
