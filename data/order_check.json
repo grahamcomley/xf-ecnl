@@ -4447,22 +4447,22 @@
   "conf": "u14b-4284-40522",
   "name": "ECNL Boys Northwest",
   "ours": [
-   84928,
    90869,
+   84928,
    82883,
-   135010,
    94525,
+   135010,
    94668,
    98188,
    92619,
    131398
   ],
   "ecnl": [
-   84928,
    90869,
+   84928,
    82883,
-   135010,
    94525,
+   135010,
    94668,
    92619,
    131398,
@@ -9700,6 +9700,18 @@
     ]
    },
    {
+    "id": 135555,
+    "team": "Arkansas Rising",
+    "ours": [
+     14,
+     30
+    ],
+    "ecnl": [
+     13,
+     27
+    ]
+   },
+   {
     "id": 135757,
     "team": "Kernow Storm FC",
     "ours": [
@@ -9709,6 +9721,18 @@
     "ecnl": [
      14,
      13
+    ]
+   },
+   {
+    "id": 135725,
+    "team": "Broken Arrow Soccer Club",
+    "ours": [
+     12,
+     7
+    ],
+    "ecnl": [
+     11,
+     7
     ]
    }
   ]
@@ -15494,6 +15518,37 @@
   ]
  },
  {
+  "conf": "u12g-4371-41754",
+  "name": "Pre-ECNL Girls Frontier",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 136388,
+    "team": "FC Wichita Red Pre-ECNL G2014/15",
+    "ours": [
+     10,
+     23
+    ],
+    "ecnl": [
+     9,
+     20
+    ]
+   },
+   {
+    "id": 135870,
+    "team": "Kansas City Surf Pre-ECNL G2014/15",
+    "ours": [
+     9,
+     0
+    ],
+    "ecnl": [
+     8,
+     0
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u12g-4372-41906",
   "name": "Pre-ECNL Girls GMA",
   "ours": [
@@ -15924,8 +15979,8 @@
    131384
   ],
   "ecnl": [
-   92015,
    136719,
+   92015,
    111862,
    134537,
    111493,
@@ -15934,37 +15989,6 @@
    93230,
    131384,
    90876
-  ]
- },
- {
-  "conf": "u12g-4384-41166",
-  "name": "Pre-ECNL Girls Northwest",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 92015,
-    "team": "Seattle United Pre-ECNL G2014/15",
-    "ours": [
-     8,
-     16
-    ],
-    "ecnl": [
-     7,
-     16
-    ]
-   },
-   {
-    "id": 93230,
-    "team": "XF Pre-ECNL G2014/15 1",
-    "ours": [
-     8,
-     18
-    ],
-    "ecnl": [
-     7,
-     15
-    ]
-   }
   ]
  },
  {
@@ -16081,43 +16105,12 @@
    132820,
    131223,
    109640,
-   132585,
    131207,
    132746,
    132760,
    132660,
+   132585,
    132496
-  ]
- },
- {
-  "conf": "u13g-4260-41141",
-  "name": "ECNL RL Girls STXCL",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 109640,
-    "team": "Lonestar SAT ECNL RL STXCL G2013/14 I",
-    "ours": [
-     13,
-     13
-    ],
-    "ecnl": [
-     12,
-     13
-    ]
-   },
-   {
-    "id": 132496,
-    "team": "TC Premier SC ECNL RL STXCL G2013/14",
-    "ours": [
-     13,
-     11
-    ],
-    "ecnl": [
-     12,
-     8
-    ]
-   }
   ]
  },
  {
@@ -16153,37 +16146,6 @@
   ]
  },
  {
-  "conf": "u13g-4260-41139",
-  "name": "ECNL RL Girls STXCL",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 129359,
-    "team": "Challenge ECNL RL STXCL G2013/14 II",
-    "ours": [
-     11,
-     28
-    ],
-    "ecnl": [
-     10,
-     27
-    ]
-   },
-   {
-    "id": 69845,
-    "team": "Imperial SC ECNL RL STXCL G2013/14",
-    "ours": [
-     11,
-     11
-    ],
-    "ecnl": [
-     10,
-     10
-    ]
-   }
-  ]
- },
- {
   "conf": "u13g-4264-41608",
   "name": "ECNL Girls Midwest",
   "ours": [
@@ -16205,37 +16167,6 @@
    134825,
    131930,
    131784
-  ]
- },
- {
-  "conf": "u13g-4264-41608",
-  "name": "ECNL Girls Midwest",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 131574,
-    "team": "Sporting Blue Valley",
-    "ours": [
-     14,
-     19
-    ],
-    "ecnl": [
-     13,
-     16
-    ]
-   },
-   {
-    "id": 97576,
-    "team": "Sporting Iowa",
-    "ours": [
-     11,
-     10
-    ],
-    "ecnl": [
-     10,
-     10
-    ]
-   }
   ]
  },
  {
@@ -16329,12 +16260,12 @@
   "name": "ECNL Girls Northwest",
   "ours": [
    129674,
+   99088,
    103559,
    90863,
-   127576,
    132621,
-   99088,
    99660,
+   127576,
    131336,
    134157,
    90917
@@ -16350,6 +16281,37 @@
    132621,
    99660,
    99088
+  ]
+ },
+ {
+  "conf": "u13g-4268-40581",
+  "name": "ECNL Girls Northwest",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 127576,
+    "team": "Avalanche",
+    "ours": [
+     1,
+     0
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   },
+   {
+    "id": 99088,
+    "team": "WA Premier",
+    "ours": [
+     1,
+     3
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   }
   ]
  },
  {
@@ -16408,8 +16370,8 @@
   ],
   "ecnl": [
    132463,
-   133032,
    126712,
+   133032,
    131925,
    131706,
    90259,
@@ -16424,156 +16386,6 @@
    112900,
    133715,
    126631
-  ]
- },
- {
-  "conf": "u13g-4271-40599",
-  "name": "ECNL Girls Southwest",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 133032,
-    "team": "Legends FC (CA)",
-    "ours": [
-     8,
-     20
-    ],
-    "ecnl": [
-     7,
-     19
-    ]
-   },
-   {
-    "id": 131925,
-    "team": "Beach Futbol Club (CA)",
-    "ours": [
-     7,
-     11
-    ],
-    "ecnl": [
-     6,
-     10
-    ]
-   },
-   {
-    "id": 90259,
-    "team": "Utah Royals FC-AZ",
-    "ours": [
-     8,
-     9
-    ],
-    "ecnl": [
-     7,
-     6
-    ]
-   },
-   {
-    "id": 134387,
-    "team": "Arizona Arsenal",
-    "ours": [
-     7,
-     4
-    ],
-    "ecnl": [
-     6,
-     4
-    ]
-   }
-  ]
- },
- {
-  "conf": "u13g-4272-40605",
-  "name": "ECNL Girls Texas",
-  "ours": [
-   96490,
-   108897,
-   131271,
-   69973,
-   131839,
-   131001,
-   94445,
-   111690,
-   129343,
-   69768,
-   132704,
-   132370,
-   127617,
-   132180,
-   134490,
-   129323
-  ],
-  "ecnl": [
-   96490,
-   108897,
-   131271,
-   69973,
-   131001,
-   94445,
-   131839,
-   129343,
-   69768,
-   111690,
-   132704,
-   132370,
-   127617,
-   132180,
-   134490,
-   129323
-  ]
- },
- {
-  "conf": "u13g-4272-40605",
-  "name": "ECNL Girls Texas",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 131839,
-    "team": "DKSC",
-    "ours": [
-     7,
-     12
-    ],
-    "ecnl": [
-     6,
-     9
-    ]
-   },
-   {
-    "id": 111690,
-    "team": "Sting Black",
-    "ours": [
-     8,
-     12
-    ],
-    "ecnl": [
-     7,
-     9
-    ]
-   },
-   {
-    "id": 127617,
-    "team": "Real Colorado Athletico",
-    "ours": [
-     12,
-     9
-    ],
-    "ecnl": [
-     11,
-     9
-    ]
-   },
-   {
-    "id": 132180,
-    "team": "Colorado Rush",
-    "ours": [
-     11,
-     5
-    ],
-    "ecnl": [
-     10,
-     5
-    ]
-   }
   ]
  },
  {
@@ -16600,109 +16412,6 @@
    132024,
    132025,
    112977
-  ]
- },
- {
-  "conf": "u13g-4296-40749",
-  "name": "ECNL RL Girls Carolinas",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 131302,
-    "team": "Charlotte SA White",
-    "ours": [
-     11,
-     30
-    ],
-    "ecnl": [
-     10,
-     27
-    ]
-   },
-   {
-    "id": 132024,
-    "team": "NCFC Youth Elite",
-    "ours": [
-     10,
-     25
-    ],
-    "ecnl": [
-     9,
-     24
-    ]
-   },
-   {
-    "id": 131162,
-    "team": "Charlotte SA Blue",
-    "ours": [
-     10,
-     22
-    ],
-    "ecnl": [
-     9,
-     21
-    ]
-   },
-   {
-    "id": 132374,
-    "team": "Highland FC",
-    "ours": [
-     11,
-     19
-    ],
-    "ecnl": [
-     10,
-     16
-    ]
-   },
-   {
-    "id": 132025,
-    "team": "NCFC Youth Premier",
-    "ours": [
-     10,
-     16
-    ],
-    "ecnl": [
-     9,
-     13
-    ]
-   },
-   {
-    "id": 132334,
-    "team": "Catawba Valley YSA",
-    "ours": [
-     9,
-     3
-    ],
-    "ecnl": [
-     8,
-     3
-    ]
-   },
-   {
-    "id": 129056,
-    "team": "South Carolina Surf",
-    "ours": [
-     9,
-     1
-    ],
-    "ecnl": [
-     8,
-     1
-    ]
-   },
-   {
-    "id": 134663,
-    "team": "Wilmington Hammerheads",
-    "ours": [
-     8,
-     0
-    ],
-    "ecnl": [
-     7,
-     0
-    ]
-   }
   ]
  },
  {
@@ -16773,37 +16482,6 @@
    93175,
    129325,
    135877
-  ]
- },
- {
-  "conf": "u13g-4299-40767",
-  "name": "ECNL RL Girls Frontier",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 135877,
-    "team": "Kansas City Surf",
-    "ours": [
-     14,
-     24
-    ],
-    "ecnl": [
-     13,
-     21
-    ]
-   },
-   {
-    "id": 136396,
-    "team": "FC Wichita Navy",
-    "ours": [
-     13,
-     10
-    ],
-    "ecnl": [
-     12,
-     10
-    ]
-   }
   ]
  },
  {
@@ -16915,63 +16593,21 @@
  {
   "conf": "u13g-4304-40785",
   "name": "ECNL RL Girls Heartland",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 134830,
-    "team": "St. Louis Scott Gallagher IL",
-    "ours": [
-     11,
-     33
-    ],
-    "ecnl": [
-     10,
-     30
-    ]
-   },
-   {
-    "id": 134828,
-    "team": "St. Louis Scott Gallagher MO",
-    "ours": [
-     11,
-     25
-    ],
-    "ecnl": [
-     10,
-     25
-    ]
-   }
-  ]
- },
- {
-  "conf": "u13g-4305-40797",
-  "name": "ECNL RL Girls Mid-America",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 133187,
-    "team": "Lobos Rush",
-    "ours": [
-     6,
-     9
-    ],
-    "ecnl": [
-     5,
-     8
-    ]
-   },
-   {
-    "id": 132277,
-    "team": "Tennessee United SC",
-    "ours": [
-     4,
-     5
-    ],
-    "ecnl": [
-     3,
-     4
-    ]
-   }
+  "ours": [
+   134830,
+   134828,
+   136102,
+   114517,
+   111536,
+   131931
+  ],
+  "ecnl": [
+   131931,
+   111536,
+   134830,
+   134828,
+   136102,
+   114517
   ]
  },
  {
@@ -17014,65 +16650,10 @@
    132771,
    132620,
    131542,
+   135587,
    131426,
    133665,
-   133358,
-   135587
-  ]
- },
- {
-  "conf": "u13g-4306-40803",
-  "name": "ECNL RL Girls Mountain",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 134911,
-    "team": "NM Rapids SC",
-    "ours": [
-     3,
-     9
-    ],
-    "ecnl": [
-     2,
-     6
-    ]
-   },
-   {
-    "id": 133038,
-    "team": "Colorado Storm Central",
-    "ours": [
-     14,
-     20
-    ],
-    "ecnl": [
-     13,
-     20
-    ]
-   },
-   {
-    "id": 131426,
-    "team": "Colorado Storm North",
-    "ours": [
-     15,
-     5
-    ],
-    "ecnl": [
-     14,
-     4
-    ]
-   },
-   {
-    "id": 135587,
-    "team": "El Paso Locomotive FC",
-    "ours": [
-     3,
-     1
-    ],
-    "ecnl": [
-     2,
-     0
-    ]
-   }
+   133358
   ]
  },
  {
@@ -17189,37 +16770,6 @@
    127258,
    135812,
    68053
-  ]
- },
- {
-  "conf": "u13g-4310-41916",
-  "name": "ECNL RL Girls Northeast",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 114667,
-    "team": "Connecticut FC Legacy",
-    "ours": [
-     11,
-     19
-    ],
-    "ecnl": [
-     10,
-     16
-    ]
-   },
-   {
-    "id": 116947,
-    "team": "Scorpions SC South",
-    "ours": [
-     11,
-     12
-    ],
-    "ecnl": [
-     10,
-     12
-    ]
-   }
   ]
  },
  {
@@ -17389,64 +16939,9 @@
    93979,
    133777,
    110577,
-   133184,
    80537,
+   133184,
    110408
-  ]
- },
- {
-  "conf": "u13g-4313-41471",
-  "name": "ECNL RL Girls Ohio Valley",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 82473,
-    "team": "Pittsburgh Riverhounds",
-    "ours": [
-     11,
-     20
-    ],
-    "ecnl": [
-     10,
-     19
-    ]
-   },
-   {
-    "id": 133777,
-    "team": "NWI Lions United",
-    "ours": [
-     12,
-     16
-    ],
-    "ecnl": [
-     11,
-     15
-    ]
-   },
-   {
-    "id": 133184,
-    "team": "WNY Flash",
-    "ours": [
-     11,
-     1
-    ],
-    "ecnl": [
-     10,
-     1
-    ]
-   },
-   {
-    "id": 80537,
-    "team": "Indiana Elite FC",
-    "ours": [
-     12,
-     4
-    ],
-    "ecnl": [
-     11,
-     1
-    ]
-   }
   ]
  },
  {
@@ -18046,37 +17541,6 @@
   ]
  },
  {
-  "conf": "u14g-4264-41609",
-  "name": "ECNL Girls Midwest",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 131580,
-    "team": "Sporting Blue Valley",
-    "ours": [
-     14,
-     15
-    ],
-    "ecnl": [
-     13,
-     12
-    ]
-   },
-   {
-    "id": 95236,
-    "team": "Sporting Iowa",
-    "ours": [
-     11,
-     1
-    ],
-    "ecnl": [
-     10,
-     1
-    ]
-   }
-  ]
- },
- {
   "conf": "u14g-4265-40564",
   "name": "ECNL Girls New England",
   "ours": [
@@ -18289,74 +17753,19 @@
    132462,
    131924,
    135886,
-   133029,
+   133714,
    64010,
    100497,
    99201,
    126748,
-   134386,
    90258,
+   134386,
    90410,
    79075,
    131709,
    100065,
    134082,
-   133714
-  ]
- },
- {
-  "conf": "u14g-4271-40600",
-  "name": "ECNL Girls Southwest",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 131924,
-    "team": "Beach Futbol Club (CA)",
-    "ours": [
-     7,
-     17
-    ],
-    "ecnl": [
-     6,
-     14
-    ]
-   },
-   {
-    "id": 133029,
-    "team": "Legends FC (CA)",
-    "ours": [
-     8,
-     15
-    ],
-    "ecnl": [
-     7,
-     15
-    ]
-   },
-   {
-    "id": 134386,
-    "team": "Arizona Arsenal",
-    "ours": [
-     7,
-     7
-    ],
-    "ecnl": [
-     6,
-     7
-    ]
-   },
-   {
-    "id": 90258,
-    "team": "Utah Royals FC-AZ",
-    "ours": [
-     8,
-     9
-    ],
-    "ecnl": [
-     7,
-     6
-    ]
-   }
+   133029
   ]
  },
  {
@@ -18384,10 +17793,9 @@
    59794,
    115991,
    111849,
-   82159,
-   114045,
    129342,
    131272,
+   114045,
    99152,
    80828,
    90652,
@@ -18396,167 +17804,8 @@
    71431,
    78763,
    132703,
-   99153
-  ]
- },
- {
-  "conf": "u14g-4272-40606",
-  "name": "ECNL Girls Texas",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 82159,
-    "team": "Sting Black",
-    "ours": [
-     8,
-     18
-    ],
-    "ecnl": [
-     7,
-     15
-    ]
-   },
-   {
-    "id": 114045,
-    "team": "DKSC",
-    "ours": [
-     7,
-     12
-    ],
-    "ecnl": [
-     6,
-     12
-    ]
-   },
-   {
-    "id": 90652,
-    "team": "Colorado Rush",
-    "ours": [
-     11,
-     16
-    ],
-    "ecnl": [
-     10,
-     13
-    ]
-   },
-   {
-    "id": 99153,
-    "team": "Real Colorado Athletico",
-    "ours": [
-     12,
-     2
-    ],
-    "ecnl": [
-     11,
-     2
-    ]
-   }
-  ]
- },
- {
-  "conf": "u14g-4296-40750",
-  "name": "ECNL RL Girls Carolinas",
-  "ours": [
-   112345,
-   131303,
-   132376,
-   134664,
-   131165,
-   112346,
-   132053,
-   95058,
-   129055
-  ],
-  "ecnl": [
-   112345,
-   131303,
-   132376,
-   131165,
-   134664,
-   112346,
-   132053,
-   95058,
-   129055
-  ]
- },
- {
-  "conf": "u14g-4296-40750",
-  "name": "ECNL RL Girls Carolinas",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 131303,
-    "team": "Charlotte SA White",
-    "ours": [
-     11,
-     25
-    ],
-    "ecnl": [
-     10,
-     22
-    ]
-   },
-   {
-    "id": 132376,
-    "team": "Highland FC",
-    "ours": [
-     11,
-     20
-    ],
-    "ecnl": [
-     10,
-     17
-    ]
-   },
-   {
-    "id": 134664,
-    "team": "Wilmington Hammerheads",
-    "ours": [
-     8,
-     11
-    ],
-    "ecnl": [
-     7,
-     8
-    ]
-   },
-   {
-    "id": 112346,
-    "team": "NCFC Youth Premier",
-    "ours": [
-     10,
-     10
-    ],
-    "ecnl": [
-     9,
-     10
-    ]
-   },
-   {
-    "id": 132053,
-    "team": "Catawba Valley YSA",
-    "ours": [
-     9,
-     8
-    ],
-    "ecnl": [
-     8,
-     8
-    ]
-   },
-   {
-    "id": 129055,
-    "team": "South Carolina Surf",
-    "ours": [
-     9,
-     1
-    ],
-    "ecnl": [
-     8,
-     1
-    ]
-   }
+   99153,
+   82159
   ]
  },
  {
@@ -18606,59 +17855,6 @@
   ]
  },
  {
-  "conf": "u14g-4299-40768",
-  "name": "ECNL RL Girls Frontier",
-  "ours": [
-   135733,
-   135878,
-   127372,
-   132732,
-   136395,
-   79574,
-   78760
-  ],
-  "ecnl": [
-   135733,
-   127372,
-   135878,
-   132732,
-   136395,
-   79574,
-   78760
-  ]
- },
- {
-  "conf": "u14g-4299-40768",
-  "name": "ECNL RL Girls Frontier",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 135878,
-    "team": "Kansas City Surf",
-    "ours": [
-     13,
-     23
-    ],
-    "ecnl": [
-     12,
-     20
-    ]
-   },
-   {
-    "id": 136395,
-    "team": "FC Wichita Navy",
-    "ours": [
-     12,
-     13
-    ],
-    "ecnl": [
-     11,
-     13
-    ]
-   }
-  ]
- },
- {
   "conf": "u14g-4299-40762",
   "name": "ECNL RL Girls Frontier",
   "ours": [
@@ -18678,37 +17874,6 @@
    91921,
    135872,
    114829
-  ]
- },
- {
-  "conf": "u14g-4299-40762",
-  "name": "ECNL RL Girls Frontier",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 132680,
-    "team": "FC Tulsa Academy",
-    "ours": [
-     11,
-     29
-    ],
-    "ecnl": [
-     10,
-     26
-    ]
-   },
-   {
-    "id": 134722,
-    "team": "Arkansas Comets FC",
-    "ours": [
-     13,
-     17
-    ],
-    "ecnl": [
-     12,
-     17
-    ]
-   }
   ]
  },
  {
@@ -18862,37 +18027,6 @@
   ]
  },
  {
-  "conf": "u14g-4304-40786",
-  "name": "ECNL RL Girls Heartland",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 134838,
-    "team": "St. Louis Scott Gallagher MO",
-    "ours": [
-     11,
-     27
-    ],
-    "ecnl": [
-     10,
-     27
-    ]
-   },
-   {
-    "id": 134841,
-    "team": "St. Louis Scott Gallagher IL",
-    "ours": [
-     11,
-     18
-    ],
-    "ecnl": [
-     10,
-     15
-    ]
-   }
-  ]
- },
- {
   "conf": "u14g-4305-40798",
   "name": "ECNL RL Girls Mid-America",
   "ours": [
@@ -18907,46 +18041,15 @@
    133937
   ],
   "ecnl": [
-   132276,
    133191,
+   132276,
+   133988,
    135782,
    134651,
    134095,
    106250,
    133937,
-   133988,
    112682
-  ]
- },
- {
-  "conf": "u14g-4305-40798",
-  "name": "ECNL RL Girls Mid-America",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 132276,
-    "team": "Tennessee United SC",
-    "ours": [
-     4,
-     6
-    ],
-    "ecnl": [
-     3,
-     6
-    ]
-   },
-   {
-    "id": 133191,
-    "team": "Lobos Rush",
-    "ours": [
-     6,
-     10
-    ],
-    "ecnl": [
-     5,
-     7
-    ]
-   }
   ]
  },
  {
@@ -18975,9 +18078,9 @@
   ],
   "ecnl": [
    132115,
+   135588,
    133175,
    132912,
-   135588,
    133040,
    111977,
    114063,
@@ -18993,37 +18096,6 @@
    132860,
    115481,
    97349
-  ]
- },
- {
-  "conf": "u14g-4306-40804",
-  "name": "ECNL RL Girls Mountain",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 135588,
-    "team": "El Paso Locomotive FC",
-    "ours": [
-     3,
-     7
-    ],
-    "ecnl": [
-     2,
-     4
-    ]
-   },
-   {
-    "id": 113543,
-    "team": "Colorado Storm North",
-    "ours": [
-     15,
-     7
-    ],
-    "ecnl": [
-     14,
-     7
-    ]
-   }
   ]
  },
  {
@@ -19191,37 +18263,6 @@
   ]
  },
  {
-  "conf": "u14g-4310-41915",
-  "name": "ECNL RL Girls Northeast",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 97112,
-    "team": "Connecticut FC Legacy",
-    "ours": [
-     11,
-     22
-    ],
-    "ecnl": [
-     10,
-     19
-    ]
-   },
-   {
-    "id": 94744,
-    "team": "Scorpions SC South",
-    "ours": [
-     11,
-     13
-    ],
-    "ecnl": [
-     10,
-     13
-    ]
-   }
-  ]
- },
- {
   "conf": "u14g-4310-41900",
   "name": "ECNL RL Girls Northeast",
   "ours": [
@@ -19362,66 +18403,11 @@
    133778,
    64402,
    106386,
-   82474,
    115224,
+   82474,
    80940,
    80538,
    80686
-  ]
- },
- {
-  "conf": "u14g-4313-41472",
-  "name": "ECNL RL Girls Ohio Valley",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 133778,
-    "team": "NWI Lions United",
-    "ours": [
-     12,
-     29
-    ],
-    "ecnl": [
-     11,
-     26
-    ]
-   },
-   {
-    "id": 82474,
-    "team": "Pittsburgh Riverhounds",
-    "ours": [
-     11,
-     8
-    ],
-    "ecnl": [
-     10,
-     8
-    ]
-   },
-   {
-    "id": 115224,
-    "team": "WNY Flash",
-    "ours": [
-     11,
-     11
-    ],
-    "ecnl": [
-     10,
-     8
-    ]
-   },
-   {
-    "id": 80538,
-    "team": "Indiana Elite FC",
-    "ours": [
-     12,
-     2
-    ],
-    "ecnl": [
-     11,
-     2
-    ]
-   }
   ]
  },
  {
@@ -29665,6 +28651,18 @@
   "kind": "points",
   "teams": [
    {
+    "id": 59255,
+    "team": "Concorde Fire Platinum",
+    "ours": [
+     15,
+     43
+    ],
+    "ecnl": [
+     14,
+     40
+    ]
+   },
+   {
     "id": 59236,
     "team": "Concorde Fire Premier",
     "ours": [
@@ -29674,6 +28672,18 @@
     "ecnl": [
      14,
      24
+    ]
+   },
+   {
+    "id": 131496,
+    "team": "GSA",
+    "ours": [
+     15,
+     22
+    ],
+    "ecnl": [
+     14,
+     22
     ]
    },
    {
@@ -31447,11 +30457,11 @@
   "conf": "u19g-4405-41927",
   "name": "ECNL RL Girls North Atlantic League Cup",
   "ours": [
-   128288,
-   135188,
    135498,
+   128288,
    59672,
-   131610
+   131610,
+   135188
   ],
   "ecnl": [
    135188,
@@ -31467,6 +30477,18 @@
   "kind": "points",
   "teams": [
    {
+    "id": 135188,
+    "team": "Bethesda SC",
+    "ours": [
+     1,
+     0
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   },
+   {
     "id": 131610,
     "team": "HEX FC Bucks",
     "ours": [
@@ -31481,6 +30503,18 @@
    {
     "id": 128288,
     "team": "PDA White",
+    "ours": [
+     1,
+     3
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   },
+   {
+    "id": 135498,
+    "team": "Penn Fusion Soccer Academy",
     "ours": [
      1,
      3
