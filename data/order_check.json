@@ -11037,6 +11037,37 @@
   ]
  },
  {
+  "conf": "u11g-4381-41016",
+  "name": "Pre-ECNL Girls Florida",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 132169,
+    "team": "SWFL PREMIER FC PRE-ECNL G2015/16",
+    "ours": [
+     6,
+     6
+    ],
+    "ecnl": [
+     5,
+     3
+    ]
+   },
+   {
+    "id": 135933,
+    "team": "Florida Tropics Academy Pre-ECNL G2015/16",
+    "ours": [
+     7,
+     3
+    ],
+    "ecnl": [
+     6,
+     3
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u11g-4382-41883",
   "name": "Pre-ECNL Girls Far West",
   "ours": [
@@ -18519,37 +18550,6 @@
   ]
  },
  {
-  "conf": "u17g-4304-40789",
-  "name": "ECNL RL Girls Heartland",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 134874,
-    "team": "St. Louis Scott Gallagher MO",
-    "ours": [
-     16,
-     35
-    ],
-    "ecnl": [
-     15,
-     32
-    ]
-   },
-   {
-    "id": 134871,
-    "team": "St. Louis Scott Gallagher IL",
-    "ours": [
-     16,
-     31
-    ],
-    "ecnl": [
-     15,
-     31
-    ]
-   }
-  ]
- },
- {
   "conf": "u17g-4305-40801",
   "name": "ECNL RL Girls Mid-America",
   "ours": [
@@ -18682,26 +18682,26 @@
   "conf": "u17g-4308-41402",
   "name": "ECNL RL Girls New England",
   "ours": [
+   69996,
    69532,
    134822,
-   40679,
    47762,
    47763,
    59681,
    60792,
-   69996,
+   40679,
    134396
   ],
   "ecnl": [
-   69532,
    69996,
+   69532,
+   40679,
+   134396,
    134822,
    47763,
    47762,
    60792,
-   59681,
-   40679,
-   134396
+   59681
   ]
  },
  {
