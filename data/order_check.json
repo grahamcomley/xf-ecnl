@@ -8311,18 +8311,18 @@
   "conf": "u16b-4282-40506",
   "name": "ECNL Boys North Atlantic",
   "ours": [
+   82167,
    112984,
    133139,
    134188,
    134265,
    134940,
-   134982,
    135487,
    55378,
    80782,
    81398,
-   82167,
-   82610
+   82610,
+   134982
   ],
   "ecnl": [
    80782,
@@ -8337,6 +8337,37 @@
    82610,
    133139,
    82167
+  ]
+ },
+ {
+  "conf": "u16b-4282-40506",
+  "name": "ECNL Boys North Atlantic",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 134982,
+    "team": "Philadelphia Ukrainian Nationals",
+    "ours": [
+     1,
+     0
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   },
+   {
+    "id": 82167,
+    "team": "World Class FC",
+    "ours": [
+     1,
+     3
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   }
   ]
  },
  {
@@ -15720,16 +15751,16 @@
   "conf": "u13g-4268-40581",
   "name": "ECNL Girls Northwest",
   "ours": [
+   129674,
    103559,
    90863,
    127576,
-   129674,
    132621,
-   90917,
    99088,
    99660,
    131336,
-   134157
+   134157,
+   90917
   ],
   "ecnl": [
    90863,
@@ -15755,6 +15786,30 @@
     "ours": [
      1,
      0
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   },
+   {
+    "id": 90917,
+    "team": "Oregon Surf",
+    "ours": [
+     1,
+     0
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   },
+   {
+    "id": 129674,
+    "team": "Portland Thorns",
+    "ours": [
+     1,
+     3
     ],
     "ecnl": [
      0,
@@ -17469,6 +17524,37 @@
   ]
  },
  {
+  "conf": "u14g-4264-41609",
+  "name": "ECNL Girls Midwest",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 131580,
+    "team": "Sporting Blue Valley",
+    "ours": [
+     14,
+     15
+    ],
+    "ecnl": [
+     13,
+     12
+    ]
+   },
+   {
+    "id": 95236,
+    "team": "Sporting Iowa",
+    "ours": [
+     11,
+     1
+    ],
+    "ecnl": [
+     10,
+     1
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u14g-4265-40564",
   "name": "ECNL Girls New England",
   "ours": [
@@ -18324,9 +18410,9 @@
   "name": "ECNL RL Girls Mountain",
   "ours": [
    132115,
+   135588,
    133175,
    132912,
-   135588,
    133040,
    111977,
    97349,
@@ -18338,8 +18424,8 @@
    112013,
    133666,
    112795,
-   113543,
    134912,
+   113543,
    132860,
    115481
   ],
@@ -18363,6 +18449,37 @@
    132860,
    115481,
    97349
+  ]
+ },
+ {
+  "conf": "u14g-4306-40804",
+  "name": "ECNL RL Girls Mountain",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 135588,
+    "team": "El Paso Locomotive FC",
+    "ours": [
+     3,
+     7
+    ],
+    "ecnl": [
+     2,
+     4
+    ]
+   },
+   {
+    "id": 113543,
+    "team": "Colorado Storm North",
+    "ours": [
+     15,
+     7
+    ],
+    "ecnl": [
+     14,
+     7
+    ]
+   }
   ]
  },
  {
@@ -24485,6 +24602,30 @@
     "ecnl": [
      13,
      26
+    ]
+   },
+   {
+    "id": 82188,
+    "team": "South Carolina United",
+    "ours": [
+     15,
+     20
+    ],
+    "ecnl": [
+     14,
+     17
+    ]
+   },
+   {
+    "id": 69010,
+    "team": "CESA Liberty",
+    "ours": [
+     15,
+     13
+    ],
+    "ecnl": [
+     14,
+     13
     ]
    }
   ]
