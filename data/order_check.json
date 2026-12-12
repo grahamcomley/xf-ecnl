@@ -316,6 +316,37 @@
   ]
  },
  {
+  "conf": "u11b-4360-40813",
+  "name": "Pre-ECNL Boys Frontier",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 135777,
+    "team": "Broken Arrow Soccer Club Pre-ECNL B2015/16",
+    "ours": [
+     14,
+     25
+    ],
+    "ecnl": [
+     13,
+     22
+    ]
+   },
+   {
+    "id": 135560,
+    "team": "Arkansas Rising Pre-ECNL B2015/16",
+    "ours": [
+     13,
+     12
+    ],
+    "ecnl": [
+     12,
+     12
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u11b-4361-41036",
   "name": "Pre-ECNL Boys Heartland",
   "ours": [
@@ -4645,13 +4676,13 @@
    119437,
    137622,
    119127,
-   119294,
    119073,
    137537,
+   119294,
    119319,
    137564,
-   119446,
    119462,
+   119446,
    119271,
    137591
   ],
@@ -4690,6 +4721,18 @@
     ]
    },
    {
+    "id": 119294,
+    "team": "Western Wisconsin Soccer",
+    "ours": [
+     8,
+     11
+    ],
+    "ecnl": [
+     7,
+     11
+    ]
+   },
+   {
     "id": 119271,
     "team": "Salvo SC",
     "ours": [
@@ -4723,6 +4766,18 @@
     "ecnl": [
      7,
      7
+    ]
+   },
+   {
+    "id": 119462,
+    "team": "Keliix-Intra SC",
+    "ours": [
+     8,
+     7
+    ],
+    "ecnl": [
+     7,
+     4
     ]
    }
   ]
@@ -14480,8 +14535,8 @@
    133962,
    111918,
    131340,
-   136720,
    134530,
+   136720,
    90632,
    131385
   ],
@@ -14489,44 +14544,13 @@
    91523,
    90630,
    133962,
-   110037,
    111918,
    131340,
-   136720,
    134530,
+   136720,
    90632,
-   131385
-  ]
- },
- {
-  "conf": "u11g-4384-41165",
-  "name": "Pre-ECNL Girls Northwest",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 91523,
-    "team": "XF Pre-ECNL G2015/16 1",
-    "ours": [
-     8,
-     24
-    ],
-    "ecnl": [
-     7,
-     21
-    ]
-   },
-   {
-    "id": 133962,
-    "team": "Seattle United Pre-ECNL G2015/16",
-    "ours": [
-     8,
-     16
-    ],
-    "ecnl": [
-     7,
-     16
-    ]
-   }
+   131385,
+   110037
   ]
  },
  {
@@ -21433,6 +21457,18 @@
   "kind": "points",
   "teams": [
    {
+    "id": 67563,
+    "team": "VSA",
+    "ours": [
+     9,
+     24
+    ],
+    "ecnl": [
+     8,
+     21
+    ]
+   },
+   {
     "id": 135205,
     "team": "SOCA Elite",
     "ours": [
@@ -21475,6 +21511,18 @@
   "name": "ECNL RL Girls Virginia",
   "kind": "points",
   "teams": [
+   {
+    "id": 135562,
+    "team": "Beach FC (VA)",
+    "ours": [
+     9,
+     17
+    ],
+    "ecnl": [
+     8,
+     17
+    ]
+   },
    {
     "id": 135112,
     "team": "BRYC Academy",
@@ -21753,10 +21801,10 @@
   "name": "ECNL RL Girls North Atlantic League Cup",
   "ours": [
    128081,
-   78085,
-   79426,
    94643,
-   134975
+   79426,
+   134975,
+   78085
   ],
   "ecnl": [
    94643,
@@ -21771,6 +21819,30 @@
   "name": "ECNL RL Girls North Atlantic League Cup",
   "kind": "points",
   "teams": [
+   {
+    "id": 94643,
+    "team": "Maryland United FC",
+    "ours": [
+     1,
+     3
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   },
+   {
+    "id": 78085,
+    "team": "Match Fit Surf",
+    "ours": [
+     1,
+     0
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   },
    {
     "id": 128081,
     "team": "PDA Blue",
@@ -28090,37 +28162,6 @@
   ]
  },
  {
-  "conf": "u19g-4268-40586",
-  "name": "ECNL Girls Northwest",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 58149,
-    "team": "Avalanche",
-    "ours": [
-     1,
-     3
-    ],
-    "ecnl": [
-     0,
-     0
-    ]
-   },
-   {
-    "id": 54576,
-    "team": "WA Premier",
-    "ours": [
-     1,
-     0
-    ],
-    "ecnl": [
-     0,
-     0
-    ]
-   }
-  ]
- },
- {
   "conf": "u19g-4269-40592",
   "name": "ECNL Girls Ohio Valley",
   "ours": [
@@ -29833,10 +29874,10 @@
   "name": "ECNL RL Girls North Atlantic League Cup",
   "ours": [
    128288,
-   131610,
    135188,
    135498,
-   59672
+   59672,
+   131610
   ],
   "ecnl": [
    135188,
@@ -29844,6 +29885,37 @@
    131610,
    128288,
    135498
+  ]
+ },
+ {
+  "conf": "u19g-4405-41927",
+  "name": "ECNL RL Girls North Atlantic League Cup",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 131610,
+    "team": "HEX FC Bucks",
+    "ours": [
+     1,
+     0
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   },
+   {
+    "id": 128288,
+    "team": "PDA White",
+    "ours": [
+     1,
+     3
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   }
   ]
  },
  {
