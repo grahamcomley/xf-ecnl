@@ -1457,6 +1457,37 @@
   ]
  },
  {
+  "conf": "u12b-4360-40811",
+  "name": "Pre-ECNL Boys Frontier",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 135735,
+    "team": "Broken Arrow Soccer Club Pre-ECNL B2014/15",
+    "ours": [
+     14,
+     23
+    ],
+    "ecnl": [
+     13,
+     20
+    ]
+   },
+   {
+    "id": 135559,
+    "team": "Arkansas Rising Pre-ECNL B2014/15",
+    "ours": [
+     14,
+     10
+    ],
+    "ecnl": [
+     13,
+     10
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u12b-4361-40812",
   "name": "Pre-ECNL Boys Heartland",
   "ours": [
@@ -13639,6 +13670,18 @@
     ]
    },
    {
+    "id": 94773,
+    "team": "Ohio Galaxies FC",
+    "ours": [
+     3,
+     9
+    ],
+    "ecnl": [
+     2,
+     6
+    ]
+   },
+   {
     "id": 59530,
     "team": "Louisville City Academy",
     "ours": [
@@ -13689,6 +13732,18 @@
    {
     "id": 81038,
     "team": "FC Pride Elite",
+    "ours": [
+     3,
+     0
+    ],
+    "ecnl": [
+     2,
+     0
+    ]
+   },
+   {
+    "id": 71184,
+    "team": "Cincinnati Elite FC",
     "ours": [
      3,
      0
@@ -29128,14 +29183,14 @@
   "name": "ECNL Girls Northwest",
   "ours": [
    58149,
+   46755,
    129742,
    130026,
    134116,
    39162,
-   46755,
    59556,
-   59855,
    60436,
+   59855,
    54576
   ],
   "ecnl": [
@@ -29149,6 +29204,37 @@
    39162,
    60436,
    54576
+  ]
+ },
+ {
+  "conf": "u19g-4268-40586",
+  "name": "ECNL Girls Northwest",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 59855,
+    "team": "Eastside FC",
+    "ours": [
+     1,
+     0
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   },
+   {
+    "id": 46755,
+    "team": "PacNW",
+    "ours": [
+     1,
+     3
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   }
   ]
  },
  {
@@ -30531,11 +30617,11 @@
   "conf": "u19g-4313-41482",
   "name": "ECNL RL Girls Ohio Valley",
   "ours": [
+   133471,
    113296,
    61752,
    69584,
    133008,
-   133471,
    58585,
    134010
   ],
@@ -30575,6 +30661,30 @@
     ],
     "ecnl": [
      0,
+     0
+    ]
+   },
+   {
+    "id": 133471,
+    "team": "Tennessee SC",
+    "ours": [
+     1,
+     3
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   },
+   {
+    "id": 134010,
+    "team": "Mercury",
+    "ours": [
+     2,
+     0
+    ],
+    "ecnl": [
+     1,
      0
     ]
    }
