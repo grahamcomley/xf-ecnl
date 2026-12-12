@@ -2455,8 +2455,8 @@
   "ours": [
    91703,
    115685,
-   134194,
    134254,
+   134194,
    135474,
    133136,
    112981,
@@ -2486,6 +2486,30 @@
   "name": "ECNL Boys North Atlantic",
   "kind": "points",
   "teams": [
+   {
+    "id": 134194,
+    "team": "Delaware FC",
+    "ours": [
+     12,
+     24
+    ],
+    "ecnl": [
+     11,
+     24
+    ]
+   },
+   {
+    "id": 133136,
+    "team": "STA",
+    "ours": [
+     12,
+     23
+    ],
+    "ecnl": [
+     11,
+     20
+    ]
+   },
    {
     "id": 134992,
     "team": "Philadelphia Ukrainian Nationals",
@@ -4609,6 +4633,30 @@
     ]
    },
    {
+    "id": 119271,
+    "team": "Salvo SC",
+    "ours": [
+     9,
+     3
+    ],
+    "ecnl": [
+     8,
+     3
+    ]
+   },
+   {
+    "id": 119142,
+    "team": "Edina Soccer Club",
+    "ours": [
+     8,
+     24
+    ],
+    "ecnl": [
+     7,
+     21
+    ]
+   },
+   {
     "id": 119319,
     "team": "EPSC",
     "ours": [
@@ -5908,9 +5956,8 @@
   "name": "ECNL Boys North Atlantic",
   "ours": [
    94666,
-   112983,
-   133138,
    134191,
+   112983,
    134263,
    134941,
    135483,
@@ -5918,6 +5965,7 @@
    80788,
    82608,
    94640,
+   133138,
    134985
   ],
   "ecnl": [
@@ -5941,8 +5989,32 @@
   "kind": "points",
   "teams": [
    {
+    "id": 134191,
+    "team": "Delaware FC",
+    "ours": [
+     1,
+     3
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   },
+   {
     "id": 134985,
     "team": "Philadelphia Ukrainian Nationals",
+    "ours": [
+     1,
+     0
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   },
+   {
+    "id": 133138,
+    "team": "STA",
     "ours": [
      1,
      0
@@ -8224,8 +8296,8 @@
    96296,
    83053,
    130579,
-   82928,
    130475,
+   82928,
    81006,
    133889
   ],
@@ -8268,6 +8340,30 @@
     "ecnl": [
      3,
      6
+    ]
+   },
+   {
+    "id": 130475,
+    "team": "Cuyahoga Valley Soccer Academy",
+    "ours": [
+     3,
+     3
+    ],
+    "ecnl": [
+     2,
+     0
+    ]
+   },
+   {
+    "id": 133889,
+    "team": "Liverpool FC IA Michigan Central",
+    "ours": [
+     4,
+     0
+    ],
+    "ecnl": [
+     3,
+     0
     ]
    }
   ]
@@ -15107,10 +15203,10 @@
   "name": "ECNL Girls Southwest",
   "ours": [
    132463,
-   133032,
    126712,
    107988,
    112900,
+   133032,
    133715,
    131925,
    131706,
@@ -15149,6 +15245,30 @@
   "name": "ECNL Girls Southwest",
   "kind": "points",
   "teams": [
+   {
+    "id": 133032,
+    "team": "Legends FC (CA)",
+    "ours": [
+     8,
+     20
+    ],
+    "ecnl": [
+     7,
+     19
+    ]
+   },
+   {
+    "id": 131925,
+    "team": "Beach Futbol Club (CA)",
+    "ours": [
+     7,
+     11
+    ],
+    "ecnl": [
+     6,
+     10
+    ]
+   },
    {
     "id": 90259,
     "team": "Utah Royals FC-AZ",
@@ -15580,6 +15700,37 @@
    131866,
    114576,
    131613
+  ]
+ },
+ {
+  "conf": "u13g-4304-40785",
+  "name": "ECNL RL Girls Heartland",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 134830,
+    "team": "St. Louis Scott Gallagher IL",
+    "ours": [
+     11,
+     33
+    ],
+    "ecnl": [
+     10,
+     30
+    ]
+   },
+   {
+    "id": 134828,
+    "team": "St. Louis Scott Gallagher MO",
+    "ours": [
+     11,
+     25
+    ],
+    "ecnl": [
+     10,
+     25
+    ]
+   }
   ]
  },
  {
@@ -24274,10 +24425,10 @@
   "name": "ECNL Girls Ohio Valley",
   "ours": [
    46986,
-   65018,
+   47002,
    47037,
    60737,
-   47002,
+   65018,
    108209
   ],
   "ecnl": [
@@ -24295,8 +24446,32 @@
   "kind": "points",
   "teams": [
    {
+    "id": 65018,
+    "team": "Ohio Premier",
+    "ours": [
+     2,
+     3
+    ],
+    "ecnl": [
+     1,
+     3
+    ]
+   },
+   {
     "id": 46986,
     "team": "Cleveland Force SC",
+    "ours": [
+     1,
+     3
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   },
+   {
+    "id": 47002,
+    "team": "Internationals SC",
     "ours": [
      1,
      3
@@ -25103,13 +25278,13 @@
   "name": "ECNL RL Girls Northeast",
   "ours": [
    68038,
+   76104,
    134024,
    136457,
    40103,
    66868,
-   82383,
    99615,
-   76104
+   82383
   ],
   "ecnl": [
    68038,
@@ -25120,6 +25295,37 @@
    136457,
    82383,
    76104
+  ]
+ },
+ {
+  "conf": "u17g-4310-41922",
+  "name": "ECNL RL Girls Northeast",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 82383,
+    "team": "SUSA FC Northeast",
+    "ours": [
+     1,
+     0
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   },
+   {
+    "id": 76104,
+    "team": "Force FC (NY)",
+    "ours": [
+     2,
+     3
+    ],
+    "ecnl": [
+     1,
+     0
+    ]
+   }
   ]
  },
  {
@@ -25381,8 +25587,8 @@
    103876,
    133781,
    69604,
-   66154,
    68978,
+   66154,
    60335,
    83042,
    67931
@@ -25428,6 +25634,18 @@
     ]
    },
    {
+    "id": 68978,
+    "team": "Ohio Premier",
+    "ours": [
+     1,
+     3
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   },
+   {
     "id": 83042,
     "team": "Pittsburgh Riverhounds",
     "ours": [
@@ -25445,6 +25663,18 @@
     "ours": [
      1,
      3
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   },
+   {
+    "id": 66154,
+    "team": "GTFC Impact",
+    "ours": [
+     1,
+     0
     ],
     "ecnl": [
      0,
