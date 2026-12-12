@@ -9844,10 +9844,10 @@
   "name": "ECNL Boys New England",
   "ours": [
    114492,
-   117477,
    135302,
-   70073,
    84148,
+   117477,
+   70073,
    134840
   ],
   "ecnl": [
@@ -9865,11 +9865,35 @@
   "kind": "points",
   "teams": [
    {
+    "id": 84148,
+    "team": "AC Connecticut",
+    "ours": [
+     1,
+     1
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   },
+   {
     "id": 134840,
     "team": "East Meadow Soccer Club",
     "ours": [
      1,
      0
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   },
+   {
+    "id": 135302,
+    "team": "Oakwood Soccer Club",
+    "ours": [
+     1,
+     1
     ],
     "ecnl": [
      0,
@@ -9895,10 +9919,10 @@
   "name": "ECNL Boys New England",
   "ours": [
    60702,
-   116952,
    46889,
-   58274,
+   116952,
    60787,
+   58274,
    134881
   ],
   "ecnl": [
@@ -9915,6 +9939,30 @@
   "name": "ECNL Boys New England",
   "kind": "points",
   "teams": [
+   {
+    "id": 58274,
+    "team": "Connecticut FC United",
+    "ours": [
+     1,
+     0
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   },
+   {
+    "id": 46889,
+    "team": "FC Stars",
+    "ours": [
+     1,
+     3
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   },
    {
     "id": 134881,
     "team": "Select",
@@ -12174,10 +12222,10 @@
   "ours": [
    130711,
    94773,
-   59530,
+   130376,
    61244,
    70140,
-   130376,
+   59530,
    131146,
    69459,
    81038,
@@ -12194,6 +12242,37 @@
    130376,
    131146,
    69459
+  ]
+ },
+ {
+  "conf": "u19b-4324-41516",
+  "name": "ECNL RL Boys GLA",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 59530,
+    "team": "Louisville City Academy",
+    "ours": [
+     3,
+     3
+    ],
+    "ecnl": [
+     2,
+     3
+    ]
+   },
+   {
+    "id": 130376,
+    "team": "Blast FC Academy",
+    "ours": [
+     1,
+     3
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   }
   ]
  },
  {
@@ -20006,11 +20085,11 @@
   "conf": "u15g-4313-41473",
   "name": "ECNL RL Girls Ohio Valley",
   "ours": [
+   133779,
    61427,
    72087,
    71383,
    81008,
-   133779,
    71316,
    80118,
    82475
@@ -20044,11 +20123,35 @@
     ]
    },
    {
+    "id": 133779,
+    "team": "NWI Lions United",
+    "ours": [
+     1,
+     3
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   },
+   {
     "id": 71383,
     "team": "Ohio Premier",
     "ours": [
      1,
      1
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   },
+   {
+    "id": 82475,
+    "team": "Pittsburgh Riverhounds",
+    "ours": [
+     1,
+     0
     ],
     "ecnl": [
      0,
