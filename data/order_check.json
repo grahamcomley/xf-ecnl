@@ -12361,6 +12361,37 @@
   ]
  },
  {
+  "conf": "u17b-4347-40633",
+  "name": "ECNL RL Boys Frontier",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 135554,
+    "team": "Arkansas Rising",
+    "ours": [
+     13,
+     28
+    ],
+    "ecnl": [
+     12,
+     25
+    ]
+   },
+   {
+    "id": 135724,
+    "team": "Broken Arrow Soccer Club",
+    "ours": [
+     12,
+     0
+    ],
+    "ecnl": [
+     11,
+     0
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u17b-4348-41604",
   "name": "ECNL RL Boys Golden State",
   "ours": [
@@ -26213,9 +26244,9 @@
    68795,
    69486,
    62279,
+   134122,
    129743,
    130031,
-   134122,
    56728,
    69320,
    68860,
@@ -26232,6 +26263,37 @@
    68860,
    134122,
    56728
+  ]
+ },
+ {
+  "conf": "u17g-4268-40585",
+  "name": "ECNL Girls Northwest",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 134122,
+    "team": "La Roca FC ECNL G 2009/10",
+    "ours": [
+     1,
+     3
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   },
+   {
+    "id": 56728,
+    "team": "Seattle United",
+    "ours": [
+     1,
+     0
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   }
   ]
  },
  {
@@ -30103,8 +30165,8 @@
    94934,
    135781,
    133194,
-   132272,
    68481,
+   132272,
    134081,
    133906
   ],
@@ -30146,6 +30208,30 @@
     ],
     "ecnl": [
      0,
+     0
+    ]
+   },
+   {
+    "id": 133194,
+    "team": "Lobos Rush",
+    "ours": [
+     1,
+     3
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   },
+   {
+    "id": 132272,
+    "team": "Tennessee United SC",
+    "ours": [
+     2,
+     0
+    ],
+    "ecnl": [
+     1,
      0
     ]
    }
@@ -30678,12 +30764,12 @@
   "conf": "u19g-4313-41482",
   "name": "ECNL RL Girls Ohio Valley",
   "ours": [
-   133471,
    113296,
+   133471,
    61752,
    69584,
-   133008,
    58585,
+   133008,
    134010
   ],
   "ecnl": [
@@ -30702,6 +30788,18 @@
   "kind": "points",
   "teams": [
    {
+    "id": 113296,
+    "team": "Lexington Sporting Club Academy",
+    "ours": [
+     2,
+     6
+    ],
+    "ecnl": [
+     1,
+     3
+    ]
+   },
+   {
     "id": 61752,
     "team": "FC Pride Elite",
     "ours": [
@@ -30719,6 +30817,18 @@
     "ours": [
      1,
      1
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   },
+   {
+    "id": 133008,
+    "team": "Racing Louisville Academy",
+    "ours": [
+     1,
+     0
     ],
     "ecnl": [
      0,
@@ -31085,8 +31195,8 @@
   "ours": [
    36867,
    134776,
-   36859,
    132741,
+   36859,
    133846,
    97244,
    135214,
@@ -31110,6 +31220,30 @@
   "name": "ECNL RL Girls Virginia",
   "kind": "points",
   "teams": [
+   {
+    "id": 36867,
+    "team": "VSA",
+    "ours": [
+     9,
+     25
+    ],
+    "ecnl": [
+     8,
+     22
+    ]
+   },
+   {
+    "id": 36859,
+    "team": "Vienna Youth Soccer",
+    "ours": [
+     10,
+     18
+    ],
+    "ecnl": [
+     9,
+     18
+    ]
+   },
    {
     "id": 135214,
     "team": "SOCA Elite",
