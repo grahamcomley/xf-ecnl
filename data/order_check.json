@@ -10852,44 +10852,13 @@
    131868,
    133851,
    88736,
-   133838,
-   132654,
    136181,
+   132654,
+   133838,
    135258,
    137659,
    133531,
    133932
-  ]
- },
- {
-  "conf": "u11g-4372-41907",
-  "name": "Pre-ECNL Girls GMA",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 133838,
-    "team": "Michigan Hawks Pre-ECNL G2015/16",
-    "ours": [
-     5,
-     3
-    ],
-    "ecnl": [
-     4,
-     3
-    ]
-   },
-   {
-    "id": 136181,
-    "team": "Nationals SC Genesee Pre-ECNL G2015/16 Blue",
-    "ours": [
-     11,
-     9
-    ],
-    "ecnl": [
-     10,
-     6
-    ]
-   }
   ]
  },
  {
@@ -16654,57 +16623,6 @@
   ]
  },
  {
-  "conf": "u16g-4269-41863",
-  "name": "ECNL Girls Ohio Valley",
-  "ours": [
-   69945,
-   84176,
-   133465,
-   134641,
-   133002,
-   45765
-  ],
-  "ecnl": [
-   69945,
-   133465,
-   134641,
-   133002,
-   84176,
-   45765
-  ]
- },
- {
-  "conf": "u16g-4269-41863",
-  "name": "ECNL Girls Ohio Valley",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 84176,
-    "team": "Indy Eleven",
-    "ours": [
-     1,
-     3
-    ],
-    "ecnl": [
-     0,
-     0
-    ]
-   },
-   {
-    "id": 45765,
-    "team": "FC Pride Elite",
-    "ours": [
-     2,
-     0
-    ],
-    "ecnl": [
-     1,
-     0
-    ]
-   }
-  ]
- },
- {
   "conf": "u16g-4269-41860",
   "name": "ECNL Girls Ohio Valley",
   "ours": [
@@ -16882,37 +16800,6 @@
    135731,
    136393,
    135949
-  ]
- },
- {
-  "conf": "u16g-4299-40770",
-  "name": "ECNL RL Girls Frontier",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 135949,
-    "team": "Kansas Rush Blue",
-    "ours": [
-     19,
-     32
-    ],
-    "ecnl": [
-     18,
-     29
-    ]
-   },
-   {
-    "id": 132723,
-    "team": "Toca Fusion Premier",
-    "ours": [
-     20,
-     14
-    ],
-    "ecnl": [
-     19,
-     14
-    ]
-   }
   ]
  },
  {
@@ -17117,9 +17004,9 @@
   ],
   "ecnl": [
    132910,
+   81571,
    82648,
    112165,
-   81571,
    131539,
    133370,
    97351,
@@ -17128,44 +17015,13 @@
    132867,
    95048,
    81570,
-   133671,
    133177,
    94495,
+   133671,
    133042,
    135590,
    134914,
    132117
-  ]
- },
- {
-  "conf": "u16g-4306-40806",
-  "name": "ECNL RL Girls Mountain",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 81571,
-    "team": "Avalanche",
-    "ours": [
-     7,
-     13
-    ],
-    "ecnl": [
-     6,
-     10
-    ]
-   },
-   {
-    "id": 133671,
-    "team": "La Roca FC ECNL RL South G2010/11",
-    "ours": [
-     3,
-     1
-    ],
-    "ecnl": [
-     2,
-     1
-    ]
-   }
   ]
  },
  {
