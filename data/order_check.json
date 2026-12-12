@@ -5375,11 +5375,11 @@
   "name": "ECNL Boys New England",
   "ours": [
    116954,
-   134879,
    68989,
-   96816,
+   134879,
    95339,
-   82169
+   82169,
+   96816
   ],
   "ecnl": [
    116954,
@@ -5395,6 +5395,30 @@
   "name": "ECNL Boys New England",
   "kind": "points",
   "teams": [
+   {
+    "id": 96816,
+    "team": "Connecticut FC United",
+    "ours": [
+     1,
+     0
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   },
+   {
+    "id": 68989,
+    "team": "FC Stars",
+    "ours": [
+     1,
+     3
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   },
    {
     "id": 134879,
     "team": "Select",
@@ -9483,8 +9507,8 @@
   "name": "ECNL RL Boys New England",
   "ours": [
    116997,
-   135059,
    135317,
+   135059,
    49657,
    59880,
    70074
@@ -9496,6 +9520,37 @@
    70074,
    135317,
    59880
+  ]
+ },
+ {
+  "conf": "u17b-4340-41818",
+  "name": "ECNL RL Boys New England",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 116997,
+    "team": "AC Connecticut",
+    "ours": [
+     1,
+     1
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   },
+   {
+    "id": 135317,
+    "team": "Oakwood Soccer Club",
+    "ours": [
+     1,
+     1
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   }
   ]
  },
  {
@@ -18862,15 +18917,15 @@
   "conf": "u16g-4265-40566",
   "name": "ECNL Girls New England",
   "ours": [
+   46955,
    134373,
    134807,
    40890,
    46951,
-   46955,
    59943,
-   60789,
    82324,
-   69533
+   69533,
+   60789
   ],
   "ecnl": [
    134373,
@@ -18882,6 +18937,37 @@
    59943,
    40890,
    69533
+  ]
+ },
+ {
+  "conf": "u16g-4265-40566",
+  "name": "ECNL Girls New England",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 46955,
+    "team": "FC Stars Blue",
+    "ours": [
+     1,
+     3
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   },
+   {
+    "id": 60789,
+    "team": "FSA FC",
+    "ours": [
+     1,
+     0
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   }
   ]
  },
  {
