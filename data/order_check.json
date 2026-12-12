@@ -12142,6 +12142,37 @@
   ]
  },
  {
+  "conf": "u13g-4296-40749",
+  "name": "ECNL RL Girls Carolinas",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 131302,
+    "team": "Charlotte SA White",
+    "ours": [
+     11,
+     30
+    ],
+    "ecnl": [
+     10,
+     27
+    ]
+   },
+   {
+    "id": 129056,
+    "team": "South Carolina Surf",
+    "ours": [
+     9,
+     1
+    ],
+    "ecnl": [
+     8,
+     1
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u13g-4297-40988",
   "name": "ECNL RL Girls Florida",
   "ours": [
