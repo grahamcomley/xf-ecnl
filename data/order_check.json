@@ -10684,6 +10684,82 @@
   ]
  },
  {
+  "conf": "u17b-4280-40489",
+  "name": "ECNL Boys Mountain",
+  "ours": [
+   97083,
+   131898,
+   59884,
+   62984,
+   134900
+  ],
+  "ecnl": [
+   131898,
+   59884,
+   62984,
+   97083,
+   134900
+  ]
+ },
+ {
+  "conf": "u17b-4280-40489",
+  "name": "ECNL Boys Mountain",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 97083,
+    "team": "El Paso Locomotive FC",
+    "ours": [
+     3,
+     3
+    ],
+    "ecnl": [
+     2,
+     0
+    ]
+   }
+  ]
+ },
+ {
+  "conf": "u17b-4280-40483",
+  "name": "ECNL Boys Mountain",
+  "ours": [
+   59827,
+   132868,
+   133172,
+   134427,
+   133052,
+   112019
+  ],
+  "ecnl": [
+   59827,
+   132868,
+   133172,
+   134427,
+   112019,
+   133052
+  ]
+ },
+ {
+  "conf": "u17b-4280-40483",
+  "name": "ECNL Boys Mountain",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 112019,
+    "team": "Colorado Rush",
+    "ours": [
+     1,
+     0
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u17b-4281-40501",
   "name": "ECNL Boys New England",
   "ours": [
@@ -17367,6 +17443,37 @@
    137454,
    137455,
    137472
+  ]
+ },
+ {
+  "conf": "u13g-4318-42307",
+  "name": "ECNL RL Girls Twin Cities",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 137521,
+    "team": "Tonka United SA",
+    "ours": [
+     8,
+     7
+    ],
+    "ecnl": [
+     7,
+     7
+    ]
+   },
+   {
+    "id": 137454,
+    "team": "Shakopee SA",
+    "ours": [
+     9,
+     6
+    ],
+    "ecnl": [
+     8,
+     3
+    ]
+   }
   ]
  },
  {
