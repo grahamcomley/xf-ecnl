@@ -12027,6 +12027,45 @@
   ]
  },
  {
+  "conf": "u17b-4341-40705",
+  "name": "ECNL RL Boys Northeast",
+  "ours": [
+   134444,
+   133735,
+   82120,
+   133941,
+   134066,
+   133332
+  ],
+  "ecnl": [
+   133735,
+   82120,
+   133941,
+   134066,
+   133332,
+   134444
+  ]
+ },
+ {
+  "conf": "u17b-4341-40705",
+  "name": "ECNL RL Boys Northeast",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 134444,
+    "team": "Fox Soccer Academy",
+    "ours": [
+     2,
+     3
+    ],
+    "ecnl": [
+     1,
+     0
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u17b-4341-40699",
   "name": "ECNL RL Boys Northeast",
   "ours": [
@@ -12034,8 +12073,8 @@
    111791,
    114955,
    96587,
-   134207,
-   137892
+   137892,
+   134207
   ],
   "ecnl": [
    111791,
@@ -12044,6 +12083,25 @@
    96587,
    137892,
    134207
+  ]
+ },
+ {
+  "conf": "u17b-4341-40699",
+  "name": "ECNL RL Boys Northeast",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 134207,
+    "team": "Long Island Slammers",
+    "ours": [
+     1,
+     0
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   }
   ]
  },
  {
@@ -12145,8 +12203,8 @@
    132418,
    136016,
    134367,
-   134906,
    132869,
+   134906,
    112797,
    116014,
    131546,
@@ -12163,6 +12221,61 @@
    136016,
    112797,
    131546
+  ]
+ },
+ {
+  "conf": "u17b-4343-40675",
+  "name": "ECNL RL Boys Mountain",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 136016,
+    "team": "Utah Athletic",
+    "ours": [
+     17,
+     31
+    ],
+    "ecnl": [
+     16,
+     28
+    ]
+   },
+   {
+    "id": 134906,
+    "team": "NM Rapids SC",
+    "ours": [
+     3,
+     3
+    ],
+    "ecnl": [
+     2,
+     3
+    ]
+   },
+   {
+    "id": 112797,
+    "team": "NUU Avalanche",
+    "ours": [
+     17,
+     15
+    ],
+    "ecnl": [
+     16,
+     14
+    ]
+   },
+   {
+    "id": 116014,
+    "team": "El Paso Locomotive",
+    "ours": [
+     6,
+     4
+    ],
+    "ecnl": [
+     5,
+     3
+    ]
+   }
   ]
  },
  {
@@ -13578,9 +13691,9 @@
   "ours": [
    130477,
    130577,
+   130401,
    136430,
    133886,
-   130401,
    81004,
    70533,
    83051,
@@ -13604,6 +13717,18 @@
   "kind": "points",
   "teams": [
    {
+    "id": 130401,
+    "team": "Pacesetter Soccer Club",
+    "ours": [
+     2,
+     4
+    ],
+    "ecnl": [
+     1,
+     1
+    ]
+   },
+   {
     "id": 133886,
     "team": "Liverpool FC IA Michigan Central",
     "ours": [
@@ -13613,6 +13738,18 @@
     "ecnl": [
      3,
      1
+    ]
+   },
+   {
+    "id": 83051,
+    "team": "Nationals SC Capital Area Gray",
+    "ours": [
+     2,
+     0
+    ],
+    "ecnl": [
+     1,
+     0
     ]
    },
    {
@@ -14148,6 +14285,30 @@
     "ecnl": [
      16,
      44
+    ]
+   },
+   {
+    "id": 116015,
+    "team": "El Paso Locomotive",
+    "ours": [
+     6,
+     13
+    ],
+    "ecnl": [
+     5,
+     10
+    ]
+   },
+   {
+    "id": 112807,
+    "team": "NUU Avalanche",
+    "ours": [
+     16,
+     8
+    ],
+    "ecnl": [
+     15,
+     8
     ]
    },
    {
@@ -26647,44 +26808,13 @@
    82288,
    130032,
    81687,
+   134986,
    81531,
+   135842,
    57928,
    110532,
    131863,
-   135842,
-   134986,
    101019
-  ]
- },
- {
-  "conf": "u17g-4311-41487",
-  "name": "ECNL RL Girls Northwest",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 134986,
-    "team": "3RSC",
-    "ours": [
-     1,
-     1
-    ],
-    "ecnl": [
-     0,
-     0
-    ]
-   },
-   {
-    "id": 135842,
-    "team": "Central Washington Sounders",
-    "ours": [
-     2,
-     1
-    ],
-    "ecnl": [
-     1,
-     0
-    ]
-   }
   ]
  },
  {
@@ -26886,6 +27016,30 @@
     "ecnl": [
      13,
      18
+    ]
+   },
+   {
+    "id": 69024,
+    "team": "Alabama FC",
+    "ours": [
+     15,
+     15
+    ],
+    "ecnl": [
+     14,
+     12
+    ]
+   },
+   {
+    "id": 68798,
+    "team": "Concorde Fire Premier",
+    "ours": [
+     15,
+     11
+    ],
+    "ecnl": [
+     14,
+     11
     ]
    },
    {
