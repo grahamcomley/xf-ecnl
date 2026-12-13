@@ -10559,6 +10559,18 @@
   "kind": "points",
   "teams": [
    {
+    "id": 131217,
+    "team": "VSA Rush",
+    "ours": [
+     11,
+     30
+    ],
+    "ecnl": [
+     10,
+     27
+    ]
+   },
+   {
     "id": 132392,
     "team": "Sporting Iowa Central",
     "ours": [
@@ -10604,8 +10616,8 @@
    114371,
    112783,
    136402,
-   67848,
-   82022
+   82022,
+   67848
   ],
   "ecnl": [
    136402,
@@ -10621,6 +10633,18 @@
   "name": "ECNL Boys Heartland",
   "kind": "points",
   "teams": [
+   {
+    "id": 67848,
+    "team": "Kansas City Athletics",
+    "ours": [
+     1,
+     0
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   },
    {
     "id": 136345,
     "team": "Union KC Soccer Club",
@@ -29187,6 +29211,30 @@
     "ecnl": [
      6,
      9
+    ]
+   },
+   {
+    "id": 131586,
+    "team": "Sporting Blue Valley",
+    "ours": [
+     15,
+     16
+    ],
+    "ecnl": [
+     14,
+     13
+    ]
+   },
+   {
+    "id": 59751,
+    "team": "Sporting Iowa",
+    "ours": [
+     14,
+     10
+    ],
+    "ecnl": [
+     13,
+     10
     ]
    }
   ]
