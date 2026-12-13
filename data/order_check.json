@@ -5303,6 +5303,30 @@
   "kind": "points",
   "teams": [
    {
+    "id": 111508,
+    "team": "FC DELCO",
+    "ours": [
+     12,
+     34
+    ],
+    "ecnl": [
+     11,
+     31
+    ]
+   },
+   {
+    "id": 95017,
+    "team": "World Class FC",
+    "ours": [
+     10,
+     24
+    ],
+    "ecnl": [
+     9,
+     24
+    ]
+   },
+   {
     "id": 134991,
     "team": "Philadelphia Ukrainian Nationals",
     "ours": [
@@ -12207,8 +12231,8 @@
    133893,
    112531,
    134794,
-   133763,
    133312,
+   133763,
    134013,
    134648,
    134105,
@@ -12225,6 +12249,37 @@
    134105,
    94940,
    112531
+  ]
+ },
+ {
+  "conf": "u17b-4350-40663",
+  "name": "ECNL RL Boys Mid-America",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 133312,
+    "team": "Lobos Rush",
+    "ours": [
+     16,
+     28
+    ],
+    "ecnl": [
+     15,
+     25
+    ]
+   },
+   {
+    "id": 134013,
+    "team": "Mississippi Rush United",
+    "ours": [
+     16,
+     13
+    ],
+    "ecnl": [
+     15,
+     13
+    ]
+   }
   ]
  },
  {
@@ -19661,6 +19716,18 @@
     ]
    },
    {
+    "id": 132377,
+    "team": "Highland FC",
+    "ours": [
+     11,
+     18
+    ],
+    "ecnl": [
+     10,
+     15
+    ]
+   },
+   {
     "id": 82113,
     "team": "NC Fusion",
     "ours": [
@@ -19670,6 +19737,18 @@
     "ecnl": [
      11,
      14
+    ]
+   },
+   {
+    "id": 132060,
+    "team": "Catawba Valley YSA",
+    "ours": [
+     9,
+     1
+    ],
+    "ecnl": [
+     8,
+     1
     ]
    }
   ]
@@ -22561,8 +22640,8 @@
   "name": "ECNL RL Girls Carolinas",
   "ours": [
    131306,
-   80894,
    131168,
+   80894,
    69225,
    132378,
    81275,
@@ -22587,6 +22666,30 @@
   "name": "ECNL RL Girls Carolinas",
   "kind": "points",
   "teams": [
+   {
+    "id": 131168,
+    "team": "Charlotte SA Blue",
+    "ours": [
+     12,
+     30
+    ],
+    "ecnl": [
+     11,
+     27
+    ]
+   },
+   {
+    "id": 69225,
+    "team": "NC Fusion",
+    "ours": [
+     12,
+     18
+    ],
+    "ecnl": [
+     11,
+     18
+    ]
+   },
    {
     "id": 134666,
     "team": "Wilmington Hammerheads",
