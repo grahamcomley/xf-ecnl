@@ -722,6 +722,30 @@
   "kind": "points",
   "teams": [
    {
+    "id": 134465,
+    "team": "West Coast FC Pre-ECNL B2015/16 White II",
+    "ours": [
+     10,
+     16
+    ],
+    "ecnl": [
+     9,
+     15
+    ]
+   },
+   {
+    "id": 131040,
+    "team": "Pateadores NB Pre-ECNL B2015/16 Gold II",
+    "ours": [
+     11,
+     16
+    ],
+    "ecnl": [
+     10,
+     15
+    ]
+   },
+   {
     "id": 119985,
     "team": "Rebels SC Pre-ECNL B2015/16 Blue II",
     "ours": [
@@ -1883,9 +1907,9 @@
   "ours": [
    133703,
    78292,
-   134067,
    113769,
    135621,
+   134067,
    133213,
    133544,
    114465
@@ -1917,6 +1941,30 @@
      8,
      13
     ]
+   },
+   {
+    "id": 134067,
+    "team": "San Diego Surf Pre-ECNL B2014/15 Blue I",
+    "ours": [
+     8,
+     11
+    ],
+    "ecnl": [
+     7,
+     11
+    ]
+   },
+   {
+    "id": 133544,
+    "team": "Beach Futbol Club (CA) Pre-ECNL B2014/15 Gold I",
+    "ours": [
+     11,
+     5
+    ],
+    "ecnl": [
+     10,
+     4
+    ]
    }
   ]
  },
@@ -1925,10 +1973,10 @@
   "name": "Pre-ECNL Boys Southern Cal",
   "ours": [
    133543,
+   133587,
    134064,
    133210,
    133704,
-   133587,
    133124,
    132230
   ],
@@ -1949,6 +1997,18 @@
   "kind": "points",
   "teams": [
    {
+    "id": 133587,
+    "team": "CDA Slammers FC Pre Maroon I",
+    "ours": [
+     7,
+     12
+    ],
+    "ecnl": [
+     6,
+     9
+    ]
+   },
+   {
     "id": 133124,
     "team": "SDSC Surf Pre-ECNL B2014/15 Blue I",
     "ours": [
@@ -1958,6 +2018,18 @@
     "ecnl": [
      8,
      9
+    ]
+   },
+   {
+    "id": 132230,
+    "team": "Pateadores Pre-ECNL B2014/15 I",
+    "ours": [
+     9,
+     6
+    ],
+    "ecnl": [
+     8,
+     5
     ]
    }
   ]
@@ -2006,6 +2078,18 @@
     ]
    },
    {
+    "id": 133126,
+    "team": "SDSC Surf Pre-ECNL B2014/15 Silver II",
+    "ours": [
+     9,
+     12
+    ],
+    "ecnl": [
+     8,
+     9
+    ]
+   },
+   {
     "id": 114466,
     "team": "West Coast FC Pre-ECNL B2014/15 White II",
     "ours": [
@@ -2043,6 +2127,25 @@
    131521,
    135289,
    133589
+  ]
+ },
+ {
+  "conf": "u12b-4370-41052",
+  "name": "Pre-ECNL Boys Southern Cal",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 132231,
+    "team": "Pateadores IRV Pre-ECNL B2014/15 Blue II",
+    "ours": [
+     9,
+     16
+    ],
+    "ecnl": [
+     8,
+     16
+    ]
+   }
   ]
  },
  {
@@ -2857,63 +2960,6 @@
   ]
  },
  {
-  "conf": "u13b-4284-40521",
-  "name": "ECNL Boys Northwest",
-  "ours": [
-   104617,
-   99133,
-   94143,
-   90858,
-   101929,
-   111548,
-   135009,
-   92623,
-   131399
-  ],
-  "ecnl": [
-   104617,
-   99133,
-   94143,
-   90858,
-   101929,
-   135009,
-   92623,
-   111548,
-   131399
-  ]
- },
- {
-  "conf": "u13b-4284-40521",
-  "name": "ECNL Boys Northwest",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 135009,
-    "team": "3RSC",
-    "ours": [
-     11,
-     9
-    ],
-    "ecnl": [
-     10,
-     9
-    ]
-   },
-   {
-    "id": 111548,
-    "team": "PacNW",
-    "ours": [
-     9,
-     9
-    ],
-    "ecnl": [
-     8,
-     6
-    ]
-   }
-  ]
- },
- {
   "conf": "u13b-4286-40533",
   "name": "ECNL Boys Southeast",
   "ours": [
@@ -3484,9 +3530,9 @@
    134380,
    132423,
    133357,
-   134901,
    131550,
    112802,
+   134901,
    132856,
    134437,
    116011
@@ -3509,6 +3555,30 @@
   "name": "ECNL RL Boys Mountain",
   "kind": "points",
   "teams": [
+   {
+    "id": 136005,
+    "team": "Utah Athletic",
+    "ours": [
+     15,
+     38
+    ],
+    "ecnl": [
+     14,
+     35
+    ]
+   },
+   {
+    "id": 134901,
+    "team": "NM Rapids SC",
+    "ours": [
+     4,
+     4
+    ],
+    "ecnl": [
+     3,
+     4
+    ]
+   },
    {
     "id": 112802,
     "team": "NUU Avalanche",
@@ -4311,14 +4381,14 @@
    133817,
    131387,
    113820,
-   134671,
    117887,
+   134671,
    113304,
    112372,
    135511,
    134204,
-   135352,
    131412,
+   135352,
    83743,
    95057
   ],
@@ -4344,6 +4414,18 @@
   "kind": "points",
   "teams": [
    {
+    "id": 117887,
+    "team": "Skyline Elite",
+    "ours": [
+     12,
+     20
+    ],
+    "ecnl": [
+     11,
+     17
+    ]
+   },
+   {
     "id": 134671,
     "team": "Wilmington Hammerheads",
     "ours": [
@@ -4353,6 +4435,18 @@
     "ecnl": [
      12,
      18
+    ]
+   },
+   {
+    "id": 135352,
+    "team": "Fairfax Virginia Union",
+    "ours": [
+     9,
+     7
+    ],
+    "ecnl": [
+     8,
+     7
     ]
    },
    {
@@ -5074,6 +5168,37 @@
    132102,
    112601,
    111976
+  ]
+ },
+ {
+  "conf": "u14b-4343-40672",
+  "name": "ECNL RL Boys Mountain",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 112800,
+    "team": "NUU Avalanche",
+    "ours": [
+     13,
+     28
+    ],
+    "ecnl": [
+     12,
+     25
+    ]
+   },
+   {
+    "id": 116012,
+    "team": "El Paso Locomotive",
+    "ours": [
+     6,
+     0
+    ],
+    "ecnl": [
+     5,
+     0
+    ]
+   }
   ]
  },
  {
@@ -6862,9 +6987,9 @@
   "ours": [
    95587,
    135063,
+   95341,
    116994,
    135319,
-   95341,
    95285
   ],
   "ecnl": [
@@ -6891,6 +7016,30 @@
     "ecnl": [
      1,
      3
+    ]
+   },
+   {
+    "id": 135319,
+    "team": "Oakwood Soccer Club",
+    "ours": [
+     1,
+     0
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   },
+   {
+    "id": 95341,
+    "team": "SUSA FC",
+    "ours": [
+     2,
+     3
+    ],
+    "ecnl": [
+     1,
+     0
     ]
    },
    {
@@ -7204,6 +7353,37 @@
   ]
  },
  {
+  "conf": "u15b-4343-40673",
+  "name": "ECNL RL Boys Mountain",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 116013,
+    "team": "El Paso Locomotive",
+    "ours": [
+     6,
+     12
+    ],
+    "ecnl": [
+     5,
+     9
+    ]
+   },
+   {
+    "id": 133994,
+    "team": "NUU Avalanche",
+    "ours": [
+     17,
+     13
+    ],
+    "ecnl": [
+     16,
+     13
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u15b-4345-40613",
   "name": "ECNL RL Boys Carolinas",
   "ours": [
@@ -7316,6 +7496,37 @@
   ]
  },
  {
+  "conf": "u15b-4347-40631",
+  "name": "ECNL RL Boys Frontier",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 135556,
+    "team": "Arkansas Rising",
+    "ours": [
+     15,
+     27
+    ],
+    "ecnl": [
+     14,
+     27
+    ]
+   },
+   {
+    "id": 130559,
+    "team": "Tulsa SC",
+    "ours": [
+     15,
+     14
+    ],
+    "ecnl": [
+     14,
+     11
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u15b-4348-41602",
   "name": "ECNL RL Boys Golden State",
   "ours": [
@@ -7409,6 +7620,37 @@
    94942,
    133761,
    133311
+  ]
+ },
+ {
+  "conf": "u15b-4350-40661",
+  "name": "ECNL RL Boys Mid-America",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 133311,
+    "team": "Lobos Rush",
+    "ours": [
+     16,
+     20
+    ],
+    "ecnl": [
+     15,
+     20
+    ]
+   },
+   {
+    "id": 134011,
+    "team": "Mississippi Rush United",
+    "ours": [
+     16,
+     18
+    ],
+    "ecnl": [
+     15,
+     15
+    ]
+   }
   ]
  },
  {
@@ -8007,8 +8249,8 @@
    131389,
    133813,
    134673,
-   135354,
    134196,
+   135354,
    81267,
    131423,
    81824,
@@ -8029,6 +8271,37 @@
    62866,
    135513,
    131389
+  ]
+ },
+ {
+  "conf": "u16b-4277-40464",
+  "name": "ECNL Boys Mid-Atlantic",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 82062,
+    "team": "Skyline Elite",
+    "ours": [
+     10,
+     26
+    ],
+    "ecnl": [
+     9,
+     23
+    ]
+   },
+   {
+    "id": 135354,
+    "team": "Fairfax Virginia Union",
+    "ours": [
+     9,
+     10
+    ],
+    "ecnl": [
+     8,
+     10
+    ]
+   }
   ]
  },
  {
@@ -17816,89 +18089,6 @@
   ]
  },
  {
-  "conf": "u15g-4268-40583",
-  "name": "ECNL Girls Northwest",
-  "ours": [
-   94927,
-   134546,
-   129741,
-   134137,
-   80480,
-   77000,
-   85527,
-   130041,
-   82285,
-   81565
-  ],
-  "ecnl": [
-   134546,
-   94927,
-   129741,
-   134137,
-   80480,
-   85527,
-   77000,
-   82285,
-   130041,
-   81565
-  ]
- },
- {
-  "conf": "u15g-4268-40583",
-  "name": "ECNL Girls Northwest",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 94927,
-    "team": "XF",
-    "ours": [
-     2,
-     6
-    ],
-    "ecnl": [
-     1,
-     3
-    ]
-   },
-   {
-    "id": 77000,
-    "team": "Seattle United",
-    "ours": [
-     2,
-     3
-    ],
-    "ecnl": [
-     1,
-     0
-    ]
-   },
-   {
-    "id": 82285,
-    "team": "Boise Thorns",
-    "ours": [
-     2,
-     0
-    ],
-    "ecnl": [
-     1,
-     0
-    ]
-   },
-   {
-    "id": 81565,
-    "team": "Avalanche",
-    "ours": [
-     2,
-     0
-    ],
-    "ecnl": [
-     1,
-     0
-    ]
-   }
-  ]
- },
- {
   "conf": "u15g-4269-41862",
   "name": "ECNL Girls Ohio Valley",
   "ours": [
@@ -18082,6 +18272,18 @@
     ]
    },
    {
+    "id": 78145,
+    "team": "CESA Liberty",
+    "ours": [
+     15,
+     25
+    ],
+    "ecnl": [
+     14,
+     22
+    ]
+   },
+   {
     "id": 81903,
     "team": "United Futbol Academy",
     "ours": [
@@ -18091,6 +18293,18 @@
     "ecnl": [
      14,
      12
+    ]
+   },
+   {
+    "id": 89551,
+    "team": "South Carolina United",
+    "ours": [
+     15,
+     8
+    ],
+    "ecnl": [
+     14,
+     8
     ]
    }
   ]
@@ -20428,8 +20642,8 @@
    134854,
    131832,
    114379,
-   134855,
    134413,
+   134855,
    69510,
    134158,
    69697,
@@ -20453,6 +20667,37 @@
    127911,
    131832,
    69510
+  ]
+ },
+ {
+  "conf": "u16g-4264-40560",
+  "name": "ECNL Girls Midwest",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 134855,
+    "team": "St. Louis Scott Gallagher Green",
+    "ours": [
+     15,
+     16
+    ],
+    "ecnl": [
+     14,
+     16
+    ]
+   },
+   {
+    "id": 134413,
+    "team": "MN Thunder Academy",
+    "ours": [
+     8,
+     9
+    ],
+    "ecnl": [
+     7,
+     6
+    ]
+   }
   ]
  },
  {
@@ -20613,94 +20858,15 @@
   ],
   "ecnl": [
    76992,
-   129740,
    82131,
    81526,
+   129740,
+   69910,
    134130,
    62229,
-   69910,
-   82108,
    130035,
+   82108,
    81140
-  ]
- },
- {
-  "conf": "u16g-4268-40584",
-  "name": "ECNL Girls Northwest",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 82131,
-    "team": "XF",
-    "ours": [
-     2,
-     6
-    ],
-    "ecnl": [
-     1,
-     3
-    ]
-   },
-   {
-    "id": 81526,
-    "team": "WA Premier",
-    "ours": [
-     2,
-     6
-    ],
-    "ecnl": [
-     1,
-     3
-    ]
-   },
-   {
-    "id": 134130,
-    "team": "La Roca FC",
-    "ours": [
-     2,
-     1
-    ],
-    "ecnl": [
-     1,
-     1
-    ]
-   },
-   {
-    "id": 62229,
-    "team": "Seattle United",
-    "ours": [
-     2,
-     1
-    ],
-    "ecnl": [
-     1,
-     1
-    ]
-   },
-   {
-    "id": 69910,
-    "team": "Avalanche",
-    "ours": [
-     2,
-     3
-    ],
-    "ecnl": [
-     1,
-     0
-    ]
-   },
-   {
-    "id": 82108,
-    "team": "Boise Thorns",
-    "ours": [
-     2,
-     0
-    ],
-    "ecnl": [
-     1,
-     0
-    ]
-   }
   ]
  },
  {
@@ -22465,8 +22631,8 @@
     "id": 131437,
     "team": "Charlotte SA",
     "ours": [
-     6,
-     18
+     7,
+     19
     ],
     "ecnl": [
      5,
@@ -22504,8 +22670,8 @@
     "id": 134237,
     "team": "Arlington Soccer Association",
     "ours": [
-     5,
-     13
+     6,
+     14
     ],
     "ecnl": [
      3,
