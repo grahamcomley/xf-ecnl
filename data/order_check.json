@@ -11600,12 +11600,12 @@
   "conf": "u17b-4340-41814",
   "name": "ECNL RL Boys New England",
   "ours": [
+   134887,
    94756,
    96822,
-   133629,
-   134887,
    57867,
-   60788
+   60788,
+   133629
   ],
   "ecnl": [
    94756,
@@ -11639,6 +11639,30 @@
     "ours": [
      1,
      1
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   },
+   {
+    "id": 133629,
+    "team": "SUSA FC ACADEMY",
+    "ours": [
+     1,
+     0
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   },
+   {
+    "id": 134887,
+    "team": "Select",
+    "ours": [
+     1,
+     3
     ],
     "ecnl": [
      0,
@@ -12187,37 +12211,6 @@
    81543,
    81735,
    58163
-  ]
- },
- {
-  "conf": "u17b-4353-40717",
-  "name": "ECNL RL Boys Northwest",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 135849,
-    "team": "Central Washington Sounders",
-    "ours": [
-     14,
-     26
-    ],
-    "ecnl": [
-     13,
-     26
-    ]
-   },
-   {
-    "id": 81690,
-    "team": "Seattle United",
-    "ours": [
-     13,
-     27
-    ],
-    "ecnl": [
-     12,
-     24
-    ]
-   }
   ]
  },
  {
