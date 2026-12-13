@@ -3214,6 +3214,37 @@
   ]
  },
  {
+  "conf": "u13b-4343-40671",
+  "name": "ECNL RL Boys Mountain",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 112802,
+    "team": "NUU Avalanche",
+    "ours": [
+     13,
+     16
+    ],
+    "ecnl": [
+     12,
+     13
+    ]
+   },
+   {
+    "id": 116011,
+    "team": "El Paso Locomotive",
+    "ours": [
+     6,
+     0
+    ],
+    "ecnl": [
+     5,
+     0
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u13b-4344-40623",
   "name": "ECNL RL Boys Far West League Cup",
   "ours": [
@@ -3345,6 +3376,37 @@
    107345,
    135558,
    135728
+  ]
+ },
+ {
+  "conf": "u13b-4347-40629",
+  "name": "ECNL RL Boys Frontier",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 135558,
+    "team": "Arkansas Rising",
+    "ours": [
+     15,
+     18
+    ],
+    "ecnl": [
+     14,
+     18
+    ]
+   },
+   {
+    "id": 130553,
+    "team": "Tulsa SC",
+    "ours": [
+     15,
+     16
+    ],
+    "ecnl": [
+     14,
+     13
+    ]
+   }
   ]
  },
  {
@@ -3958,15 +4020,15 @@
    133817,
    131387,
    113820,
+   134671,
    117887,
    113304,
-   134671,
    112372,
    135511,
    134204,
    135352,
-   83743,
    131412,
+   83743,
    95057
   ],
   "ecnl": [
@@ -3983,6 +4045,37 @@
    131412,
    95057,
    134671
+  ]
+ },
+ {
+  "conf": "u14b-4277-40462",
+  "name": "ECNL Boys Mid-Atlantic",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 134671,
+    "team": "Wilmington Hammerheads",
+    "ours": [
+     13,
+     21
+    ],
+    "ecnl": [
+     12,
+     18
+    ]
+   },
+   {
+    "id": 83743,
+    "team": "Highland FC",
+    "ours": [
+     9,
+     7
+    ],
+    "ecnl": [
+     8,
+     7
+    ]
+   }
   ]
  },
  {
@@ -10880,9 +10973,9 @@
    111570,
    119076,
    138451,
+   119452,
    103774,
    119416,
-   119452,
    119473,
    137617,
    119252,
@@ -10902,6 +10995,37 @@
    119452,
    137617,
    136507
+  ]
+ },
+ {
+  "conf": "u19b-4339-40742",
+  "name": "ECNL RL Boys Twin Cities",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 138451,
+    "team": "DASC",
+    "ours": [
+     2,
+     4
+    ],
+    "ecnl": [
+     1,
+     3
+    ]
+   },
+   {
+    "id": 119452,
+    "team": "Keliix-Intra SC",
+    "ours": [
+     1,
+     1
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   }
   ]
  },
  {
