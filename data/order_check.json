@@ -4614,11 +4614,11 @@
    91715,
    134192,
    94610,
-   112320,
    134261,
+   112320,
    95034,
-   112987,
    94432,
+   112987,
    134990,
    134942
   ],
@@ -4635,6 +4635,37 @@
    134942,
    112320,
    112987
+  ]
+ },
+ {
+  "conf": "u14b-4282-40504",
+  "name": "ECNL Boys North Atlantic",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 134261,
+    "team": "Potomac Soccer Association",
+    "ours": [
+     11,
+     15
+    ],
+    "ecnl": [
+     10,
+     12
+    ]
+   },
+   {
+    "id": 112987,
+    "team": "PSA Monmouth",
+    "ours": [
+     9,
+     6
+    ],
+    "ecnl": [
+     8,
+     6
+    ]
+   }
   ]
  },
  {
@@ -15816,13 +15847,32 @@
   ]
  },
  {
+  "conf": "u13g-4299-40767",
+  "name": "ECNL RL Girls Frontier",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 135734,
+    "team": "Broken Arrow Soccer Club",
+    "ours": [
+     16,
+     11
+    ],
+    "ecnl": [
+     15,
+     11
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u13g-4299-40761",
   "name": "ECNL RL Girls Frontier",
   "ours": [
    136387,
    135871,
-   132681,
    135464,
+   132681,
    134720,
    115590,
    88815
@@ -15835,6 +15885,25 @@
    134720,
    88815,
    115590
+  ]
+ },
+ {
+  "conf": "u13g-4299-40761",
+  "name": "ECNL RL Girls Frontier",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 135464,
+    "team": "Sporting Springfield",
+    "ours": [
+     11,
+     21
+    ],
+    "ecnl": [
+     10,
+     18
+    ]
+   }
   ]
  },
  {
@@ -24658,8 +24727,8 @@
   "name": "ECNL RL Girls New England",
   "ours": [
    69532,
-   47763,
    69996,
+   47763,
    134822,
    59681,
    40679,
@@ -24677,6 +24746,37 @@
    47762,
    134822,
    59681
+  ]
+ },
+ {
+  "conf": "u17g-4308-41402",
+  "name": "ECNL RL Girls New England",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 69532,
+    "team": "Scorpions SC",
+    "ours": [
+     3,
+     9
+    ],
+    "ecnl": [
+     2,
+     6
+    ]
+   },
+   {
+    "id": 47763,
+    "team": "FC Stars Blue",
+    "ours": [
+     2,
+     3
+    ],
+    "ecnl": [
+     1,
+     3
+    ]
+   }
   ]
  },
  {
@@ -26749,8 +26849,8 @@
    98483,
    133179,
    73601,
-   135593,
    82646,
+   135593,
    133676,
    131537
   ],
@@ -26774,6 +26874,37 @@
    131537,
    132119,
    94497
+  ]
+ },
+ {
+  "conf": "u19g-4306-40808",
+  "name": "ECNL RL Girls Mountain",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 133045,
+    "team": "Colorado Storm Central",
+    "ours": [
+     16,
+     35
+    ],
+    "ecnl": [
+     15,
+     32
+    ]
+   },
+   {
+    "id": 135593,
+    "team": "El Paso Locomotive FC",
+    "ours": [
+     4,
+     1
+    ],
+    "ecnl": [
+     3,
+     1
+    ]
+   }
   ]
  },
  {
@@ -27172,10 +27303,10 @@
   "ours": [
    47026,
    59982,
+   67932,
    133782,
    36930,
    60478,
-   67932,
    56958,
    66152
   ],
@@ -27188,6 +27319,37 @@
    36930,
    56958,
    66152
+  ]
+ },
+ {
+  "conf": "u19g-4313-41476",
+  "name": "ECNL RL Girls Ohio Valley",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 67932,
+    "team": "Indiana Elite FC",
+    "ours": [
+     2,
+     4
+    ],
+    "ecnl": [
+     1,
+     1
+    ]
+   },
+   {
+    "id": 60478,
+    "team": "Pittsburgh Riverhounds",
+    "ours": [
+     2,
+     1
+    ],
+    "ecnl": [
+     1,
+     1
+    ]
+   }
   ]
  },
  {
