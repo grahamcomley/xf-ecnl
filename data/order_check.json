@@ -20185,9 +20185,9 @@
   "name": "ECNL Girls North Atlantic League Cup",
   "ours": [
    128082,
+   34875,
    69710,
    53320,
-   34875,
    134965
   ],
   "ecnl": [
@@ -20225,6 +20225,30 @@
     "ecnl": [
      1,
      3
+    ]
+   },
+   {
+    "id": 34875,
+    "team": "Match Fit Surf",
+    "ours": [
+     2,
+     3
+    ],
+    "ecnl": [
+     1,
+     0
+    ]
+   },
+   {
+    "id": 134965,
+    "team": "Philadelphia Ukrainian Nationals",
+    "ours": [
+     2,
+     0
+    ],
+    "ecnl": [
+     1,
+     0
     ]
    }
   ]
