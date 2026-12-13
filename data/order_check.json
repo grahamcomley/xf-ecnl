@@ -12947,6 +12947,18 @@
   "kind": "points",
   "teams": [
    {
+    "id": 132393,
+    "team": "Sporting Iowa Central",
+    "ours": [
+     12,
+     30
+    ],
+    "ecnl": [
+     11,
+     27
+    ]
+   },
+   {
     "id": 131218,
     "team": "VSA Rush",
     "ours": [
@@ -13027,6 +13039,18 @@
     "ours": [
      2,
      1
+    ],
+    "ecnl": [
+     1,
+     0
+    ]
+   },
+   {
+    "id": 67849,
+    "team": "Kansas City Athletics",
+    "ours": [
+     2,
+     0
     ],
     "ecnl": [
      1,
@@ -13212,8 +13236,8 @@
   "conf": "u19b-4281-40496",
   "name": "ECNL Boys New England",
   "ours": [
-   71673,
    60107,
+   71673,
    31326,
    35819,
    134882,
@@ -13234,11 +13258,35 @@
   "kind": "points",
   "teams": [
    {
+    "id": 60107,
+    "team": "FSA FC",
+    "ours": [
+     2,
+     6
+    ],
+    "ecnl": [
+     1,
+     3
+    ]
+   },
+   {
     "id": 31326,
     "team": "Connecticut FC United",
     "ours": [
      2,
      4
+    ],
+    "ecnl": [
+     1,
+     1
+    ]
+   },
+   {
+    "id": 35819,
+    "team": "FC Stars",
+    "ours": [
+     2,
+     1
     ],
     "ecnl": [
      1,
@@ -13465,6 +13513,63 @@
    58597,
    58707,
    134025
+  ]
+ },
+ {
+  "conf": "u19b-4324-41506",
+  "name": "ECNL RL Boys GLA",
+  "ours": [
+   114227,
+   70057,
+   97341,
+   130908,
+   50423,
+   95228,
+   59134,
+   71453,
+   131869
+  ],
+  "ecnl": [
+   130908,
+   114227,
+   70057,
+   97341,
+   50423,
+   95228,
+   59134,
+   71453,
+   131869
+  ]
+ },
+ {
+  "conf": "u19b-4324-41506",
+  "name": "ECNL RL Boys GLA",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 130908,
+    "team": "RNY FC Youth",
+    "ours": [
+     4,
+     9
+    ],
+    "ecnl": [
+     3,
+     9
+    ]
+   },
+   {
+    "id": 97341,
+    "team": "Croatia Juniors",
+    "ours": [
+     5,
+     13
+    ],
+    "ecnl": [
+     4,
+     10
+    ]
+   }
   ]
  },
  {
@@ -14144,6 +14249,37 @@
   ]
  },
  {
+  "conf": "u19b-4347-40634",
+  "name": "ECNL RL Boys Frontier",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 135553,
+    "team": "Arkansas Rising",
+    "ours": [
+     14,
+     39
+    ],
+    "ecnl": [
+     13,
+     39
+    ]
+   },
+   {
+    "id": 130568,
+    "team": "Tulsa SC",
+    "ours": [
+     15,
+     35
+    ],
+    "ecnl": [
+     14,
+     32
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u19b-4348-41605",
   "name": "ECNL RL Boys Golden State",
   "ours": [
@@ -14190,6 +14326,37 @@
    86253,
    112527,
    134649
+  ]
+ },
+ {
+  "conf": "u19b-4350-40664",
+  "name": "ECNL RL Boys Mid-America",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 133329,
+    "team": "Lobos Rush",
+    "ours": [
+     14,
+     10
+    ],
+    "ecnl": [
+     13,
+     7
+    ]
+   },
+   {
+    "id": 134014,
+    "team": "Mississippi Rush United",
+    "ours": [
+     14,
+     6
+    ],
+    "ecnl": [
+     13,
+     6
+    ]
+   }
   ]
  },
  {
@@ -26030,9 +26197,9 @@
   "name": "ECNL RL Girls Mountain",
   "ours": [
    132926,
-   134915,
    97353,
    97022,
+   134915,
    81507,
    132909,
    59883,
@@ -26076,6 +26243,30 @@
   "name": "ECNL RL Girls Mountain",
   "kind": "points",
   "teams": [
+   {
+    "id": 134915,
+    "team": "NM Rapids SC",
+    "ours": [
+     4,
+     9
+    ],
+    "ecnl": [
+     3,
+     9
+    ]
+   },
+   {
+    "id": 82647,
+    "team": "Colorado Storm North",
+    "ours": [
+     18,
+     26
+    ],
+    "ecnl": [
+     17,
+     23
+    ]
+   },
    {
     "id": 133043,
     "team": "Colorado Storm Central",
@@ -27821,10 +28012,10 @@
   "name": "ECNL Girls New England",
   "ours": [
    35278,
-   36639,
-   46959,
-   134804,
    21552,
+   46959,
+   36639,
+   134804,
    46963,
    47024,
    134375,
@@ -27840,6 +28031,61 @@
    134804,
    21552,
    46963
+  ]
+ },
+ {
+  "conf": "u19g-4265-40568",
+  "name": "ECNL Girls New England",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 35278,
+    "team": "FC Stars Blue",
+    "ours": [
+     2,
+     6
+    ],
+    "ecnl": [
+     1,
+     3
+    ]
+   },
+   {
+    "id": 36639,
+    "team": "Scorpions SC",
+    "ours": [
+     2,
+     3
+    ],
+    "ecnl": [
+     1,
+     3
+    ]
+   },
+   {
+    "id": 21552,
+    "team": "FC Stars White",
+    "ours": [
+     1,
+     3
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   },
+   {
+    "id": 46953,
+    "team": "FSA FC",
+    "ours": [
+     2,
+     0
+    ],
+    "ecnl": [
+     1,
+     0
+    ]
+   }
   ]
  },
  {
@@ -28619,8 +28865,8 @@
   "conf": "u19g-4306-40808",
   "name": "ECNL RL Girls Mountain",
   "ours": [
-   132927,
    134916,
+   132927,
    97020,
    97354,
    133045,
@@ -28666,6 +28912,18 @@
   "kind": "points",
   "teams": [
    {
+    "id": 134916,
+    "team": "NM Rapids SC",
+    "ours": [
+     4,
+     12
+    ],
+    "ecnl": [
+     3,
+     9
+    ]
+   },
+   {
     "id": 133045,
     "team": "Colorado Storm Central",
     "ours": [
@@ -28687,6 +28945,18 @@
     "ecnl": [
      3,
      1
+    ]
+   },
+   {
+    "id": 82646,
+    "team": "Colorado Storm North",
+    "ours": [
+     17,
+     5
+    ],
+    "ecnl": [
+     16,
+     5
     ]
    }
   ]
