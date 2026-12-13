@@ -2125,10 +2125,10 @@
   "name": "Pre-ECNL Boys Southern Cal",
   "ours": [
    133547,
-   131039,
    135620,
-   133593,
+   131039,
    133214,
+   133593,
    133126,
    134447,
    119664,
@@ -2151,6 +2151,30 @@
   "name": "Pre-ECNL Boys Southern Cal",
   "kind": "points",
   "teams": [
+   {
+    "id": 135620,
+    "team": "Sporting California USA Pre-ECNL B2014/15 NAVY II",
+    "ours": [
+     11,
+     18
+    ],
+    "ecnl": [
+     10,
+     15
+    ]
+   },
+   {
+    "id": 133593,
+    "team": "CDA Slammers FC Pre Black II",
+    "ours": [
+     9,
+     12
+    ],
+    "ecnl": [
+     8,
+     12
+    ]
+   },
    {
     "id": 131039,
     "team": "Pateadores NB Pre-ECNL B2014/15 Gold II",
@@ -14375,13 +14399,32 @@
   ]
  },
  {
+  "conf": "u19b-4341-40706",
+  "name": "ECNL RL Boys Northeast",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 134443,
+    "team": "Fox Soccer Academy",
+    "ours": [
+     2,
+     0
+    ],
+    "ecnl": [
+     1,
+     0
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u19b-4341-40700",
   "name": "ECNL RL Boys Northeast",
   "ours": [
    96588,
    111790,
-   114956,
    136716,
+   114956,
    137893
   ],
   "ecnl": [
@@ -14390,6 +14433,25 @@
    137893,
    136716,
    114956
+  ]
+ },
+ {
+  "conf": "u19b-4341-40700",
+  "name": "ECNL RL Boys Northeast",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 136716,
+    "team": "Long Island Slammers",
+    "ours": [
+     1,
+     3
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   }
   ]
  },
  {
@@ -18535,6 +18597,18 @@
   "kind": "points",
   "teams": [
    {
+    "id": 59794,
+    "team": "SOLAR SC",
+    "ours": [
+     10,
+     30
+    ],
+    "ecnl": [
+     9,
+     27
+    ]
+   },
+   {
     "id": 82159,
     "team": "Sting Black",
     "ours": [
@@ -18556,6 +18630,18 @@
     "ecnl": [
      11,
      16
+    ]
+   },
+   {
+    "id": 78763,
+    "team": "West Side Alliance",
+    "ours": [
+     10,
+     4
+    ],
+    "ecnl": [
+     9,
+     4
     ]
    }
   ]
@@ -19833,8 +19919,8 @@
    114380,
    131581,
    79780,
-   134170,
    134851,
+   134170,
    94483,
    127991,
    79684
@@ -19864,6 +19950,18 @@
   "kind": "points",
   "teams": [
    {
+    "id": 94349,
+    "team": "Nationals SC",
+    "ours": [
+     13,
+     37
+    ],
+    "ecnl": [
+     12,
+     34
+    ]
+   },
+   {
     "id": 134412,
     "team": "MN Thunder Academy",
     "ours": [
@@ -19878,6 +19976,18 @@
    {
     "id": 134851,
     "team": "St. Louis Scott Gallagher Green",
+    "ours": [
+     15,
+     14
+    ],
+    "ecnl": [
+     14,
+     14
+    ]
+   },
+   {
+    "id": 134170,
+    "team": "Michigan Hawks Magic",
     "ours": [
      15,
      14
@@ -21500,9 +21610,9 @@
    94928,
    81141,
    134869,
-   134989,
    81688,
    131381,
+   134989,
    130042,
    101022
   ],
@@ -21519,6 +21629,37 @@
    101022,
    134989,
    134869
+  ]
+ },
+ {
+  "conf": "u15g-4311-41485",
+  "name": "ECNL RL Girls Northwest",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 135844,
+    "team": "Central Washington Sounders",
+    "ours": [
+     2,
+     6
+    ],
+    "ecnl": [
+     1,
+     3
+    ]
+   },
+   {
+    "id": 134989,
+    "team": "3RSC",
+    "ours": [
+     1,
+     0
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   }
   ]
  },
  {
@@ -25901,10 +26042,10 @@
   "conf": "u17g-4268-40585",
   "name": "ECNL Girls Northwest",
   "ours": [
+   69486,
    62279,
    134122,
    68795,
-   69486,
    129743,
    130031,
    56728,
@@ -25923,6 +26064,37 @@
    69320,
    69451,
    68860
+  ]
+ },
+ {
+  "conf": "u17g-4268-40585",
+  "name": "ECNL Girls Northwest",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 69486,
+    "team": "Avalanche",
+    "ours": [
+     2,
+     6
+    ],
+    "ecnl": [
+     1,
+     3
+    ]
+   },
+   {
+    "id": 56728,
+    "team": "Seattle United",
+    "ours": [
+     2,
+     0
+    ],
+    "ecnl": [
+     1,
+     0
+    ]
+   }
   ]
  },
  {
@@ -28909,6 +29081,18 @@
     ]
    },
    {
+    "id": 59562,
+    "team": "SOLAR SC",
+    "ours": [
+     14,
+     36
+    ],
+    "ecnl": [
+     13,
+     33
+    ]
+   },
+   {
     "id": 59502,
     "team": "OK Energy FC",
     "ours": [
@@ -28954,6 +29138,18 @@
     "ecnl": [
      10,
      10
+    ]
+   },
+   {
+    "id": 110465,
+    "team": "West Side Alliance",
+    "ours": [
+     11,
+     3
+    ],
+    "ecnl": [
+     10,
+     3
     ]
    },
    {
@@ -29398,8 +29594,8 @@
   "conf": "u19g-4305-40802",
   "name": "ECNL RL Girls Mid-America",
   "ours": [
-   133999,
    94934,
+   133999,
    135781,
    133194,
    68481,
@@ -29417,6 +29613,37 @@
    134081,
    133906,
    134655
+  ]
+ },
+ {
+  "conf": "u19g-4305-40802",
+  "name": "ECNL RL Girls Mid-America",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 94934,
+    "team": "Germantown Legends",
+    "ours": [
+     3,
+     9
+    ],
+    "ecnl": [
+     2,
+     6
+    ]
+   },
+   {
+    "id": 133906,
+    "team": "Tennessee SC Murfreesboro",
+    "ours": [
+     2,
+     0
+    ],
+    "ecnl": [
+     1,
+     0
+    ]
+   }
   ]
  },
  {
@@ -29978,8 +30205,8 @@
   "name": "ECNL RL Girls Ohio Valley",
   "ours": [
    113296,
-   133471,
    133008,
+   133471,
    61752,
    69584,
    58585,
@@ -30000,6 +30227,30 @@
   "name": "ECNL RL Girls Ohio Valley",
   "kind": "points",
   "teams": [
+   {
+    "id": 113296,
+    "team": "Lexington Sporting Club Academy",
+    "ours": [
+     3,
+     9
+    ],
+    "ecnl": [
+     2,
+     6
+    ]
+   },
+   {
+    "id": 133471,
+    "team": "Tennessee SC",
+    "ours": [
+     2,
+     3
+    ],
+    "ecnl": [
+     1,
+     3
+    ]
+   },
    {
     "id": 133008,
     "team": "Racing Louisville Academy",
