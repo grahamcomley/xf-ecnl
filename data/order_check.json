@@ -9512,6 +9512,18 @@
     ]
    },
    {
+    "id": 94775,
+    "team": "Ohio Galaxies FC",
+    "ours": [
+     4,
+     12
+    ],
+    "ecnl": [
+     3,
+     9
+    ]
+   },
+   {
     "id": 69119,
     "team": "Louisville City Academy",
     "ours": [
@@ -9521,6 +9533,18 @@
     "ecnl": [
      3,
      6
+    ]
+   },
+   {
+    "id": 81158,
+    "team": "Ohio Elite SA",
+    "ours": [
+     3,
+     1
+    ],
+    "ecnl": [
+     2,
+     1
     ]
    },
    {
