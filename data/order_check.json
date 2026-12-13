@@ -9815,9 +9815,9 @@
   "conf": "u16b-4340-41812",
   "name": "ECNL RL Boys New England",
   "ours": [
-   59798,
    69506,
    134886,
+   59798,
    94755,
    133883,
    96821
@@ -9836,6 +9836,30 @@
   "name": "ECNL RL Boys New England",
   "kind": "points",
   "teams": [
+   {
+    "id": 59798,
+    "team": "FC Stars",
+    "ours": [
+     2,
+     3
+    ],
+    "ecnl": [
+     1,
+     3
+    ]
+   },
+   {
+    "id": 69506,
+    "team": "FSA FC",
+    "ours": [
+     2,
+     6
+    ],
+    "ecnl": [
+     1,
+     3
+    ]
+   },
    {
     "id": 134886,
     "team": "Select",
@@ -13531,6 +13555,18 @@
     ]
    },
    {
+    "id": 117476,
+    "team": "East Coast Surf SC",
+    "ours": [
+     2,
+     2
+    ],
+    "ecnl": [
+     1,
+     1
+    ]
+   },
+   {
     "id": 59748,
     "team": "Manhattan SC",
     "ours": [
@@ -13605,6 +13641,18 @@
   "name": "ECNL Boys New England",
   "kind": "points",
   "teams": [
+   {
+    "id": 71673,
+    "team": "SUSA FC ACADEMY",
+    "ours": [
+     2,
+     4
+    ],
+    "ecnl": [
+     1,
+     3
+    ]
+   },
    {
     "id": 60107,
     "team": "FSA FC",
@@ -15048,37 +15096,6 @@
    81736,
    131392,
    134866
-  ]
- },
- {
-  "conf": "u19b-4353-40718",
-  "name": "ECNL RL Boys Northwest",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 81736,
-    "team": "Eastside FC",
-    "ours": [
-     15,
-     26
-    ],
-    "ecnl": [
-     14,
-     23
-    ]
-   },
-   {
-    "id": 58164,
-    "team": "PacNW",
-    "ours": [
-     13,
-     19
-    ],
-    "ecnl": [
-     12,
-     19
-    ]
-   }
   ]
  },
  {
@@ -18892,6 +18909,47 @@
   ]
  },
  {
+  "conf": "u14g-4299-40768",
+  "name": "ECNL RL Girls Frontier",
+  "ours": [
+   135733,
+   127372,
+   135878,
+   132732,
+   136395,
+   79574,
+   78760
+  ],
+  "ecnl": [
+   135733,
+   135878,
+   127372,
+   132732,
+   136395,
+   79574,
+   78760
+  ]
+ },
+ {
+  "conf": "u14g-4299-40768",
+  "name": "ECNL RL Girls Frontier",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 135878,
+    "team": "Kansas City Surf",
+    "ours": [
+     14,
+     23
+    ],
+    "ecnl": [
+     13,
+     23
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u14g-4299-40762",
   "name": "ECNL RL Girls Frontier",
   "ours": [
@@ -18911,6 +18969,25 @@
    91921,
    135872,
    114829
+  ]
+ },
+ {
+  "conf": "u14g-4299-40762",
+  "name": "ECNL RL Girls Frontier",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 136386,
+    "team": "FC Wichita Red",
+    "ours": [
+     15,
+     37
+    ],
+    "ecnl": [
+     14,
+     34
+    ]
+   }
   ]
  },
  {
@@ -26222,8 +26299,8 @@
    68860
   ],
   "ecnl": [
-   62279,
    69486,
+   62279,
    68795,
    134122,
    130031,
@@ -26232,37 +26309,6 @@
    69320,
    69451,
    68860
-  ]
- },
- {
-  "conf": "u17g-4268-40585",
-  "name": "ECNL Girls Northwest",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 69486,
-    "team": "Avalanche",
-    "ours": [
-     2,
-     6
-    ],
-    "ecnl": [
-     1,
-     3
-    ]
-   },
-   {
-    "id": 56728,
-    "team": "Seattle United",
-    "ours": [
-     2,
-     0
-    ],
-    "ecnl": [
-     1,
-     0
-    ]
-   }
   ]
  },
  {
@@ -27261,11 +27307,11 @@
   "ours": [
    69532,
    69996,
+   60792,
    47763,
    134822,
    59681,
    40679,
-   60792,
    134396,
    47762
   ],
@@ -27308,6 +27354,30 @@
     "ecnl": [
      1,
      3
+    ]
+   },
+   {
+    "id": 60792,
+    "team": "FSA FC",
+    "ours": [
+     2,
+     3
+    ],
+    "ecnl": [
+     1,
+     0
+    ]
+   },
+   {
+    "id": 47762,
+    "team": "FC Stars White",
+    "ours": [
+     2,
+     0
+    ],
+    "ecnl": [
+     1,
+     0
     ]
    }
   ]
