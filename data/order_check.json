@@ -801,8 +801,8 @@
   "ours": [
    135290,
    103201,
-   133702,
    135287,
+   133702,
    132234,
    133591,
    133122,
@@ -827,6 +827,18 @@
   "kind": "points",
   "teams": [
    {
+    "id": 135290,
+    "team": "San Diego Surf Pre-ECNL B2015/16 Black II",
+    "ours": [
+     9,
+     27
+    ],
+    "ecnl": [
+     8,
+     24
+    ]
+   },
+   {
     "id": 103201,
     "team": "Rebels SC Pre-ECNL B2015/16 White II",
     "ours": [
@@ -836,6 +848,18 @@
     "ecnl": [
      9,
      23
+    ]
+   },
+   {
+    "id": 133702,
+    "team": "LAFC So Cal Pre White II",
+    "ours": [
+     11,
+     22
+    ],
+    "ecnl": [
+     10,
+     22
     ]
    },
    {
