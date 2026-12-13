@@ -16379,8 +16379,8 @@
    130432,
    136388,
    134716,
-   135869,
    135463,
+   135869,
    97877,
    114843,
    133071,
@@ -16388,61 +16388,6 @@
    135403,
    135870,
    136398
-  ]
- },
- {
-  "conf": "u12g-4371-41754",
-  "name": "Pre-ECNL Girls Frontier",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 136388,
-    "team": "FC Wichita Red Pre-ECNL G2014/15",
-    "ours": [
-     10,
-     23
-    ],
-    "ecnl": [
-     9,
-     20
-    ]
-   },
-   {
-    "id": 135869,
-    "team": "Kansas City Surf Blue Pre-ECNL G2014/15",
-    "ours": [
-     9,
-     14
-    ],
-    "ecnl": [
-     8,
-     14
-    ]
-   },
-   {
-    "id": 136398,
-    "team": "FC Wichita Navy Pre-ECNL G2014/15",
-    "ours": [
-     9,
-     13
-    ],
-    "ecnl": [
-     8,
-     10
-    ]
-   },
-   {
-    "id": 135870,
-    "team": "Kansas City Surf Pre-ECNL G2014/15",
-    "ours": [
-     9,
-     0
-    ],
-    "ecnl": [
-     8,
-     0
-    ]
-   }
   ]
  },
  {
@@ -16806,61 +16751,6 @@
   ]
  },
  {
-  "conf": "u12g-4381-41017",
-  "name": "Pre-ECNL Girls Florida",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 113967,
-    "team": "Florida Kraze Krush Pre-ECNL G2014/15",
-    "ours": [
-     6,
-     18
-    ],
-    "ecnl": [
-     5,
-     15
-    ]
-   },
-   {
-    "id": 112276,
-    "team": "Tampa Bay United Pre-ECNL G2014/15",
-    "ours": [
-     7,
-     8
-    ],
-    "ecnl": [
-     6,
-     8
-    ]
-   },
-   {
-    "id": 135934,
-    "team": "Florida Tropics Academy Pre-ECNL G2014/15",
-    "ours": [
-     7,
-     10
-    ],
-    "ecnl": [
-     6,
-     7
-    ]
-   },
-   {
-    "id": 112574,
-    "team": "SWFL PREMIER FC PRE-ECNL G2014/15",
-    "ours": [
-     6,
-     3
-    ],
-    "ecnl": [
-     5,
-     3
-    ]
-   }
-  ]
- },
- {
   "conf": "u12g-4384-41166",
   "name": "Pre-ECNL Girls Northwest",
   "ours": [
@@ -16870,8 +16760,8 @@
    92015,
    134537,
    111862,
-   111493,
    93788,
+   111493,
    90877,
    131384
   ],
@@ -16880,8 +16770,8 @@
    92015,
    134537,
    111862,
-   111493,
    93788,
+   111493,
    90877,
    93230,
    131384,
