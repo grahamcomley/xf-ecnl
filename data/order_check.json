@@ -2159,6 +2159,18 @@
   "kind": "points",
   "teams": [
    {
+    "id": 113770,
+    "team": "Rebels SC Pre-ECNL B2014/15 White II",
+    "ours": [
+     9,
+     21
+    ],
+    "ecnl": [
+     8,
+     18
+    ]
+   },
+   {
     "id": 132231,
     "team": "Pateadores IRV Pre-ECNL B2014/15 Blue II",
     "ours": [
@@ -2204,6 +2216,18 @@
     "ecnl": [
      8,
      9
+    ]
+   },
+   {
+    "id": 131521,
+    "team": "Legends FC - Del Mar Pre Silver",
+    "ours": [
+     9,
+     4
+    ],
+    "ecnl": [
+     8,
+     4
     ]
    },
    {
@@ -10799,13 +10823,13 @@
   "name": "ECNL Boys Ohio Valley",
   "ours": [
    70531,
+   68979,
+   69455,
    133355,
    134494,
    36928,
    54745,
    59141,
-   68979,
-   69455,
    60739
   ],
   "ecnl": [
@@ -10818,6 +10842,37 @@
    69455,
    134494,
    60739
+  ]
+ },
+ {
+  "conf": "u17b-4285-40531",
+  "name": "ECNL Boys Ohio Valley",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 68979,
+    "team": "Ohio Premier",
+    "ours": [
+     1,
+     1
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   },
+   {
+    "id": 69455,
+    "team": "Ohio Elite SA",
+    "ours": [
+     1,
+     1
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   }
   ]
  },
  {
@@ -11071,6 +11126,30 @@
     "ecnl": [
      4,
      9
+    ]
+   },
+   {
+    "id": 69458,
+    "team": "Ohio Elite SA",
+    "ours": [
+     3,
+     4
+    ],
+    "ecnl": [
+     2,
+     3
+    ]
+   },
+   {
+    "id": 94774,
+    "team": "Ohio Galaxies FC",
+    "ours": [
+     4,
+     3
+    ],
+    "ecnl": [
+     3,
+     2
     ]
    },
    {
@@ -20065,14 +20144,14 @@
   "conf": "u15g-4313-41473",
   "name": "ECNL RL Girls Ohio Valley",
   "ours": [
-   80118,
    133779,
+   80118,
    61427,
    72087,
    71383,
    81008,
-   71316,
-   82475
+   82475,
+   71316
   ],
   "ecnl": [
    80118,
@@ -20103,8 +20182,32 @@
     ]
    },
    {
+    "id": 133779,
+    "team": "NWI Lions United",
+    "ours": [
+     2,
+     6
+    ],
+    "ecnl": [
+     1,
+     3
+    ]
+   },
+   {
     "id": 82475,
     "team": "Pittsburgh Riverhounds",
+    "ours": [
+     2,
+     0
+    ],
+    "ecnl": [
+     1,
+     0
+    ]
+   },
+   {
+    "id": 71316,
+    "team": "WNY Flash",
     "ours": [
      2,
      0
@@ -24811,11 +24914,11 @@
   "conf": "u17g-4310-41922",
   "name": "ECNL RL Girls Northeast",
   "ours": [
-   68038,
    66868,
+   68038,
    136457,
-   76104,
    134024,
+   76104,
    40103,
    82383,
    99615
@@ -24861,11 +24964,35 @@
     ]
    },
    {
+    "id": 66868,
+    "team": "Long Island Slammers",
+    "ours": [
+     2,
+     6
+    ],
+    "ecnl": [
+     1,
+     3
+    ]
+   },
+   {
     "id": 134024,
     "team": "PDA SCP",
     "ours": [
      3,
      4
+    ],
+    "ecnl": [
+     2,
+     3
+    ]
+   },
+   {
+    "id": 76104,
+    "team": "Force FC (NY)",
+    "ours": [
+     3,
+     3
     ],
     "ecnl": [
      2,
