@@ -1407,8 +1407,8 @@
    131369,
    75636,
    135399,
-   135559,
    134702,
+   135559,
    131472
   ],
   "ecnl": [
@@ -1423,6 +1423,37 @@
    134702,
    114833,
    131472
+  ]
+ },
+ {
+  "conf": "u12b-4360-40811",
+  "name": "Pre-ECNL Boys Frontier",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 130550,
+    "team": "Tulsa SC Frontier Pre-ECNL B2014/15",
+    "ours": [
+     15,
+     29
+    ],
+    "ecnl": [
+     14,
+     26
+    ]
+   },
+   {
+    "id": 135559,
+    "team": "Arkansas Rising Pre-ECNL B2014/15",
+    "ours": [
+     15,
+     10
+    ],
+    "ecnl": [
+     14,
+     10
+    ]
+   }
   ]
  },
  {
@@ -1730,6 +1761,49 @@
   ]
  },
  {
+  "conf": "u12b-4370-41048",
+  "name": "Pre-ECNL Boys Southern Cal",
+  "ours": [
+   133703,
+   78292,
+   134067,
+   113769,
+   135621,
+   133213,
+   133544,
+   114465
+  ],
+  "ecnl": [
+   133703,
+   78292,
+   113769,
+   134067,
+   135621,
+   133213,
+   133544,
+   114465
+  ]
+ },
+ {
+  "conf": "u12b-4370-41048",
+  "name": "Pre-ECNL Boys Southern Cal",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 113769,
+    "team": "Rebels SC Pre-ECNL B2014/15 I",
+    "ours": [
+     9,
+     13
+    ],
+    "ecnl": [
+     8,
+     13
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u12b-4370-41046",
   "name": "Pre-ECNL Boys Southern Cal",
   "ours": [
@@ -1750,6 +1824,25 @@
    132230,
    133543,
    134448
+  ]
+ },
+ {
+  "conf": "u12b-4370-41046",
+  "name": "Pre-ECNL Boys Southern Cal",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 133124,
+    "team": "SDSC Surf Pre-ECNL B2014/15 Blue I",
+    "ours": [
+     9,
+     12
+    ],
+    "ecnl": [
+     8,
+     9
+    ]
+   }
   ]
  },
  {
@@ -2988,8 +3081,8 @@
    113142,
    134216,
    133261,
-   131791,
    135002,
+   131791,
    131023,
    135476,
    115027,
@@ -3011,6 +3104,37 @@
    113142,
    133261,
    126585
+  ]
+ },
+ {
+  "conf": "u13b-4342-40683",
+  "name": "ECNL RL Boys North Atlantic",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 135002,
+    "team": "Philadelphia Ukrainian Nationals",
+    "ours": [
+     13,
+     18
+    ],
+    "ecnl": [
+     12,
+     15
+    ]
+   },
+   {
+    "id": 115027,
+    "team": "SJEB FC",
+    "ours": [
+     13,
+     7
+    ],
+    "ecnl": [
+     12,
+     7
+    ]
+   }
   ]
  },
  {
@@ -11751,6 +11875,59 @@
   ]
  },
  {
+  "conf": "u11g-4379-42034",
+  "name": "Pre-ECNL Girls Northeast",
+  "ours": [
+   132364,
+   134133,
+   129972,
+   128377,
+   136931,
+   135439,
+   131135
+  ],
+  "ecnl": [
+   132364,
+   129972,
+   134133,
+   128377,
+   136931,
+   135439,
+   131135
+  ]
+ },
+ {
+  "conf": "u11g-4379-42034",
+  "name": "Pre-ECNL Girls Northeast",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 129972,
+    "team": "PA Rush Pre-ECNL G2015/2016",
+    "ours": [
+     10,
+     19
+    ],
+    "ecnl": [
+     9,
+     19
+    ]
+   },
+   {
+    "id": 134133,
+    "team": "Delaware FC Pre-ECNL G2015/16",
+    "ours": [
+     10,
+     22
+    ],
+    "ecnl": [
+     9,
+     19
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u11g-4379-42032",
   "name": "Pre-ECNL Girls Northeast",
   "ours": [
@@ -16331,9 +16508,9 @@
   "ours": [
    60141,
    71333,
-   69761,
-   61433,
    61753,
+   61433,
+   69761,
    108211
   ],
   "ecnl": [
@@ -16343,6 +16520,37 @@
    60141,
    71333,
    108211
+  ]
+ },
+ {
+  "conf": "u15g-4269-41861",
+  "name": "ECNL Girls Ohio Valley",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 69761,
+    "team": "Pittsburgh Riverhounds",
+    "ours": [
+     3,
+     2
+    ],
+    "ecnl": [
+     2,
+     2
+    ]
+   },
+   {
+    "id": 61753,
+    "team": "WNY Flash",
+    "ours": [
+     3,
+     4
+    ],
+    "ecnl": [
+     2,
+     1
+    ]
+   }
   ]
  },
  {
@@ -19201,6 +19409,37 @@
   ]
  },
  {
+  "conf": "u16g-4310-41921",
+  "name": "ECNL RL Girls Northeast",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 68047,
+    "team": "NJ Crush FC",
+    "ours": [
+     2,
+     2
+    ],
+    "ecnl": [
+     1,
+     1
+    ]
+   },
+   {
+    "id": 136456,
+    "team": "PSA North",
+    "ours": [
+     2,
+     1
+    ],
+    "ecnl": [
+     1,
+     0
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u16g-4310-41913",
   "name": "ECNL RL Girls Northeast",
   "ours": [
@@ -19764,8 +20003,8 @@
    128083,
    52929,
    81397,
-   55345,
-   134974
+   134974,
+   55345
   ],
   "ecnl": [
    128083,
@@ -19773,6 +20012,37 @@
    52929,
    134974,
    55345
+  ]
+ },
+ {
+  "conf": "u16g-4405-41308",
+  "name": "ECNL RL Girls North Atlantic League Cup",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 52929,
+    "team": "Match Fit Surf",
+    "ours": [
+     2,
+     2
+    ],
+    "ecnl": [
+     1,
+     1
+    ]
+   },
+   {
+    "id": 134974,
+    "team": "Philadelphia Ukrainian Nationals",
+    "ours": [
+     2,
+     1
+    ],
+    "ecnl": [
+     1,
+     0
+    ]
+   }
   ]
  },
  {
