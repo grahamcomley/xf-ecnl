@@ -4501,37 +4501,6 @@
   ]
  },
  {
-  "conf": "u14b-4284-40522",
-  "name": "ECNL Boys Northwest",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 98188,
-    "team": "WA Premier",
-    "ours": [
-     11,
-     15
-    ],
-    "ecnl": [
-     10,
-     12
-    ]
-   },
-   {
-    "id": 92619,
-    "team": "XF 2",
-    "ours": [
-     11,
-     6
-    ],
-    "ecnl": [
-     10,
-     6
-    ]
-   }
-  ]
- },
- {
   "conf": "u14b-4285-40528",
   "name": "ECNL Boys Ohio Valley",
   "ours": [
@@ -4829,8 +4798,8 @@
    119142,
    119063,
    119437,
-   137622,
    119127,
+   137622,
    119073,
    137537,
    119294,
@@ -4863,6 +4832,30 @@
   "name": "ECNL RL Boys Twin Cities",
   "kind": "points",
   "teams": [
+   {
+    "id": 119437,
+    "team": "Minnesota Rush",
+    "ours": [
+     8,
+     19
+    ],
+    "ecnl": [
+     7,
+     16
+    ]
+   },
+   {
+    "id": 137622,
+    "team": "DASC",
+    "ours": [
+     11,
+     19
+    ],
+    "ecnl": [
+     10,
+     19
+    ]
+   },
    {
     "id": 137537,
     "team": "Kickers FC",
@@ -23401,14 +23394,14 @@
   "name": "ECNL Girls Northwest",
   "ours": [
    76992,
+   129740,
    81526,
    82131,
    134130,
    62229,
-   129740,
-   130035,
    69910,
    82108,
+   130035,
    81140
   ],
   "ecnl": [
@@ -23422,6 +23415,37 @@
    81140,
    130035,
    129740
+  ]
+ },
+ {
+  "conf": "u16g-4268-40584",
+  "name": "ECNL Girls Northwest",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 130035,
+    "team": "Oregon Surf",
+    "ours": [
+     1,
+     0
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   },
+   {
+    "id": 129740,
+    "team": "Portland Thorns",
+    "ours": [
+     1,
+     3
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   }
   ]
  },
  {
