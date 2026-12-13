@@ -4312,9 +4312,9 @@
    113383,
    78582,
    78674,
-   133557,
    132186,
    131410,
+   133557,
    110876,
    131698
   ],
@@ -4332,37 +4332,6 @@
    110876,
    131698,
    130991
-  ]
- },
- {
-  "conf": "u14b-4287-41623",
-  "name": "ECNL Boys Southwest",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 78674,
-    "team": "West Coast FC",
-    "ours": [
-     7,
-     10
-    ],
-    "ecnl": [
-     8,
-     13
-    ]
-   },
-   {
-    "id": 133557,
-    "team": "CDA Slammers FC",
-    "ours": [
-     11,
-     14
-    ],
-    "ecnl": [
-     12,
-     14
-    ]
-   }
   ]
  },
  {
@@ -6457,6 +6426,18 @@
   "kind": "points",
   "teams": [
    {
+    "id": 95587,
+    "team": "East Coast Surf SC",
+    "ours": [
+     2,
+     6
+    ],
+    "ecnl": [
+     1,
+     3
+    ]
+   },
+   {
     "id": 95285,
     "team": "Manhattan SC",
     "ours": [
@@ -6525,6 +6506,18 @@
     "ours": [
      2,
      3
+    ],
+    "ecnl": [
+     1,
+     0
+    ]
+   },
+   {
+    "id": 133860,
+    "team": "SUSA FC ACADEMY",
+    "ours": [
+     2,
+     0
     ],
     "ecnl": [
      1,
@@ -7897,11 +7890,11 @@
   "conf": "u16b-4324-41509",
   "name": "ECNL RL Boys GLA",
   "ours": [
-   136432,
    130403,
+   136432,
    96296,
-   83053,
    130579,
+   83053,
    130475,
    82928,
    81006,
@@ -7917,6 +7910,65 @@
    81006,
    133889,
    82928
+  ]
+ },
+ {
+  "conf": "u16b-4324-41509",
+  "name": "ECNL RL Boys GLA",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 130403,
+    "team": "Pacesetter Soccer Club",
+    "ours": [
+     3,
+     9
+    ],
+    "ecnl": [
+     2,
+     6
+    ]
+   },
+   {
+    "id": 83053,
+    "team": "Nationals SC Capital Area Grey",
+    "ours": [
+     2,
+     3
+    ],
+    "ecnl": [
+     1,
+     3
+    ]
+   }
+  ]
+ },
+ {
+  "conf": "u16b-4324-41514",
+  "name": "ECNL RL Boys GLA",
+  "ours": [
+   130709,
+   94775,
+   69119,
+   81156,
+   81788,
+   131150,
+   81158,
+   81033,
+   130378,
+   84002
+  ],
+  "ecnl": [
+   130709,
+   94775,
+   69119,
+   81156,
+   81788,
+   81158,
+   81033,
+   130378,
+   131150,
+   84002
   ]
  },
  {
@@ -7937,11 +7989,35 @@
     ]
    },
    {
+    "id": 69119,
+    "team": "Louisville City Academy",
+    "ours": [
+     4,
+     6
+    ],
+    "ecnl": [
+     3,
+     6
+    ]
+   },
+   {
     "id": 130378,
     "team": "Blast FC Academy",
     "ours": [
      2,
      0
+    ],
+    "ecnl": [
+     1,
+     0
+    ]
+   },
+   {
+    "id": 131150,
+    "team": "Elite FC",
+    "ours": [
+     2,
+     3
     ],
     "ecnl": [
      1,
@@ -8074,12 +8150,12 @@
   "conf": "u16b-4340-41817",
   "name": "ECNL RL Boys New England",
   "ours": [
+   82497,
    82517,
+   82071,
    116996,
    135061,
-   135318,
-   82497,
-   82071
+   135318
   ],
   "ecnl": [
    82517,
@@ -8091,14 +8167,57 @@
   ]
  },
  {
+  "conf": "u16b-4340-41817",
+  "name": "ECNL RL Boys New England",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 135318,
+    "team": "Oakwood Soccer Club",
+    "ours": [
+     1,
+     0
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   },
+   {
+    "id": 82497,
+    "team": "SUSA FC",
+    "ours": [
+     1,
+     3
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   },
+   {
+    "id": 82071,
+    "team": "Manhattan SC",
+    "ours": [
+     2,
+     1
+    ],
+    "ecnl": [
+     1,
+     0
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u16b-4340-41812",
   "name": "ECNL RL Boys New England",
   "ours": [
    59798,
    69506,
    94755,
-   133883,
    134886,
+   133883,
    96821
   ],
   "ecnl": [
@@ -8115,6 +8234,18 @@
   "name": "ECNL RL Boys New England",
   "kind": "points",
   "teams": [
+   {
+    "id": 134886,
+    "team": "Select",
+    "ours": [
+     1,
+     1
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   },
    {
     "id": 94755,
     "team": "Scorpions SC",
@@ -9113,12 +9244,12 @@
    70859,
    135514,
    131391,
-   135355,
    134674,
+   135355,
    45987,
    69685,
-   37377,
    60154,
+   37377,
    69431,
    131424
   ],
@@ -9136,6 +9267,37 @@
    69431,
    131424,
    134674
+  ]
+ },
+ {
+  "conf": "u17b-4277-40465",
+  "name": "ECNL Boys Mid-Atlantic",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 135355,
+    "team": "Fairfax Virginia Union",
+    "ours": [
+     9,
+     12
+    ],
+    "ecnl": [
+     8,
+     12
+    ]
+   },
+   {
+    "id": 60154,
+    "team": "Skyline Elite",
+    "ours": [
+     10,
+     6
+    ],
+    "ecnl": [
+     9,
+     3
+    ]
+   }
   ]
  },
  {
@@ -9166,10 +9328,10 @@
   "conf": "u17b-4281-40501",
   "name": "ECNL Boys New England",
   "ours": [
-   117477,
    114492,
-   135302,
+   117477,
    84148,
+   135302,
    134840,
    70073
   ],
@@ -9180,6 +9342,37 @@
    135302,
    134840,
    70073
+  ]
+ },
+ {
+  "conf": "u17b-4281-40501",
+  "name": "ECNL Boys New England",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 114492,
+    "team": "SUSA FC",
+    "ours": [
+     2,
+     6
+    ],
+    "ecnl": [
+     1,
+     3
+    ]
+   },
+   {
+    "id": 135302,
+    "team": "Oakwood Soccer Club",
+    "ours": [
+     2,
+     1
+    ],
+    "ecnl": [
+     1,
+     1
+    ]
+   }
   ]
  },
  {
@@ -11005,10 +11198,10 @@
    130711,
    94773,
    69459,
+   59530,
    61244,
    70140,
    130376,
-   59530,
    81038,
    131146,
    71184
@@ -11053,6 +11246,30 @@
     "ecnl": [
      1,
      3
+    ]
+   },
+   {
+    "id": 59530,
+    "team": "Louisville City Academy",
+    "ours": [
+     4,
+     6
+    ],
+    "ecnl": [
+     3,
+     3
+    ]
+   },
+   {
+    "id": 131146,
+    "team": "Elite FC",
+    "ours": [
+     2,
+     0
+    ],
+    "ecnl": [
+     1,
+     0
     ]
    }
   ]
@@ -11421,6 +11638,37 @@
    133387,
    133064,
    113319
+  ]
+ },
+ {
+  "conf": "u19b-4343-40676",
+  "name": "ECNL RL Boys Mountain",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 136018,
+    "team": "Utah Athletic",
+    "ours": [
+     17,
+     47
+    ],
+    "ecnl": [
+     16,
+     44
+    ]
+   },
+   {
+    "id": 134909,
+    "team": "NM Rapids SC",
+    "ours": [
+     2,
+     0
+    ],
+    "ecnl": [
+     1,
+     0
+    ]
+   }
   ]
  },
  {
@@ -12493,10 +12741,10 @@
    113966,
    113640,
    133360,
+   132169,
    132714,
    132122,
    130968,
-   132169,
    135933
   ],
   "ecnl": [
@@ -12525,6 +12773,30 @@
     "ecnl": [
      6,
      15
+    ]
+   },
+   {
+    "id": 132169,
+    "team": "SWFL PREMIER FC PRE-ECNL G2015/16",
+    "ours": [
+     7,
+     9
+    ],
+    "ecnl": [
+     6,
+     6
+    ]
+   },
+   {
+    "id": 130968,
+    "team": "Tampa Bay United Pre-ECNL G2015/16",
+    "ours": [
+     8,
+     7
+    ],
+    "ecnl": [
+     7,
+     7
     ]
    },
    {
@@ -16213,6 +16485,37 @@
    80940,
    80538,
    80686
+  ]
+ },
+ {
+  "conf": "u14g-4313-41472",
+  "name": "ECNL RL Girls Ohio Valley",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 82474,
+    "team": "Pittsburgh Riverhounds",
+    "ours": [
+     12,
+     9
+    ],
+    "ecnl": [
+     11,
+     8
+    ]
+   },
+   {
+    "id": 80538,
+    "team": "Indiana Elite FC",
+    "ours": [
+     13,
+     3
+    ],
+    "ecnl": [
+     12,
+     2
+    ]
+   }
   ]
  },
  {
@@ -21209,12 +21512,12 @@
    94342,
    131833,
    134142,
+   134414,
    134305,
    59750,
-   134414,
    127910,
-   134861,
    136039,
+   134861,
    68013,
    114378,
    46766,
@@ -21238,6 +21541,37 @@
    131833,
    68013,
    114378
+  ]
+ },
+ {
+  "conf": "u17g-4264-40561",
+  "name": "ECNL Girls Midwest",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 134414,
+    "team": "MN Thunder Academy",
+    "ours": [
+     8,
+     13
+    ],
+    "ecnl": [
+     7,
+     10
+    ]
+   },
+   {
+    "id": 134861,
+    "team": "St. Louis Scott Gallagher Green",
+    "ours": [
+     15,
+     18
+    ],
+    "ecnl": [
+     14,
+     18
+    ]
+   }
   ]
  },
  {
@@ -21358,8 +21692,8 @@
   "conf": "u17g-4269-41864",
   "name": "ECNL Girls Ohio Valley",
   "ours": [
-   45767,
    47009,
+   45767,
    133466,
    134642,
    46996,
@@ -21372,6 +21706,37 @@
    46996,
    133004,
    134642
+  ]
+ },
+ {
+  "conf": "u17g-4269-41864",
+  "name": "ECNL Girls Ohio Valley",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 47009,
+    "team": "Ohio Elite SA",
+    "ours": [
+     2,
+     6
+    ],
+    "ecnl": [
+     1,
+     3
+    ]
+   },
+   {
+    "id": 134642,
+    "team": "FC Alliance TN",
+    "ours": [
+     3,
+     1
+    ],
+    "ecnl": [
+     2,
+     1
+    ]
+   }
   ]
  },
  {
@@ -21432,6 +21797,37 @@
    69023,
    69484,
    49144
+  ]
+ },
+ {
+  "conf": "u17g-4270-40597",
+  "name": "ECNL Girls Southeast",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 46817,
+    "team": "CESA Liberty",
+    "ours": [
+     15,
+     16
+    ],
+    "ecnl": [
+     14,
+     15
+    ]
+   },
+   {
+    "id": 66055,
+    "team": "South Carolina United",
+    "ours": [
+     15,
+     15
+    ],
+    "ecnl": [
+     14,
+     14
+    ]
+   }
   ]
  },
  {
@@ -21866,8 +22262,8 @@
    133178,
    94986,
    133043,
-   132870,
    135592,
+   132870,
    94496
   ],
   "ecnl": [
@@ -21902,7 +22298,7 @@
     "team": "Colorado Storm Central",
     "ours": [
      17,
-     8
+     6
     ],
     "ecnl": [
      16,
@@ -21914,7 +22310,7 @@
     "team": "El Paso Locomotive FC",
     "ours": [
      3,
-     0
+     1
     ],
     "ecnl": [
      2,
@@ -22229,6 +22625,61 @@
    59601,
    135758,
    133649
+  ]
+ },
+ {
+  "conf": "u17g-4313-41475",
+  "name": "ECNL RL Girls Ohio Valley",
+  "ours": [
+   103876,
+   133781,
+   69604,
+   68978,
+   83042,
+   66154,
+   60335,
+   67931
+  ],
+  "ecnl": [
+   103876,
+   133781,
+   69604,
+   68978,
+   66154,
+   60335,
+   83042,
+   67931
+  ]
+ },
+ {
+  "conf": "u17g-4313-41475",
+  "name": "ECNL RL Girls Ohio Valley",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 83042,
+    "team": "Pittsburgh Riverhounds",
+    "ours": [
+     2,
+     3
+    ],
+    "ecnl": [
+     1,
+     0
+    ]
+   },
+   {
+    "id": 67931,
+    "team": "Indiana Elite FC",
+    "ours": [
+     2,
+     0
+    ],
+    "ecnl": [
+     1,
+     0
+    ]
+   }
   ]
  },
  {
@@ -23436,6 +23887,30 @@
      11,
      16
     ]
+   },
+   {
+    "id": 129051,
+    "team": "South Carolina Surf",
+    "ours": [
+     11,
+     11
+    ],
+    "ecnl": [
+     10,
+     8
+    ]
+   },
+   {
+    "id": 134668,
+    "team": "Wilmington Hammerheads",
+    "ours": [
+     10,
+     1
+    ],
+    "ecnl": [
+     9,
+     1
+    ]
    }
   ]
  },
@@ -24078,10 +24553,10 @@
   "ours": [
    113296,
    133471,
+   133008,
    61752,
    69584,
    58585,
-   133008,
    134010
   ],
   "ecnl": [
@@ -24092,6 +24567,37 @@
    133008,
    134010,
    58585
+  ]
+ },
+ {
+  "conf": "u19g-4313-41482",
+  "name": "ECNL RL Girls Ohio Valley",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 133008,
+    "team": "Racing Louisville Academy",
+    "ours": [
+     2,
+     3
+    ],
+    "ecnl": [
+     1,
+     0
+    ]
+   },
+   {
+    "id": 134010,
+    "team": "Mercury",
+    "ours": [
+     3,
+     0
+    ],
+    "ecnl": [
+     2,
+     0
+    ]
+   }
   ]
  },
  {
