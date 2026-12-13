@@ -5720,6 +5720,18 @@
      11,
      17
     ]
+   },
+   {
+    "id": 134705,
+    "team": "Arkansas Comets FC",
+    "ours": [
+     12,
+     9
+    ],
+    "ecnl": [
+     11,
+     9
+    ]
    }
   ]
  },
@@ -5758,6 +5770,18 @@
     "ecnl": [
      1,
      3
+    ]
+   },
+   {
+    "id": 112787,
+    "team": "St. Louis Stars SC",
+    "ours": [
+     4,
+     9
+    ],
+    "ecnl": [
+     3,
+     6
     ]
    },
    {
@@ -8999,6 +9023,132 @@
   ]
  },
  {
+  "conf": "u17b-4275-40459",
+  "name": "ECNL Boys Heartland",
+  "ours": [
+   131217,
+   131680,
+   136136,
+   69198,
+   132392,
+   134707
+  ],
+  "ecnl": [
+   131217,
+   131680,
+   136136,
+   132392,
+   69198,
+   134707
+  ]
+ },
+ {
+  "conf": "u17b-4275-40459",
+  "name": "ECNL Boys Heartland",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 131217,
+    "team": "VSA Rush",
+    "ours": [
+     12,
+     33
+    ],
+    "ecnl": [
+     11,
+     30
+    ]
+   },
+   {
+    "id": 69198,
+    "team": "OK Energy FC",
+    "ours": [
+     12,
+     8
+    ],
+    "ecnl": [
+     11,
+     7
+    ]
+   },
+   {
+    "id": 134707,
+    "team": "Arkansas Comets FC",
+    "ours": [
+     12,
+     7
+    ],
+    "ecnl": [
+     11,
+     7
+    ]
+   }
+  ]
+ },
+ {
+  "conf": "u17b-4275-40453",
+  "name": "ECNL Boys Heartland",
+  "ours": [
+   136345,
+   112783,
+   114371,
+   136402,
+   82022,
+   67848
+  ],
+  "ecnl": [
+   136345,
+   114371,
+   112783,
+   136402,
+   82022,
+   67848
+  ]
+ },
+ {
+  "conf": "u17b-4275-40453",
+  "name": "ECNL Boys Heartland",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 136345,
+    "team": "Union KC Soccer Club",
+    "ours": [
+     2,
+     3
+    ],
+    "ecnl": [
+     1,
+     3
+    ]
+   },
+   {
+    "id": 114371,
+    "team": "Missouri Rush",
+    "ours": [
+     4,
+     4
+    ],
+    "ecnl": [
+     3,
+     3
+    ]
+   },
+   {
+    "id": 112783,
+    "team": "St. Louis Stars SC",
+    "ours": [
+     4,
+     4
+    ],
+    "ecnl": [
+     3,
+     1
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u17b-4276-40471",
   "name": "ECNL Boys Mid-America",
   "ours": [
@@ -10867,9 +11017,9 @@
   "conf": "u19b-4336-40658",
   "name": "ECNL RL Boys Heartland",
   "ours": [
-   132551,
-   116983,
    116237,
+   116983,
+   132551,
    136349,
    132553,
    131293,
@@ -10889,6 +11039,37 @@
    132553,
    136401,
    131293
+  ]
+ },
+ {
+  "conf": "u19b-4336-40658",
+  "name": "ECNL RL Boys Heartland",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 132551,
+    "team": "Kansas City Surf",
+    "ours": [
+     4,
+     9
+    ],
+    "ecnl": [
+     3,
+     9
+    ]
+   },
+   {
+    "id": 116237,
+    "team": "Kansas City Athletics",
+    "ours": [
+     2,
+     6
+    ],
+    "ecnl": [
+     1,
+     3
+    ]
+   }
   ]
  },
  {
@@ -12898,6 +13079,30 @@
   "kind": "points",
   "teams": [
    {
+    "id": 113967,
+    "team": "Florida Kraze Krush Pre-ECNL G2014/15",
+    "ours": [
+     7,
+     21
+    ],
+    "ecnl": [
+     6,
+     18
+    ]
+   },
+   {
+    "id": 135934,
+    "team": "Florida Tropics Academy Pre-ECNL G2014/15",
+    "ours": [
+     8,
+     10
+    ],
+    "ecnl": [
+     7,
+     10
+    ]
+   },
+   {
     "id": 112276,
     "team": "Tampa Bay United Pre-ECNL G2014/15",
     "ours": [
@@ -13406,6 +13611,18 @@
     ]
    },
    {
+    "id": 131839,
+    "team": "DKSC",
+    "ours": [
+     8,
+     15
+    ],
+    "ecnl": [
+     7,
+     12
+    ]
+   },
+   {
     "id": 111690,
     "team": "Sting Black",
     "ours": [
@@ -13415,6 +13632,18 @@
     "ecnl": [
      8,
      12
+    ]
+   },
+   {
+    "id": 127617,
+    "team": "Real Colorado Athletico",
+    "ours": [
+     13,
+     9
+    ],
+    "ecnl": [
+     12,
+     9
     ]
    },
    {
@@ -16909,6 +17138,18 @@
   "kind": "points",
   "teams": [
    {
+    "id": 135879,
+    "team": "Kansas City Surf",
+    "ours": [
+     15,
+     42
+    ],
+    "ecnl": [
+     14,
+     42
+    ]
+   },
+   {
     "id": 79158,
     "team": "West Side Alliance OKC",
     "ours": [
@@ -16951,6 +17192,18 @@
   "name": "ECNL RL Girls Frontier",
   "kind": "points",
   "teams": [
+   {
+    "id": 136385,
+    "team": "FC Wichita Red",
+    "ours": [
+     17,
+     33
+    ],
+    "ecnl": [
+     16,
+     30
+    ]
+   },
    {
     "id": 134724,
     "team": "Arkansas Comets FC",
@@ -18829,8 +19082,8 @@
    81882,
    80240,
    81431,
-   134487,
    80765,
+   134487,
    72334,
    80774,
    81104,
@@ -18866,6 +19119,18 @@
   "kind": "points",
   "teams": [
    {
+    "id": 80765,
+    "team": "Sting Black",
+    "ours": [
+     11,
+     17
+    ],
+    "ecnl": [
+     10,
+     14
+    ]
+   },
+   {
     "id": 81104,
     "team": "DKSC",
     "ours": [
@@ -18887,6 +19152,18 @@
     "ecnl": [
      12,
      7
+    ]
+   },
+   {
+    "id": 95046,
+    "team": "Colorado Rush",
+    "ours": [
+     12,
+     2
+    ],
+    "ecnl": [
+     11,
+     2
     ]
    }
   ]
@@ -20872,8 +21149,8 @@
   "name": "ECNL RL Girls GLA",
   "ours": [
    131147,
-   94725,
    69911,
+   94725,
    133379,
    95222,
    113793
@@ -20892,6 +21169,30 @@
   "name": "ECNL RL Girls GLA",
   "kind": "points",
   "teams": [
+   {
+    "id": 131147,
+    "team": "Elite FC",
+    "ours": [
+     2,
+     6
+    ],
+    "ecnl": [
+     1,
+     3
+    ]
+   },
+   {
+    "id": 94725,
+    "team": "Cincinnati Elite FC",
+    "ours": [
+     2,
+     3
+    ],
+    "ecnl": [
+     1,
+     3
+    ]
+   },
    {
     "id": 113793,
     "team": "Columbus Force",
@@ -21753,8 +22054,8 @@
   "conf": "u17g-4406-41826",
   "name": "ECNL Girls Mid-Atlantic League Cup",
   "ours": [
-   131441,
    50566,
+   131441,
    130285,
    129046,
    134661,
@@ -21788,7 +22089,7 @@
     "id": 131441,
     "team": "Charlotte SA",
     "ours": [
-     6,
+     7,
      15
     ],
     "ecnl": [
@@ -21819,8 +22120,8 @@
     "id": 19656,
     "team": "VDA",
     "ours": [
-     5,
-     15
+     6,
+     18
     ],
     "ecnl": [
      4,
