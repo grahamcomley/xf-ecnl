@@ -6251,6 +6251,25 @@
   ]
  },
  {
+  "conf": "u15b-4340-41816",
+  "name": "ECNL RL Boys New England",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 95285,
+    "team": "Manhattan SC",
+    "ours": [
+     2,
+     0
+    ],
+    "ecnl": [
+     1,
+     0
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u15b-4340-41813",
   "name": "ECNL RL Boys New England",
   "ours": [
@@ -6275,6 +6294,18 @@
   "name": "ECNL RL Boys New England",
   "kind": "points",
   "teams": [
+   {
+    "id": 134885,
+    "team": "Select",
+    "ours": [
+     2,
+     6
+    ],
+    "ecnl": [
+     1,
+     3
+    ]
+   },
    {
     "id": 96820,
     "team": "Connecticut FC United",
