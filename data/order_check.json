@@ -316,37 +316,6 @@
   ]
  },
  {
-  "conf": "u11b-4360-40813",
-  "name": "Pre-ECNL Boys Frontier",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 135777,
-    "team": "Broken Arrow Soccer Club Pre-ECNL B2015/16",
-    "ours": [
-     14,
-     25
-    ],
-    "ecnl": [
-     13,
-     22
-    ]
-   },
-   {
-    "id": 135560,
-    "team": "Arkansas Rising Pre-ECNL B2015/16",
-    "ours": [
-     13,
-     12
-    ],
-    "ecnl": [
-     12,
-     12
-    ]
-   }
-  ]
- },
- {
   "conf": "u11b-4361-41036",
   "name": "Pre-ECNL Boys Heartland",
   "ours": [
@@ -1850,9 +1819,9 @@
   "name": "Pre-ECNL Boys Southern Cal",
   "ours": [
    133547,
+   131039,
    135620,
    133593,
-   131039,
    133214,
    133126,
    134447,
@@ -1869,6 +1838,37 @@
    119664,
    114466,
    133214
+  ]
+ },
+ {
+  "conf": "u12b-4370-41050",
+  "name": "Pre-ECNL Boys Southern Cal",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 131039,
+    "team": "Pateadores NB Pre-ECNL B2014/15 Gold II",
+    "ours": [
+     10,
+     16
+    ],
+    "ecnl": [
+     9,
+     13
+    ]
+   },
+   {
+    "id": 114466,
+    "team": "West Coast FC Pre-ECNL B2014/15 White II",
+    "ours": [
+     10,
+     4
+    ],
+    "ecnl": [
+     9,
+     4
+    ]
+   }
   ]
  },
  {
@@ -5752,8 +5752,8 @@
   "ours": [
    134879,
    116954,
-   68989,
    95339,
+   68989,
    82169,
    96816
   ],
@@ -5771,6 +5771,18 @@
   "name": "ECNL Boys New England",
   "kind": "points",
   "teams": [
+   {
+    "id": 68989,
+    "team": "FC Stars",
+    "ours": [
+     2,
+     3
+    ],
+    "ecnl": [
+     1,
+     3
+    ]
+   },
    {
     "id": 116954,
     "team": "Scorpions SC",
@@ -5813,6 +5825,18 @@
     "ours": [
      2,
      0
+    ],
+    "ecnl": [
+     1,
+     0
+    ]
+   },
+   {
+    "id": 82169,
+    "team": "FSA FC",
+    "ours": [
+     2,
+     3
     ],
     "ecnl": [
      1,
@@ -13170,8 +13194,8 @@
    136398,
    114843,
    133071,
-   135989,
    135403,
+   135989,
    135870
   ],
   "ecnl": [
@@ -13188,6 +13212,37 @@
    135403,
    135870,
    136398
+  ]
+ },
+ {
+  "conf": "u12g-4371-41754",
+  "name": "Pre-ECNL Girls Frontier",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 135463,
+    "team": "Sporting Springfield Pre-ECNL G2014/15",
+    "ours": [
+     14,
+     24
+    ],
+    "ecnl": [
+     13,
+     21
+    ]
+   },
+   {
+    "id": 135989,
+    "team": "Broken Arrow Soccer Club Pre-ECNL G2014/15",
+    "ours": [
+     9,
+     2
+    ],
+    "ecnl": [
+     8,
+     2
+    ]
+   }
   ]
  },
  {
@@ -19595,8 +19650,8 @@
   "ours": [
    46955,
    134373,
-   69533,
    60789,
+   69533,
    40890,
    82324,
    134807,
@@ -19620,6 +19675,30 @@
   "name": "ECNL Girls New England",
   "kind": "points",
   "teams": [
+   {
+    "id": 46955,
+    "team": "FC Stars Blue",
+    "ours": [
+     2,
+     6
+    ],
+    "ecnl": [
+     1,
+     3
+    ]
+   },
+   {
+    "id": 69533,
+    "team": "Scorpions SC",
+    "ours": [
+     3,
+     3
+    ],
+    "ecnl": [
+     2,
+     3
+    ]
+   },
    {
     "id": 46951,
     "team": "FC Stars White",
