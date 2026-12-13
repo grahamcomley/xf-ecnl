@@ -2287,6 +2287,37 @@
   ]
  },
  {
+  "conf": "u13b-4277-40461",
+  "name": "ECNL Boys Mid-Atlantic",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 132527,
+    "team": "Highland FC",
+    "ours": [
+     9,
+     11
+    ],
+    "ecnl": [
+     8,
+     10
+    ]
+   },
+   {
+    "id": 134669,
+    "team": "Wilmington Hammerheads",
+    "ours": [
+     13,
+     2
+    ],
+    "ecnl": [
+     12,
+     1
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u13b-4279-40473",
   "name": "ECNL Boys Midwest",
   "ours": [
@@ -2683,8 +2714,8 @@
   "ours": [
    137781,
    137523,
-   137620,
    119435,
+   137620,
    137548,
    137121,
    137470,
@@ -2715,6 +2746,37 @@
    137614,
    137620,
    137548
+  ]
+ },
+ {
+  "conf": "u13b-4339-40737",
+  "name": "ECNL RL Boys Twin Cities",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 137620,
+    "team": "DASC",
+    "ours": [
+     12,
+     25
+    ],
+    "ecnl": [
+     11,
+     24
+    ]
+   },
+   {
+    "id": 75588,
+    "team": "Keliix-Intra SC",
+    "ours": [
+     9,
+     9
+    ],
+    "ecnl": [
+     8,
+     8
+    ]
+   }
   ]
  },
  {
@@ -5611,6 +5673,25 @@
   ]
  },
  {
+  "conf": "u15b-4281-40499",
+  "name": "ECNL Boys New England",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 117479,
+    "team": "East Coast Surf SC",
+    "ours": [
+     2,
+     0
+    ],
+    "ecnl": [
+     1,
+     0
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u15b-4281-40493",
   "name": "ECNL Boys New England",
   "ours": [
@@ -5628,6 +5709,49 @@
    95339,
    96816,
    82169
+  ]
+ },
+ {
+  "conf": "u15b-4281-40493",
+  "name": "ECNL Boys New England",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 116954,
+    "team": "Scorpions SC",
+    "ours": [
+     2,
+     6
+    ],
+    "ecnl": [
+     1,
+     3
+    ]
+   },
+   {
+    "id": 95339,
+    "team": "SUSA FC ACADEMY",
+    "ours": [
+     2,
+     3
+    ],
+    "ecnl": [
+     1,
+     0
+    ]
+   },
+   {
+    "id": 96816,
+    "team": "Connecticut FC United",
+    "ours": [
+     2,
+     0
+    ],
+    "ecnl": [
+     1,
+     0
+    ]
+   }
   ]
  },
  {
@@ -5874,8 +5998,8 @@
    130404,
    130474,
    94414,
-   94415,
    87825,
+   94415,
    81007
   ],
   "ecnl": [
@@ -5891,15 +6015,46 @@
   ]
  },
  {
+  "conf": "u15b-4324-41508",
+  "name": "ECNL RL Boys GLA",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 130404,
+    "team": "Pacesetter Soccer Club",
+    "ours": [
+     3,
+     6
+    ],
+    "ecnl": [
+     2,
+     3
+    ]
+   },
+   {
+    "id": 94415,
+    "team": "Nationals SC Capital Area Grey",
+    "ours": [
+     2,
+     0
+    ],
+    "ecnl": [
+     1,
+     0
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u15b-4324-41513",
   "name": "ECNL RL Boys GLA",
   "ours": [
    130708,
    81320,
    94776,
+   81152,
    94544,
    94630,
-   81152,
    130379,
    81502,
    131153,
@@ -5916,6 +6071,61 @@
    131153,
    71186,
    130379
+  ]
+ },
+ {
+  "conf": "u15b-4324-41513",
+  "name": "ECNL RL Boys GLA",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 130708,
+    "team": "Lexington Sporting Club",
+    "ours": [
+     5,
+     15
+    ],
+    "ecnl": [
+     4,
+     12
+    ]
+   },
+   {
+    "id": 81152,
+    "team": "Louisville City Academy",
+    "ours": [
+     4,
+     7
+    ],
+    "ecnl": [
+     3,
+     4
+    ]
+   },
+   {
+    "id": 130379,
+    "team": "Blast FC Academy",
+    "ours": [
+     2,
+     1
+    ],
+    "ecnl": [
+     1,
+     1
+    ]
+   },
+   {
+    "id": 131153,
+    "team": "Elite FC",
+    "ours": [
+     2,
+     0
+    ],
+    "ecnl": [
+     1,
+     0
+    ]
+   }
   ]
  },
  {
@@ -7048,6 +7258,37 @@
   ]
  },
  {
+  "conf": "u16b-4281-40500",
+  "name": "ECNL Boys New England",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 135303,
+    "team": "Oakwood Soccer Club",
+    "ours": [
+     2,
+     6
+    ],
+    "ecnl": [
+     1,
+     3
+    ]
+   },
+   {
+    "id": 114493,
+    "team": "SUSA FC",
+    "ours": [
+     2,
+     1
+    ],
+    "ecnl": [
+     1,
+     1
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u16b-4281-40494",
   "name": "ECNL Boys New England",
   "ours": [
@@ -7351,6 +7592,37 @@
    81006,
    133889,
    82928
+  ]
+ },
+ {
+  "conf": "u16b-4324-41514",
+  "name": "ECNL RL Boys GLA",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 130709,
+    "team": "Lexington Sporting Club",
+    "ours": [
+     5,
+     15
+    ],
+    "ecnl": [
+     4,
+     12
+    ]
+   },
+   {
+    "id": 130378,
+    "team": "Blast FC Academy",
+    "ours": [
+     2,
+     0
+    ],
+    "ecnl": [
+     1,
+     0
+    ]
+   }
   ]
  },
  {
@@ -8914,20 +9186,20 @@
   "conf": "u17b-4342-40687",
   "name": "ECNL RL Boys North Atlantic",
   "ours": [
-   114922,
+   134981,
    131788,
    133148,
    134206,
    134282,
    134950,
-   134981,
    135492,
    48189,
    55383,
    69509,
    69763,
    80786,
-   81407
+   81407,
+   114922
   ],
   "ecnl": [
    80786,
@@ -8944,6 +9216,37 @@
    114922,
    133148,
    69509
+  ]
+ },
+ {
+  "conf": "u17b-4342-40687",
+  "name": "ECNL RL Boys North Atlantic",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 134981,
+    "team": "Philadelphia Ukrainian Nationals",
+    "ours": [
+     1,
+     3
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   },
+   {
+    "id": 114922,
+    "team": "SJEB FC",
+    "ours": [
+     1,
+     0
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   }
   ]
  },
  {
@@ -10181,31 +10484,32 @@
  {
   "conf": "u19b-4340-41819",
   "name": "ECNL RL Boys New England",
-  "ours": [
-   57891,
-   82537,
-   116998,
-   135056,
-   57801
-  ],
-  "ecnl": [
-   82537,
-   57891,
-   116998,
-   135056,
-   57801
+  "kind": "points",
+  "teams": [
+   {
+    "id": 82537,
+    "team": "East Coast Surf SC",
+    "ours": [
+     2,
+     4
+    ],
+    "ecnl": [
+     1,
+     1
+    ]
+   }
   ]
  },
  {
   "conf": "u19b-4340-41815",
   "name": "ECNL RL Boys New England",
   "ours": [
-   133858,
    134888,
    57868,
    57881,
    94757,
-   96823
+   96823,
+   133858
   ],
   "ecnl": [
    96823,
@@ -10214,6 +10518,25 @@
    133858,
    57881,
    134888
+  ]
+ },
+ {
+  "conf": "u19b-4340-41815",
+  "name": "ECNL RL Boys New England",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 133858,
+    "team": "SUSA FC ACADEMY",
+    "ours": [
+     1,
+     0
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   }
   ]
  },
  {
@@ -16569,10 +16892,10 @@
   "conf": "u15g-4404-41517",
   "name": "ECNL Girls North Atlantic League Cup",
   "ours": [
-   131593,
    135173,
-   48170,
    135485,
+   131593,
+   48170,
    128281
   ],
   "ecnl": [
@@ -16581,6 +16904,37 @@
    135485,
    128281,
    48170
+  ]
+ },
+ {
+  "conf": "u15g-4404-41517",
+  "name": "ECNL Girls North Atlantic League Cup",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 131593,
+    "team": "HEX FC Bucks",
+    "ours": [
+     2,
+     3
+    ],
+    "ecnl": [
+     1,
+     3
+    ]
+   },
+   {
+    "id": 135485,
+    "team": "Penn Fusion Soccer Academy",
+    "ours": [
+     2,
+     3
+    ],
+    "ecnl": [
+     1,
+     0
+    ]
+   }
   ]
  },
  {
@@ -18028,6 +18382,37 @@
   ]
  },
  {
+  "conf": "u16g-4314-41412",
+  "name": "ECNL RL Girls Southeast",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 131880,
+    "team": "Charlotte SA Gold",
+    "ours": [
+     14,
+     32
+    ],
+    "ecnl": [
+     13,
+     29
+    ]
+   },
+   {
+    "id": 79896,
+    "team": "Atlanta Fire United",
+    "ours": [
+     16,
+     18
+    ],
+    "ecnl": [
+     15,
+     18
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u16g-4317-41391",
   "name": "ECNL RL Girls Texas",
   "ours": [
@@ -19410,9 +19795,9 @@
    66868,
    76104,
    134024,
+   40103,
    82383,
-   99615,
-   40103
+   99615
   ],
   "ecnl": [
    136457,
@@ -19423,6 +19808,37 @@
    99615,
    40103,
    76104
+  ]
+ },
+ {
+  "conf": "u17g-4310-41922",
+  "name": "ECNL RL Girls Northeast",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 134024,
+    "team": "PDA SCP",
+    "ours": [
+     3,
+     4
+    ],
+    "ecnl": [
+     2,
+     3
+    ]
+   },
+   {
+    "id": 40103,
+    "team": "Manhattan SC",
+    "ours": [
+     2,
+     1
+    ],
+    "ecnl": [
+     1,
+     0
+    ]
+   }
   ]
  },
  {
@@ -19898,6 +20314,37 @@
   ]
  },
  {
+  "conf": "u17g-4405-41926",
+  "name": "ECNL RL Girls North Atlantic League Cup",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 128286,
+    "team": "PDA White",
+    "ours": [
+     2,
+     6
+    ],
+    "ecnl": [
+     1,
+     3
+    ]
+   },
+   {
+    "id": 135187,
+    "team": "Bethesda SC",
+    "ours": [
+     2,
+     0
+    ],
+    "ecnl": [
+     1,
+     0
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u17g-4405-41309",
   "name": "ECNL RL Girls North Atlantic League Cup",
   "ours": [
@@ -20330,8 +20777,8 @@
    127909,
    136040,
    134307,
-   33175,
    134415,
+   33175,
    134859,
    46765,
    114377,
@@ -20359,6 +20806,37 @@
    136040,
    33175,
    134120
+  ]
+ },
+ {
+  "conf": "u19g-4264-40562",
+  "name": "ECNL Girls Midwest",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 134415,
+    "team": "MN Thunder Academy",
+    "ours": [
+     8,
+     15
+    ],
+    "ecnl": [
+     7,
+     12
+    ]
+   },
+   {
+    "id": 134867,
+    "team": "St. Louis Scott Gallagher Green",
+    "ours": [
+     15,
+     9
+    ],
+    "ecnl": [
+     14,
+     9
+    ]
+   }
   ]
  },
  {
@@ -21014,13 +21492,13 @@
   "conf": "u19g-4310-41923",
   "name": "ECNL RL Girls Northeast",
   "ours": [
+   82382,
    62014,
    68037,
-   82382,
    134026,
    136458,
-   99616,
-   76105
+   76105,
+   99616
   ],
   "ecnl": [
    62014,
@@ -21030,6 +21508,37 @@
    76105,
    134026,
    136458
+  ]
+ },
+ {
+  "conf": "u19g-4310-41923",
+  "name": "ECNL RL Girls Northeast",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 82382,
+    "team": "SUSA FC Northeast",
+    "ours": [
+     2,
+     6
+    ],
+    "ecnl": [
+     1,
+     3
+    ]
+   },
+   {
+    "id": 99616,
+    "team": "Eastern FC",
+    "ours": [
+     2,
+     0
+    ],
+    "ecnl": [
+     1,
+     0
+    ]
+   }
   ]
  },
  {
@@ -21268,6 +21777,37 @@
    131878,
    57570,
    57582
+  ]
+ },
+ {
+  "conf": "u19g-4314-41414",
+  "name": "ECNL RL Girls Southeast",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 57556,
+    "team": "Atlanta Fire United",
+    "ours": [
+     16,
+     32
+    ],
+    "ecnl": [
+     15,
+     29
+    ]
+   },
+   {
+    "id": 131878,
+    "team": "Charlotte SA Gold",
+    "ours": [
+     14,
+     2
+    ],
+    "ecnl": [
+     13,
+     2
+    ]
+   }
   ]
  },
  {
