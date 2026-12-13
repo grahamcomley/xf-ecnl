@@ -13023,6 +13023,18 @@
   "kind": "points",
   "teams": [
    {
+    "id": 132393,
+    "team": "Sporting Iowa Central",
+    "ours": [
+     11,
+     27
+    ],
+    "ecnl": [
+     10,
+     24
+    ]
+   },
+   {
     "id": 57760,
     "team": "OK Energy FC",
     "ours": [
@@ -13053,10 +13065,10 @@
   "name": "ECNL Boys Heartland",
   "ours": [
    114370,
-   136348,
    136400,
    67849,
    81346,
+   136348,
    116973
   ],
   "ecnl": [
@@ -13073,6 +13085,18 @@
   "name": "ECNL Boys Heartland",
   "kind": "points",
   "teams": [
+   {
+    "id": 136348,
+    "team": "Union KC Soccer Club",
+    "ours": [
+     1,
+     0
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   },
    {
     "id": 116973,
     "team": "St. Louis Stars SC",
