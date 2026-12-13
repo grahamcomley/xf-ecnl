@@ -17158,6 +17158,15 @@
   ]
  },
  {
+  "conf": "u13g-4304-40785",
+  "name": "ECNL RL Girls Heartland",
+  "kind": "adjusted",
+  "teams": {
+   "134830": 3,
+   "134828": -3
+  }
+ },
+ {
   "conf": "u13g-4306-40803",
   "name": "ECNL RL Girls Mountain",
   "ours": [
@@ -22084,7 +22093,7 @@
     "team": "Richmond United Red",
     "ours": [
      10,
-     22
+     19
     ],
     "ecnl": [
      9,
@@ -22139,7 +22148,7 @@
     "team": "Richmond United Blue",
     "ours": [
      8,
-     18
+     21
     ],
     "ecnl": [
      7,
@@ -26885,6 +26894,18 @@
      11,
      7
     ]
+   },
+   {
+    "id": 69151,
+    "team": "West Side Alliance Tulsa",
+    "ours": [
+     16,
+     9
+    ],
+    "ecnl": [
+     15,
+     9
+    ]
    }
   ]
  },
@@ -26910,6 +26931,25 @@
    52182,
    114858,
    135550
+  ]
+ },
+ {
+  "conf": "u17g-4299-40765",
+  "name": "ECNL RL Girls Frontier",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 135468,
+    "team": "Sporting Springfield",
+    "ours": [
+     13,
+     18
+    ],
+    "ecnl": [
+     12,
+     15
+    ]
+   }
   ]
  },
  {
@@ -27690,13 +27730,13 @@
   "name": "ECNL RL Girls Northwest",
   "ours": [
    81733,
-   130032,
    82288,
+   130032,
    57928,
    81687,
+   81531,
    101019,
    134986,
-   81531,
    110532,
    131863,
    135842
@@ -27713,6 +27753,37 @@
    134986,
    101019,
    81531
+  ]
+ },
+ {
+  "conf": "u17g-4311-41487",
+  "name": "ECNL RL Girls Northwest",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 130032,
+    "team": "Oregon Surf",
+    "ours": [
+     2,
+     4
+    ],
+    "ecnl": [
+     1,
+     3
+    ]
+   },
+   {
+    "id": 81531,
+    "team": "WA Premier",
+    "ours": [
+     1,
+     1
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   }
   ]
  },
  {
@@ -29385,14 +29456,14 @@
   "name": "ECNL Girls Northwest",
   "ours": [
    58149,
-   46755,
-   129742,
    130026,
+   46755,
    134116,
    39162,
    59556,
    60436,
    59855,
+   129742,
    54576
   ],
   "ecnl": [
@@ -29406,6 +29477,61 @@
    129742,
    39162,
    60436
+  ]
+ },
+ {
+  "conf": "u19g-4268-40586",
+  "name": "ECNL Girls Northwest",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 134116,
+    "team": "La Roca FC",
+    "ours": [
+     1,
+     1
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   },
+   {
+    "id": 130026,
+    "team": "Oregon Surf",
+    "ours": [
+     1,
+     3
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   },
+   {
+    "id": 129742,
+    "team": "Portland Thorns",
+    "ours": [
+     1,
+     0
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   },
+   {
+    "id": 39162,
+    "team": "Seattle United",
+    "ours": [
+     1,
+     1
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   }
   ]
  },
  {
@@ -30735,11 +30861,11 @@
    134870,
    134984,
    68097,
-   81534,
    81734,
    94533,
    135840,
    133508,
+   81534,
    73022
   ],
   "ecnl": [
@@ -30754,6 +30880,37 @@
    81734,
    134870,
    81534
+  ]
+ },
+ {
+  "conf": "u19g-4311-41488",
+  "name": "ECNL RL Girls Northwest",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 130027,
+    "team": "Oregon Surf",
+    "ours": [
+     2,
+     6
+    ],
+    "ecnl": [
+     1,
+     3
+    ]
+   },
+   {
+    "id": 81534,
+    "team": "WA Premier",
+    "ours": [
+     1,
+     0
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   }
   ]
  },
  {
@@ -31281,6 +31438,18 @@
     ]
    },
    {
+    "id": 134776,
+    "team": "Virginia United",
+    "ours": [
+     10,
+     22
+    ],
+    "ecnl": [
+     9,
+     22
+    ]
+   },
+   {
     "id": 36859,
     "team": "Vienna Youth Soccer",
     "ours": [
@@ -31333,6 +31502,18 @@
   "name": "ECNL RL Girls Virginia",
   "kind": "points",
   "teams": [
+   {
+    "id": 133831,
+    "team": "Richmond United Blue",
+    "ours": [
+     7,
+     18
+    ],
+    "ecnl": [
+     6,
+     15
+    ]
+   },
    {
     "id": 135119,
     "team": "BRYC Academy",
@@ -31393,11 +31574,11 @@
   "conf": "u19g-4404-41520",
   "name": "ECNL Girls North Atlantic League Cup",
   "ours": [
-   131600,
-   135177,
    135497,
+   131600,
    46942,
-   128287
+   128287,
+   135177
   ],
   "ecnl": [
    135177,
@@ -31412,6 +31593,18 @@
   "name": "ECNL Girls North Atlantic League Cup",
   "kind": "points",
   "teams": [
+   {
+    "id": 135177,
+    "team": "Bethesda SC",
+    "ours": [
+     1,
+     0
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   },
    {
     "id": 131600,
     "team": "HEX FC Bucks",
@@ -31430,6 +31623,18 @@
     "ours": [
      1,
      0
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   },
+   {
+    "id": 135497,
+    "team": "Penn Fusion Soccer Academy",
+    "ours": [
+     1,
+     3
     ],
     "ecnl": [
      0,
