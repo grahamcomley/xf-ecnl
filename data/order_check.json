@@ -17927,6 +17927,18 @@
   "kind": "points",
   "teams": [
    {
+    "id": 137619,
+    "team": "DASC",
+    "ours": [
+     11,
+     25
+    ],
+    "ecnl": [
+     10,
+     24
+    ]
+   },
+   {
     "id": 137475,
     "team": "North Surf",
     "ours": [
@@ -17948,6 +17960,18 @@
     "ecnl": [
      7,
      7
+    ]
+   },
+   {
+    "id": 137593,
+    "team": "MapleBrook SC",
+    "ours": [
+     8,
+     7
+    ],
+    "ecnl": [
+     7,
+     6
     ]
    },
    {
