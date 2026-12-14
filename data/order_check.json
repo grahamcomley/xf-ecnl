@@ -18688,6 +18688,37 @@
   ]
  },
  {
+  "conf": "u15g-4270-40595",
+  "name": "ECNL Girls Southeast",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 89731,
+    "team": "Concorde Fire Platinum",
+    "ours": [
+     15,
+     33
+    ],
+    "ecnl": [
+     14,
+     32
+    ]
+   },
+   {
+    "id": 131499,
+    "team": "GSA",
+    "ours": [
+     15,
+     19
+    ],
+    "ecnl": [
+     14,
+     18
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u15g-4271-40601",
   "name": "ECNL Girls Southwest",
   "ours": [
