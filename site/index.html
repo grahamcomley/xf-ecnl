@@ -12,7 +12,7 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Sideline">
 <title>Sideline Standings</title>
-<meta name="app-version" content="v1.94">
+<meta name="app-version" content="v1.95">
 <meta name="apple-itunes-app" content="app-id=6833709358">
 <style>
 /* Dark theme. Every text/background pair below is checked for WCAG AA contrast (tests/contrast.py). */
@@ -345,12 +345,13 @@ body.tpopen header{z-index:40}
 #teamwrap .thsub{font-size:11px;margin-top:0}
 #teamwrap .thr{gap:0}#teamwrap .thr .ibtn{border:0;background:none;width:40px;height:40px}#teamwrap .thr .ibtn.starred{color:#fde047}
 #scroller>main{padding-top:10px}
+.ttl .ttn{display:none!important}.topline .ttl{order:3;margin:0!important;padding:4px 6px!important;border-left:0!important;flex:none}.topline .ttc{display:flex}.topline .ttc .ic{width:24px;height:24px}#seasonbtn{order:1;margin-left:auto}#belltop{order:2}#settop{order:4}.seasonbtn{background:none;border:1px solid var(--line2);border-radius:8px;color:var(--mut);font:inherit;font-size:12px;font-weight:600;padding:3px 8px;cursor:pointer;-webkit-tap-highlight-color:transparent}.seasonbtn[aria-expanded="true"]{color:var(--ink);border-color:var(--mut)}.topline .ttc .ic{color:var(--ink)!important;transform:none!important}.topline .ttc{background:none!important;color:var(--ink)!important;width:auto!important;height:auto!important}.smenu{position:fixed;right:10px;min-width:210px;background:var(--card);border:1px solid var(--line2);border-radius:12px;box-shadow:0 12px 30px rgba(0,0,0,.5);padding:6px;z-index:100}.smenu[hidden]{display:none}.smenu button{display:flex;width:100%;justify-content:space-between;align-items:center;background:none;border:0;color:var(--ink);font:inherit;font-size:15px;font-weight:700;padding:10px;border-radius:8px;cursor:pointer}.smenu button.on{background:var(--card2)}#teamhead{padding-top:6px;padding-bottom:6px}.smenu .smn{font-size:12px;color:var(--mut);padding:4px 10px 8px}
 </style>
 </head>
 <body>
 <header>
-  <div class="topline"><span class="logo" aria-hidden="true"><i></i><i></i><i></i></span><span class="appname"><span>Sideline</span> <span>Standings</span></span><button class="ttl" id="ttl" aria-expanded="false" aria-haspopup="true" hidden><span class="ttn"></span><span class="ttc" aria-hidden="true"><svg class="ic chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span></button><span class="subline"><span class="checked" id="checked"></span><span id="ver"></span></span>
-    <button class="ibtn plain bellbtn" id="belltop" aria-label="Recent alerts" hidden><span id="bellcount" class="bellcount" hidden></span></button><button class="ibtn plain" id="settop" aria-label="Settings"></button></div>
+  <div class="topline"><span class="logo" aria-hidden="true"><i></i><i></i><i></i></span><span class="appname"><span>Sideline</span> <span>Standings</span></span><button class="ttl" id="ttl" aria-expanded="false" aria-haspopup="true" hidden><span class="ttn"></span><span class="ttc" aria-hidden="true"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></span></button><span class="subline"><span class="checked" id="checked"></span><span id="ver"></span></span>
+    <button class="seasonbtn" id="seasonbtn" aria-haspopup="true" aria-expanded="false"></button><button class="ibtn plain bellbtn" id="belltop" aria-label="Recent alerts" hidden><span id="bellcount" class="bellcount" hidden></span></button><button class="ibtn plain" id="settop" aria-label="Settings"></button></div>
 </header>
 <script>try{var _t=localStorage.getItem("ttlText"),_l=localStorage.getItem("lastTeam"),_m=/(?:^#|&)t=([^,&]+)/.exec(location.hash);if(_t&&_l&&(!_m||_m[1]===_l)){var _b=document.getElementById("ttl");_b.querySelector(".ttn").textContent=_t;_b.hidden=false;document.querySelector(".topline").classList.add("hasteam")}}catch(e){}</script>
 <div id="teamwrap"><div id="teamhead"></div><div id="ddmenu" class="ddmenu" hidden></div><div id="tpanel" hidden><div class="tpdim" id="tpdim"></div><div class="tpcard" id="tpbody"></div></div></div>
@@ -1638,6 +1639,19 @@ function setTitle(k) {   // top-bar team name: set once per team, cleared only o
   store.set("ttlText", txt);
 }
 $("#ttl").onclick = () => teamSheet(true);
+// Season picker (v1.95): one menu for every tab. Only the current season until past ECNL seasons are loaded.
+function seasonMenu() {
+  const m = document.createElement("div"); m.id = "seasonmenu"; m.className = "smenu"; m.hidden = true; document.body.appendChild(m);
+  const b = $("#seasonbtn"), cur = seasonLabel();
+  b.textContent = cur + " \u25BE"; b.setAttribute("aria-label", "Season " + cur);
+  b.onclick = e => { e.stopPropagation(); const open = m.hidden;
+    m.innerHTML = `<button class="on" data-season="${cur}">${cur}<span class="mut" style="font-size:12px;font-weight:600">Current</span></button><div class="smn">Past seasons are coming soon.</div>`;
+    m.style.top = (b.getBoundingClientRect().bottom + 6) + "px"; m.hidden = !open; b.setAttribute("aria-expanded", String(open)); if (open) appLog("season", "menu"); };
+  m.onclick = e => { const o = e.target.closest("[data-season]"); if (!o) return; m.hidden = true; b.setAttribute("aria-expanded", "false"); };
+  document.addEventListener("click", e => { if (!m.hidden && !e.target.closest("#seasonmenu, #seasonbtn")) { m.hidden = true; b.setAttribute("aria-expanded", "false"); } });
+}
+seasonMenu();
+
 function route() {
   let h = location.hash.slice(1);
   if (INDEX.legacy && INDEX.legacy[h]) { h = "t=" + INDEX.legacy[h]; history.replaceState(null, "", "#" + h); }
@@ -2478,7 +2492,7 @@ function renderTeam(D, fid, key) {
 
 <div class="pane" data-tab="team">
   ${alertCard()}
-  ${sec("us", chipMe, `Where we stand<span class="h2lg">${esc(D.conf_name)}</span>`, "", `
+  ${sec("us", chipMe, `${esc(D.conf_name)}`, "", `
     <div class="focus">
       <div class="stat"><div class="v">${ord(fPos)}</div><div class="k">Place now · likely ${placeTxt(rangeOf(base, fid))}</div></div>
       <div class="stat"><div class="v">${pctK(atOrAbove(base, fid, 0), fid, 1)}</div><div class="k">Chance to finish 1st</div></div>
@@ -2491,7 +2505,7 @@ function renderTeam(D, fid, key) {
     </table></div><div class="mut" style="margin-top:6px">${spots ? `Dashed line: ${esc(D.playoff_label)}. ` : ""}GF / GA = goals for / against in league games. 1st% = chance of finishing 1st.${spots ? ` PO% = chance of top ${spots}.` : ""} Max = most points still possible.</div>`, "s1", "fixed")}
 </div><div class="pane" data-tab="games">
   ${alertCard()}
-  <div class="pviews${nFav >= 2 ? " pv3" : ""}" id="gviews"><button data-gv="mine" class="${gview === "mine" ? "on" : ""}">${me} ${ageOf(teamByKey(key))}</button><button data-gv="all" class="${gview === "all" ? "on" : ""}">${esc(regionName)} ${ageOf(teamByKey(key))}</button>${nFav >= 2 ? `<button data-gv="every" class="${gview === "every" ? "on" : ""}">All my teams</button>` : ""}</div>
+  <div class="pviews${nFav >= 2 ? " pv3" : ""}" id="gviews"><button data-gv="mine" class="${gview === "mine" ? "on" : ""}">${me}</button><button data-gv="all" class="${gview === "all" ? "on" : ""}">${esc(regionName)}</button>${nFav >= 2 ? `<button data-gv="every" class="${gview === "every" ? "on" : ""}">All my teams</button>` : ""}</div>
   <div class="gv" data-gv="all" ${gview === "all" ? "" : "hidden"}>
   ${sec("div", "League", `${wkend ? "This weekend" : "Last weekend & coming up"}<span class="h2lg">${esc(D.conf_name)}</span>`, `${fmtDate(wStart)} – ${fmtDate(wEnd)}`, sec4 || "<div class='mut'>No league games in this window.</div>", "s4")}
   ${sec("div", "League", "Coming up", "", `<div class="lazy">${restHtml || "<div class='mut'>No more games scheduled.</div>"}</div>`, "s4b2", false)}
@@ -2551,7 +2565,7 @@ function renderTeam(D, fid, key) {
     fade(); ts.onscroll = () => { fade(); store.set("stripX", String(Math.round(ts.scrollLeft))); };
     // another team: switch (keeps your tab) · the team you're on: its team sheet
     ts.onclick = e => { const b = e.target.closest("button[data-k]"); if (!b) return;
-      if (document.body.classList.contains("allmine")) setGv("mine");   // All my teams → just this team
+      if (document.body.classList.contains("allmine") || store.get("gview") === "every") setGv("mine");   // a team pill always means just that team
       if (b.dataset.k === key) return; KEEP_TAB = true; location.hash = "t=" + b.dataset.k; };
     $("#tsearch").onclick = () => $("#finder").classList.contains("open") ? closeFinder() : openFinder();
     const follow = () => { toggleFav(key); const on = (favs() || []).includes(key); drawHead(); toast(on ? `Following ${focus.short}. It's saved to your teams.` : `Stopped following ${focus.short}`);
