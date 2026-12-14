@@ -12,7 +12,7 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Sideline">
 <title>Sideline Standings</title>
-<meta name="app-version" content="v1.93">
+<meta name="app-version" content="v1.94">
 <meta name="apple-itunes-app" content="app-id=6833709358">
 <style>
 /* Dark theme. Every text/background pair below is checked for WCAG AA contrast (tests/contrast.py). */
@@ -40,7 +40,7 @@ a{color:var(--link)}
 header{flex:none;background:#07090c;border-bottom:1px solid var(--line);padding:calc(10px + env(safe-area-inset-top,0px)) calc(12px + env(safe-area-inset-right,0px)) 8px calc(12px + env(safe-area-inset-left,0px));position:relative;z-index:20}
 .brand{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:8px}.brand h1{margin:0;font-size:16px;font-weight:700}.brand h1 b{color:var(--accent)}
 .maxc{color:var(--mut);font-size:12px;background:var(--chance)}
-table.stand td.chance{color:var(--mut)}table.grid.stand{border-collapse:separate;border-spacing:0}.hscroll table.grid.stand td{font-size:13px}.hscroll table.grid.stand td.maxc{font-size:13px}.hscroll table.grid.stand td:first-child,.hscroll table.grid.stand th:first-child{width:16px;min-width:16px;max-width:16px}.hscroll table.stand th{white-space:nowrap}table.stand .tn{display:block;max-width:25vw;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+table.stand td.chance{color:var(--mut)}table.grid.stand{border-collapse:separate;border-spacing:0}.hscroll table.grid.stand td{font-size:12px}.hscroll table.grid.stand td.maxc{font-size:12px}.hscroll table.grid.stand td:first-child,.hscroll table.grid.stand th:first-child{width:16px;min-width:16px;max-width:16px}.hscroll table.stand th{white-space:nowrap}table.stand .tn{display:block;max-width:30vw;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .hscroll{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:0 -8px}.hscroll table.stand td:nth-child(-n+2),.hscroll table.stand th:nth-child(-n+2){position:sticky;z-index:1;background:var(--card)}.hscroll table.stand td:first-child,.hscroll table.stand th:first-child{left:0}.hscroll table.stand td:nth-child(2),.hscroll table.stand th:nth-child(2){left:16px}.hscroll table.stand tr:nth-child(even) td:nth-child(-n+2){background:#12161c}table.stand td.t{white-space:nowrap}table.stand th,table.stand td{padding-left:2px;padding-right:2px}table.grid tr:nth-child(even) td.maxc{background:var(--chance2)}table.grid tr.me td.maxc{background:var(--me)}
 .sec-ev{border-left:5px solid #d4a017}.chip-ev{background:#3a2a07;color:#fcd34d}
 details.evrow{border:1px solid var(--line);border-radius:10px;margin-bottom:10px;background:var(--card)}
@@ -2485,10 +2485,10 @@ function renderTeam(D, fid, key) {
       ${spots ? `<div class="stat"><div class="v">${pctK(atOrAbove(base, fid, spots - 1), fid, spots)}</div><div class="k">Chance of top ${spots}</div></div>` : ""}
     </div>
     <div class="upd">${icon("refresh")}<span>Updating with the latest scores</span></div>
-    <div class="hscroll"><table class="grid stand"><tr><th>#</th><th class="t">Team</th><th>GP</th><th>W-D-L</th><th>PTS</th><th>GF</th><th>GA</th><th>PPG</th><th class="chance">1st%</th>${spots ? `<th class="chance">Top ${spots}%</th>` : ""}<th class="maxc" title="Most points still possible">Max</th></tr>
+    <div class="hscroll"><table class="grid stand"><tr><th>#</th><th class="t">Team</th><th>GP</th><th>W-D-L</th><th>PTS</th><th>GF</th><th>GA</th><th>PPG</th><th class="chance">1st%</th>${spots ? `<th class="chance" title="Chance of making the top ${spots}">PO%</th>` : ""}<th class="maxc" title="Most points still possible">Max</th></tr>
     ${now.map((r, i) => `<tr class="${r.id === fid ? "me" : "tapr"} ${spots && i === spots - 1 ? "cut" : ""}"${r.id === fid ? "" : ` data-otk="${D.pool_key}-${r.id}"`}><td>${i + 1}</td><td class="t"><span class="tn">${esc(teamName(D, r.id))}</span></td><td>${r.gp}</td><td>${r.w}-${r.d}-${r.l}</td><td>${r.pts}</td><td>${r.gf}</td><td>${r.ga}</td><td>${r.ppg.toFixed(2)}</td>
       <td class="chance">${pctK(base.get(r.id).pos[0], r.id, 1).replace("%", "")}</td>${spots ? `<td class="chance">${pctK(atOrAbove(base, r.id, spots - 1), r.id, spots).replace("%", "")}</td>` : ""}<td class="maxc">${r.pts + 3 * left(r.id)}</td></tr>`).join("")}
-    </table></div><div class="mut" style="margin-top:6px">${spots ? `Dashed line: ${esc(D.playoff_label)}. ` : ""}GF / GA = goals for / against in league games. 1st% / Top ${spots || 4}% = chance. Max = most points still possible.</div>`, "s1", "fixed")}
+    </table></div><div class="mut" style="margin-top:6px">${spots ? `Dashed line: ${esc(D.playoff_label)}. ` : ""}GF / GA = goals for / against in league games. 1st% = chance of finishing 1st.${spots ? ` PO% = chance of top ${spots}.` : ""} Max = most points still possible.</div>`, "s1", "fixed")}
 </div><div class="pane" data-tab="games">
   ${alertCard()}
   <div class="pviews${nFav >= 2 ? " pv3" : ""}" id="gviews"><button data-gv="mine" class="${gview === "mine" ? "on" : ""}">${me} ${ageOf(teamByKey(key))}</button><button data-gv="all" class="${gview === "all" ? "on" : ""}">${esc(regionName)} ${ageOf(teamByKey(key))}</button>${nFav >= 2 ? `<button data-gv="every" class="${gview === "every" ? "on" : ""}">All my teams</button>` : ""}</div>
