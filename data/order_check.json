@@ -17921,6 +17921,37 @@
   ]
  },
  {
+  "conf": "u15g-4296-40751",
+  "name": "ECNL RL Girls Carolinas",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 129054,
+    "team": "South Carolina Surf",
+    "ours": [
+     11,
+     10
+    ],
+    "ecnl": [
+     10,
+     7
+    ]
+   },
+   {
+    "id": 134665,
+    "team": "Wilmington Hammerheads",
+    "ours": [
+     10,
+     0
+    ],
+    "ecnl": [
+     9,
+     0
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u15g-4297-40996",
   "name": "ECNL RL Girls Florida",
   "ours": [
