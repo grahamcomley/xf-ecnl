@@ -12,7 +12,7 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Sideline">
 <title>Sideline Standings</title>
-<meta name="app-version" content="v1.90">
+<meta name="app-version" content="v1.91">
 <meta name="apple-itunes-app" content="app-id=6833709358">
 <style>
 /* Dark theme. Every text/background pair below is checked for WCAG AA contrast (tests/contrast.py). */
@@ -385,6 +385,12 @@ body.tpopen header{z-index:40}
   <p class="mut" style="font-size:13px;margin:6px 0 0">Save your teams on every device, get alerts the moment scores post, see games and the league, and predict results. Apple, Google or email.</p>
   <button class="btn-main" id="signsheetgo">Sign in</button>
 </div></div>
+<div id="resignsheet" class="sheet" hidden><div class="sheet-card">
+  <div class="sheet-head"><b>Sign in once more</b><button class="icon-btn" id="resignclose">Not now</button></div>
+  <p style="margin:4px 0 2px">We've updated sign-in. Sign in one last time and you'll stay signed in for a year.</p>
+  <p class="mut" style="font-size:14px;margin:8px 0 0">Your teams and alerts are right where you left them.</p>
+  <button class="btn-main" id="resigngo">Sign in</button>
+</div></div>
 <div id="gate" hidden>
   <div class="gate-in">
     <span class="logo gate-logo" aria-hidden="true"><i></i><i></i><i></i></span>
@@ -685,7 +691,7 @@ const favs = () => { try { return JSON.parse(store.get("xfFavs") || "null"); } c
 const setFavs = a => { store.set("xfFavs", JSON.stringify(a)); drawPills(); if (typeof syncHash === "function") syncHash();
   if (typeof alertsSync === "function") alertsSync();
   if (ME && !SYNCING) pushFavs();
-  else if (!ME && !SYNCING && store.get("signedInOnce")) { store.set("favsDirty", "1"); if (CLERK_READY && !store.get("askedResign")) { store.set("askedResign", "1"); setTimeout(signIn, 600); } } };
+  else if (!ME && !SYNCING && store.get("signedInOnce")) { store.set("favsDirty", "1"); maybeResign(); } };
 const teamByKey = k => TEAMS.find(t => t.k === k);
 const shortLabel = t => `${t.s} · ${t.a.split(" ")[0]}${t.a.includes("Girls") ? "G" : "B"}${/RL/.test(t.l) ? " RL" : /^Pre/.test(t.l) ? " Pre" : ""}`;
 
@@ -744,6 +750,19 @@ function askSignIn(act, team) {
 }
 $("#signsheetclose").onclick = () => { $("#signsheet").hidden = true; store.set("pendAct", ""); };
 $("#signsheetgo").onclick = () => { $("#signsheet").hidden = true; signIn(); };
+// Signed out on a phone that was signed in before (Graham, Dec 14: early users were signed out by
+// Clerk's 7-day limit before the 1-year pass existed, and didn't notice). Once a day: a short sheet
+// saying why and asking them to sign in once more. While signed out, the app's red number is 0
+// (their alerts can't be shown or cleared until they sign in; they're all there afterwards).
+function maybeResign() {
+  if (ME || !knownDevice() || !CLERK_READY || (window.Clerk && window.Clerk.user) || passGet()) return;
+  if (IS_APP) { try { const a = SA(); if (a) a.setBadge({n: 0}); } catch (e) {} }
+  const d = new Date().toDateString();
+  if (store.get("resignDay") === d || !$("#resignsheet").hidden) return;
+  store.set("resignDay", d); $("#resignsheet").hidden = false; appLog("resign", "shown");
+}
+$("#resignclose").onclick = () => { $("#resignsheet").hidden = true; appLog("resign", "later"); };
+$("#resigngo").onclick = () => { $("#resignsheet").hidden = true; appLog("resign", "signin"); signIn(); };
 // After signing in: do what they tapped (kept across the sign-in page reload, for 15 minutes).
 function runPending() {
   let p = null; try { p = JSON.parse(store.get("pendAct") || "null"); } catch (e) {}
@@ -879,14 +898,14 @@ async function onAuth() {
   const cu = window.Clerk && window.Clerk.user, ps = passGet();
   if (cu && ps && ps.id !== cu.id) passSet(null);   // a different person signed in on this device
   const u = cu ? {id: cu.id, email: (cu.primaryEmailAddress && cu.primaryEmailAddress.emailAddress) || ""} : passGet() ? {id: ps.id, email: ps.email || ""} : null;
-  if (!u) { ME = null; applyGate(); return; }
+  if (!u) { ME = null; applyGate(); maybeResign(); return; }
   if (ME && ME.id === u.id) { drawPills(); if (cu && !passGet()) passFetch(); return; }
   ME = {id: u.id, email: u.email, admin: false};
   store.set("signedInOnce", "1"); applyGate();
   if (GATE_MOUNTED) { try { window.Clerk.unmountSignIn($("#gatesignin")); } catch (e) {} GATE_MOUNTED = false; }
   try {
     const r = await api("GET", "/api/me");
-    if (r.signedIn === false) { passEnded(); ME = null; applyGate(); drawPills(); return; }
+    if (r.signedIn === false) { passEnded(); ME = null; applyGate(); drawPills(); maybeResign(); return; }
     ME.admin = !!r.admin; drawPills();
     if (cu && !passGet()) passFetch();
     const local = favs() || [], first = !r.exists || !store.get("merged:" + u.id), dirty = !!store.get("favsDirty");
