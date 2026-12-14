@@ -12,7 +12,7 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Sideline">
 <title>Sideline Standings</title>
-<meta name="app-version" content="v1.91">
+<meta name="app-version" content="v1.92">
 <meta name="apple-itunes-app" content="app-id=6833709358">
 <style>
 /* Dark theme. Every text/background pair below is checked for WCAG AA contrast (tests/contrast.py). */
@@ -39,7 +39,9 @@ button:active,summary:active,.f-row:active,.pill-btn:active{transform:scale(.96)
 a{color:var(--link)}
 header{flex:none;background:#07090c;border-bottom:1px solid var(--line);padding:calc(10px + env(safe-area-inset-top,0px)) calc(12px + env(safe-area-inset-right,0px)) 8px calc(12px + env(safe-area-inset-left,0px));position:relative;z-index:20}
 .brand{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:8px}.brand h1{margin:0;font-size:16px;font-weight:700}.brand h1 b{color:var(--accent)}
-.maxc{color:var(--mut);font-size:12px;background:var(--chance)}table.grid tr:nth-child(even) td.maxc{background:var(--chance2)}table.grid tr.me td.maxc{background:var(--me)}
+.maxc{color:var(--mut);font-size:12px;background:var(--chance)}
+table.stand td.chance{color:var(--mut);font-size:12px}
+.hscroll{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:0 -8px}.hscroll table.stand td:nth-child(-n+2),.hscroll table.stand th:nth-child(-n+2){position:sticky;z-index:1;background:var(--card)}.hscroll table.stand td:first-child,.hscroll table.stand th:first-child{left:0}.hscroll table.stand td:nth-child(2),.hscroll table.stand th:nth-child(2){left:18px}.hscroll table.stand tr:nth-child(even) td:nth-child(-n+2){background:#12161c}table.stand td.t{white-space:nowrap}table.stand th,table.stand td{padding-left:2px;padding-right:2px}table.grid tr:nth-child(even) td.maxc{background:var(--chance2)}table.grid tr.me td.maxc{background:var(--me)}
 .sec-ev{border-left:5px solid #d4a017}.chip-ev{background:#3a2a07;color:#fcd34d}
 details.evrow{border:1px solid var(--line);border-radius:10px;margin-bottom:10px;background:var(--card)}
 details.evrow>summary{list-style:none;cursor:pointer;padding:10px;position:relative}details.evrow>summary::-webkit-details-marker{display:none}
@@ -326,7 +328,8 @@ header{padding:calc(6px + env(safe-area-inset-top,0px)) calc(10px + env(safe-are
 .subline{flex:none;white-space:nowrap}
 .logo{width:22px;height:22px;border-radius:6px;gap:2px;padding:0 5px}.logo i{height:2px}
 .ttl{flex:0 1 auto;min-width:0;display:flex;align-items:center;gap:8px;background:none;border:0;color:var(--ink);font:inherit;font-size:17px;font-weight:800;padding:4px 0;cursor:pointer;text-align:left;-webkit-tap-highlight-color:transparent}
-.ttl .ttn{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+.ttl .ttn{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0;line-height:1.15}
+.ttl .tts{display:block;font-size:12px;font-weight:600;color:var(--mut);margin-top:1px;overflow:hidden;text-overflow:ellipsis}.tpill .tpb{opacity:.7;font-weight:500}
 .ttc{flex:none;width:26px;height:26px;border-radius:50%;background:var(--ink);display:grid;place-items:center}.ttc .ic{width:16px;height:16px;color:#0b0d12;margin:0;transition:transform .15s}
 .ttl[aria-expanded="true"] .ttc .ic{transform:rotate(180deg)}
 .topline.hasteam .appname{flex:none;margin-left:0;display:flex;flex-direction:column;align-items:flex-start;font-size:10px;line-height:1.15;font-weight:900;letter-spacing:.08em;text-transform:uppercase;color:#fff}.topline.hasteam .appname span:last-child{color:var(--red)}
@@ -1620,12 +1623,17 @@ loadClerk(); applyGate(); loadGate();
 
 $("#tabbar").innerHTML = TABS.map(([k, ic, lb]) => `<button data-tab="${k}">${icon(ic)}<span>${lb}</span><i class="tlock">${icon("lock")}</i>${k === "events" ? '<i class="evdot" hidden></i>' : ""}</button>`).join("");
 $("#tabbar").onclick = e => { const b = e.target.closest("button"); if (b) showTab(b.dataset.tab); };
+// Birth years from the age label ("U16 Boys (2010/11)" -> "2010/11"); short form "10/11" for pills.
+const birthYears = t => { const m = /\((\d{4}(?:\/\d{2,4})?)\)/.exec((t && t.a) || ""); return m ? m[1] : ""; };
+const birthShort = t => { const b = birthYears(t); return b ? b.replace(/^\d{2}(\d{2})\/(\d{2})?(\d{2})$/, "$1/$3").replace(/^\d{2}(\d{2})$/, "$1") : ""; };
+const seasonLabel = () => { const d = new Date(), y = d.getFullYear(), s = d.getMonth() >= 7 ? y : y - 1; return `${s}-${String(s + 1).slice(2)}`; };
 function setTitle(k) {   // top-bar team name: set once per team, cleared only on the welcome page
   const b = $("#ttl"), tl = $(".topline"), t = k && teamByKey(k);
   if (!t) { b.hidden = true; tl.classList.remove("hasteam"); return; }
   const m = /U(\d+)\s+(Boys|Girls)/.exec(t.a || ""), txt = `${t.s}${m ? ` · U${m[1]}${m[2] === "Girls" ? "G" : ""}` : ""}`, n = b.querySelector(".ttn");
   TITLE_KEY = k;
-  if (n.textContent !== txt) n.textContent = txt;
+  const by = birthYears(t), sub = by ? `${by} · ${seasonLabel()}` : "";
+  if (n.dataset.t !== txt + sub) { n.dataset.t = txt + sub; n.innerHTML = esc(txt) + (sub ? `<span class="tts">${esc(sub)}</span>` : ""); }
   b.setAttribute("aria-label", `${t.s} ${t.a || ""}: team options`); b.hidden = false; tl.classList.add("hasteam");
   store.set("ttlText", txt);
 }
@@ -2477,10 +2485,10 @@ function renderTeam(D, fid, key) {
       ${spots ? `<div class="stat"><div class="v">${pctK(atOrAbove(base, fid, spots - 1), fid, spots)}</div><div class="k">Chance of top ${spots}</div></div>` : ""}
     </div>
     <div class="upd">${icon("refresh")}<span>Updating with the latest scores</span></div>
-    <table class="grid"><tr><th>#</th><th class="t">Team</th><th>GP</th><th>W-D-L</th><th>PTS</th><th>PPG</th><th class="chance">1st</th>${spots ? `<th class="chance">Top ${spots}</th>` : ""}<th class="maxc" title="Most points still possible">Max</th></tr>
-    ${now.map((r, i) => `<tr class="${r.id === fid ? "me" : "tapr"} ${spots && i === spots - 1 ? "cut" : ""}"${r.id === fid ? "" : ` data-otk="${D.pool_key}-${r.id}"`}><td>${i + 1}</td><td class="t">${esc(teamName(D, r.id))}</td><td>${r.gp}</td><td>${r.w}-${r.d}-${r.l}</td><td>${r.pts}</td><td>${r.ppg.toFixed(2)}</td>
-      <td class="chance">${pctK(base.get(r.id).pos[0], r.id, 1)}</td>${spots ? `<td class="chance">${pctK(atOrAbove(base, r.id, spots - 1), r.id, spots)}</td>` : ""}<td class="maxc">${r.pts + 3 * left(r.id)}</td></tr>`).join("")}
-    </table><div class="mut" style="margin-top:6px">${spots ? `Dashed line: ${esc(D.playoff_label)}. ` : ""}Max = most points still possible.</div>`, "s1", "fixed")}
+    <div class="hscroll"><table class="grid stand"><tr><th>#</th><th class="t">Team</th><th>GP</th><th>W-D-L</th><th>PTS</th><th>GF</th><th>GA</th><th>PPG</th><th class="chance">1st&nbsp;%</th>${spots ? `<th class="chance">Top ${spots}&nbsp;%</th>` : ""}<th class="maxc" title="Most points still possible">Max</th></tr>
+    ${now.map((r, i) => `<tr class="${r.id === fid ? "me" : "tapr"} ${spots && i === spots - 1 ? "cut" : ""}"${r.id === fid ? "" : ` data-otk="${D.pool_key}-${r.id}"`}><td>${i + 1}</td><td class="t">${esc(teamName(D, r.id))}</td><td>${r.gp}</td><td>${r.w}-${r.d}-${r.l}</td><td>${r.pts}</td><td>${r.gf}</td><td>${r.ga}</td><td>${r.ppg.toFixed(2)}</td>
+      <td class="chance">${pctK(base.get(r.id).pos[0], r.id, 1).replace("%", "")}</td>${spots ? `<td class="chance">${pctK(atOrAbove(base, r.id, spots - 1), r.id, spots).replace("%", "")}</td>` : ""}<td class="maxc">${r.pts + 3 * left(r.id)}</td></tr>`).join("")}
+    </table></div><div class="mut" style="margin-top:6px">${spots ? `Dashed line: ${esc(D.playoff_label)}. ` : ""}GF / GA = goals for / against in league games. 1st % / Top ${spots || 4} % = chance. Max = most points still possible.</div>`, "s1", "fixed")}
 </div><div class="pane" data-tab="games">
   ${alertCard()}
   <div class="pviews${nFav >= 2 ? " pv3" : ""}" id="gviews"><button data-gv="mine" class="${gview === "mine" ? "on" : ""}">${me} ${ageOf(teamByKey(key))}</button><button data-gv="all" class="${gview === "all" ? "on" : ""}">${esc(regionName)} ${ageOf(teamByKey(key))}</button>${nFav >= 2 ? `<button data-gv="every" class="${gview === "every" ? "on" : ""}">All my teams</button>` : ""}</div>
@@ -2520,7 +2528,7 @@ function renderTeam(D, fid, key) {
   const recent = (store.get("recentTeams") || "").split(",").filter(Boolean);
   const ageNum = t => +((/U(\d+)/.exec(t.a || "") || [])[1] || 99);
   const ageTag = t => { const m = /U(\d+)\s+(Boys|Girls)/.exec(t.a || ""); return m ? `U${m[1]}${m[2] === "Girls" ? "G" : ""}` : ""; };
-  const pill = (k, cls, lbl) => { const t = teamByKey(k); return `<button class="tpill ${cls}" data-k="${k}" role="tab" aria-selected="${k === key}" aria-label="${esc(t.s)} ${esc(t.a || "")}">${esc(lbl[k] || t.s)}${ageTag(t) ? ` · ${ageTag(t)}` : ""}</button>`; };
+  const pill = (k, cls, lbl) => { const t = teamByKey(k); return `<button class="tpill ${cls}" data-k="${k}" role="tab" aria-selected="${k === key}" aria-label="${esc(t.s)} ${esc(t.a || "")}">${esc(lbl[k] || t.s)}${ageTag(t) ? ` · ${ageTag(t)}` : ""}${birthShort(t) ? ` <span class="tpb">${esc(birthShort(t))}</span>` : ""}</button>`; };
   const drawHead = () => {
     const fl = (favs() || []).filter(teamByKey);
     const keys = [...fl].sort((a, b) => { const x = teamByKey(a), y = teamByKey(b); return ageNum(x) - ageNum(y) || String(x.a).localeCompare(String(y.a)) || String(x.s).localeCompare(String(y.s)); });
