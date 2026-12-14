@@ -6407,6 +6407,22 @@
   ]
  },
  {
+  "conf": "u16b-4275-40458",
+  "name": "ECNL Boys Heartland",
+  "kind": "adjusted",
+  "teams": {
+   "80773": 1
+  }
+ },
+ {
+  "conf": "u16b-4275-40452",
+  "name": "ECNL Boys Heartland",
+  "kind": "adjusted",
+  "teams": {
+   "116975": -2
+  }
+ },
+ {
   "conf": "u16b-4276-40470",
   "name": "ECNL Boys Mid-America",
   "ours": [
