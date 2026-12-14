@@ -4402,6 +4402,37 @@
   ]
  },
  {
+  "conf": "u14b-4347-40630",
+  "name": "ECNL RL Boys Frontier",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 135557,
+    "team": "Arkansas Rising",
+    "ours": [
+     15,
+     37
+    ],
+    "ecnl": [
+     14,
+     34
+    ]
+   },
+   {
+    "id": 135727,
+    "team": "Broken Arrow Soccer Club",
+    "ours": [
+     13,
+     12
+    ],
+    "ecnl": [
+     12,
+     12
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u14b-4348-41601",
   "name": "ECNL RL Boys Golden State",
   "ours": [
@@ -5519,6 +5550,37 @@
    96820,
    133860,
    68987
+  ]
+ },
+ {
+  "conf": "u15b-4340-41813",
+  "name": "ECNL RL Boys New England",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 68987,
+    "team": "FC Stars",
+    "ours": [
+     1,
+     1
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   },
+   {
+    "id": 96820,
+    "team": "Connecticut FC United",
+    "ours": [
+     2,
+     1
+    ],
+    "ecnl": [
+     1,
+     0
+    ]
+   }
   ]
  },
  {
@@ -8282,6 +8344,37 @@
    94756,
    96822,
    57867
+  ]
+ },
+ {
+  "conf": "u17b-4340-41814",
+  "name": "ECNL RL Boys New England",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 96822,
+    "team": "Connecticut FC United",
+    "ours": [
+     2,
+     2
+    ],
+    "ecnl": [
+     1,
+     1
+    ]
+   },
+   {
+    "id": 57867,
+    "team": "FC Stars",
+    "ours": [
+     1,
+     1
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   }
   ]
  },
  {
