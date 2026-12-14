@@ -19972,6 +19972,37 @@
   ]
  },
  {
+  "conf": "u14g-4318-42308",
+  "name": "ECNL RL Girls Twin Cities",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 119261,
+    "team": "Shakopee Soccer Association",
+    "ours": [
+     8,
+     10
+    ],
+    "ecnl": [
+     7,
+     9
+    ]
+   },
+   {
+    "id": 137503,
+    "team": "North Star FC",
+    "ours": [
+     8,
+     7
+    ],
+    "ecnl": [
+     7,
+     6
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u14g-4319-41703",
   "name": "ECNL RL Girls Virginia",
   "ours": [
