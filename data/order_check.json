@@ -15305,8 +15305,8 @@
   "name": "ECNL RL Boys Northwest",
   "ours": [
    69683,
-   135848,
    93858,
+   135848,
    81736,
    81542,
    94123,
@@ -15330,6 +15330,37 @@
    81736,
    131392,
    134866
+  ]
+ },
+ {
+  "conf": "u19b-4353-40718",
+  "name": "ECNL RL Boys Northwest",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 69683,
+    "team": "Seattle United",
+    "ours": [
+     12,
+     30
+    ],
+    "ecnl": [
+     11,
+     27
+    ]
+   },
+   {
+    "id": 135848,
+    "team": "Central Washington Sounders",
+    "ours": [
+     14,
+     25
+    ],
+    "ecnl": [
+     13,
+     25
+    ]
+   }
   ]
  },
  {
@@ -19925,6 +19956,37 @@
    78765,
    57496,
    134504
+  ]
+ },
+ {
+  "conf": "u14g-4317-41389",
+  "name": "ECNL RL Girls Texas",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 96054,
+    "team": "SOLAR SC",
+    "ours": [
+     8,
+     22
+    ],
+    "ecnl": [
+     7,
+     19
+    ]
+   },
+   {
+    "id": 78765,
+    "team": "West Side Alliance",
+    "ours": [
+     12,
+     0
+    ],
+    "ecnl": [
+     11,
+     0
+    ]
+   }
   ]
  },
  {
