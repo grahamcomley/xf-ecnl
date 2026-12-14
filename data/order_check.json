@@ -6783,8 +6783,8 @@
    94930,
    81137,
    94896,
-   135500,
    79561,
+   135500,
    71873,
    92522,
    131397
@@ -8305,37 +8305,6 @@
    101051,
    132050,
    81138
-  ]
- },
- {
-  "conf": "u15b-4353-40715",
-  "name": "ECNL RL Boys Northwest",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 94931,
-    "team": "XF",
-    "ours": [
-     13,
-     10
-    ],
-    "ecnl": [
-     12,
-     7
-    ]
-   },
-   {
-    "id": 73759,
-    "team": "Columbia Premier",
-    "ours": [
-     15,
-     5
-    ],
-    "ecnl": [
-     14,
-     5
-    ]
-   }
   ]
  },
  {
@@ -14637,6 +14606,24 @@
  {
   "conf": "u19b-4340-41819",
   "name": "ECNL RL Boys New England",
+  "ours": [
+   82537,
+   116998,
+   135056,
+   57891,
+   57801
+  ],
+  "ecnl": [
+   82537,
+   57891,
+   116998,
+   135056,
+   57801
+  ]
+ },
+ {
+  "conf": "u19b-4340-41819",
+  "name": "ECNL RL Boys New England",
   "kind": "points",
   "teams": [
    {
@@ -14649,6 +14636,30 @@
     "ecnl": [
      1,
      1
+    ]
+   },
+   {
+    "id": 116998,
+    "team": "AC Connecticut",
+    "ours": [
+     1,
+     1
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   },
+   {
+    "id": 135056,
+    "team": "East Meadow Soccer Club",
+    "ours": [
+     1,
+     1
+    ],
+    "ecnl": [
+     0,
+     0
     ]
    }
   ]
@@ -15319,37 +15330,6 @@
    81736,
    131392,
    134866
-  ]
- },
- {
-  "conf": "u19b-4353-40718",
-  "name": "ECNL RL Boys Northwest",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 131392,
-    "team": "Snohomish United",
-    "ours": [
-     12,
-     8
-    ],
-    "ecnl": [
-     11,
-     5
-    ]
-   },
-   {
-    "id": 134866,
-    "team": "Valor Soccer",
-    "ours": [
-     10,
-     0
-    ],
-    "ecnl": [
-     9,
-     0
-    ]
-   }
   ]
  },
  {
