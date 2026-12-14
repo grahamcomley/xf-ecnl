@@ -6531,9 +6531,9 @@
   "name": "ECNL Boys New England",
   "ours": [
    135303,
+   70075,
    117478,
    134842,
-   70075,
    114493,
    84145
   ],
@@ -6544,6 +6544,44 @@
    114493,
    84145,
    135303
+  ]
+ },
+ {
+  "conf": "u16b-4281-40500",
+  "name": "ECNL Boys New England",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 70075,
+    "team": "Manhattan SC",
+    "ours": [
+     2,
+     4
+    ],
+    "ecnl": [
+     1,
+     1
+    ]
+   }
+  ]
+ },
+ {
+  "conf": "u16b-4281-40494",
+  "name": "ECNL Boys New England",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 134880,
+    "team": "Select",
+    "ours": [
+     2,
+     0
+    ],
+    "ecnl": [
+     1,
+     0
+    ]
+   }
   ]
  },
  {
