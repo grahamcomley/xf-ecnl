@@ -12761,6 +12761,37 @@
   ]
  },
  {
+  "conf": "u17b-4349-40645",
+  "name": "ECNL RL Boys Gulf Coast",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 134551,
+    "team": "Coastal Rush",
+    "ours": [
+     12,
+     11
+    ],
+    "ecnl": [
+     11,
+     11
+    ]
+   },
+   {
+    "id": 131953,
+    "team": "Louisiana Fire SC",
+    "ours": [
+     9,
+     6
+    ],
+    "ecnl": [
+     8,
+     3
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u17b-4350-40663",
   "name": "ECNL RL Boys Mid-America",
   "ours": [
