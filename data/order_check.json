@@ -10601,6 +10601,37 @@
   ]
  },
  {
+  "conf": "u16b-4353-40716",
+  "name": "ECNL RL Boys Northwest",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 82294,
+    "team": "XF",
+    "ours": [
+     14,
+     10
+    ],
+    "ecnl": [
+     13,
+     7
+    ]
+   },
+   {
+    "id": 82061,
+    "team": "Columbia Premier",
+    "ours": [
+     15,
+     3
+    ],
+    "ecnl": [
+     14,
+     3
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u16b-4354-41631",
   "name": "ECNL RL Boys Southern Cal",
   "ours": [
@@ -13070,6 +13101,37 @@
    81543,
    81735,
    58163
+  ]
+ },
+ {
+  "conf": "u17b-4353-40717",
+  "name": "ECNL RL Boys Northwest",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 82293,
+    "team": "XF",
+    "ours": [
+     13,
+     10
+    ],
+    "ecnl": [
+     12,
+     7
+    ]
+   },
+   {
+    "id": 80962,
+    "team": "Columbia Premier",
+    "ours": [
+     15,
+     1
+    ],
+    "ecnl": [
+     14,
+     1
+    ]
+   }
   ]
  },
  {
