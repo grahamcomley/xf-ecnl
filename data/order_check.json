@@ -4186,9 +4186,9 @@
   "conf": "u13b-4353-40713",
   "name": "ECNL RL Boys Northwest",
   "ours": [
-   135853,
    101050,
    114766,
+   135853,
    112192,
    113603,
    134576,
@@ -11691,9 +11691,9 @@
    136431,
    83052,
    130578,
-   81005,
-   130402,
    130476,
+   130402,
+   81005,
    70532,
    133887
   ],
@@ -11727,6 +11727,18 @@
     ]
    },
    {
+    "id": 81005,
+    "team": "GTFC Impact",
+    "ours": [
+     3,
+     3
+    ],
+    "ecnl": [
+     2,
+     3
+    ]
+   },
+   {
     "id": 130402,
     "team": "Pacesetter Soccer Club",
     "ours": [
@@ -11748,6 +11760,18 @@
     "ecnl": [
      1,
      1
+    ]
+   },
+   {
+    "id": 130476,
+    "team": "Cuyahoga Valley Soccer Academy",
+    "ours": [
+     4,
+     6
+    ],
+    "ecnl": [
+     3,
+     3
     ]
    },
    {
@@ -14098,6 +14122,18 @@
   "kind": "points",
   "teams": [
    {
+    "id": 130477,
+    "team": "Cuyahoga Valley Soccer Academy",
+    "ours": [
+     4,
+     12
+    ],
+    "ecnl": [
+     3,
+     9
+    ]
+   },
+   {
     "id": 130401,
     "team": "Pacesetter Soccer Club",
     "ours": [
@@ -14106,6 +14142,18 @@
     ],
     "ecnl": [
      1,
+     1
+    ]
+   },
+   {
+    "id": 81004,
+    "team": "GTFC Impact",
+    "ours": [
+     3,
+     1
+    ],
+    "ecnl": [
+     2,
      1
     ]
    },
@@ -15151,6 +15199,37 @@
    81736,
    131392,
    134866
+  ]
+ },
+ {
+  "conf": "u19b-4353-40718",
+  "name": "ECNL RL Boys Northwest",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 131392,
+    "team": "Snohomish United",
+    "ours": [
+     12,
+     8
+    ],
+    "ecnl": [
+     11,
+     5
+    ]
+   },
+   {
+    "id": 134866,
+    "team": "Valor Soccer",
+    "ours": [
+     10,
+     0
+    ],
+    "ecnl": [
+     9,
+     0
+    ]
+   }
   ]
  },
  {
