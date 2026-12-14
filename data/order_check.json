@@ -16943,8 +16943,8 @@
   "ours": [
    133993,
    133192,
-   133934,
    94936,
+   133934,
    132274,
    135778,
    134653,
@@ -16961,6 +16961,37 @@
    81461,
    134090,
    135778
+  ]
+ },
+ {
+  "conf": "u16g-4305-40800",
+  "name": "ECNL RL Girls Mid-America",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 133934,
+    "team": "Tennessee SC Murfreesboro",
+    "ours": [
+     2,
+     3
+    ],
+    "ecnl": [
+     1,
+     3
+    ]
+   },
+   {
+    "id": 94936,
+    "team": "Germantown Legends",
+    "ours": [
+     3,
+     7
+    ],
+    "ecnl": [
+     2,
+     4
+    ]
+   }
   ]
  },
  {
