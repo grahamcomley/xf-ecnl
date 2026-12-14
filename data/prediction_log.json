@@ -37038,6 +37038,426 @@
    "pick": "A",
    "result": "A",
    "score": "1-3"
+  },
+  "1158064": {
+   "date": "2027-02-20",
+   "home": "Lonestar SAT ECNL RL STXCL G2013/14 II",
+   "away": "FC Westlake Central ECNL RL STXCL G2013/14",
+   "p": [
+    0.813,
+    0.12,
+    0.067
+   ],
+   "pick": "H",
+   "s": [
+    2,
+    0
+   ]
+  },
+  "1158065": {
+   "date": "2027-02-20",
+   "home": "Lonestar ATX ECNL RL STXCL G2013/14 White",
+   "away": "Lions FC ECNL RL STXCL G2013/14 RED",
+   "p": [
+    0.42,
+    0.248,
+    0.332
+   ],
+   "pick": "H",
+   "s": [
+    2,
+    1
+   ]
+  },
+  "1158068": {
+   "date": "2027-02-20",
+   "home": "Lonestar ATX ECNL RL STXCL G2013/14 Red",
+   "away": "FC Westlake North ECNL RL STXCL G2013/14",
+   "p": [
+    0.14,
+    0.23,
+    0.63
+   ],
+   "pick": "A",
+   "s": [
+    0,
+    1
+   ]
+  },
+  "1158080": {
+   "date": "2027-02-20",
+   "home": "Lonestar SAT ECNL RL STXCL G2013/14 I",
+   "away": "LTFC ECNL RL STXCL G2013/14",
+   "p": [
+    0.038,
+    0.075,
+    0.887
+   ],
+   "pick": "A",
+   "s": [
+    0,
+    3
+   ]
+  },
+  "1158066": {
+   "date": "2027-02-27",
+   "home": "Lonestar SAT ECNL RL STXCL G2013/14 I",
+   "away": "Lions FC ECNL RL STXCL G2013/14 RED",
+   "p": [
+    0.155,
+    0.183,
+    0.662
+   ],
+   "pick": "A",
+   "s": [
+    1,
+    2
+   ]
+  },
+  "1158067": {
+   "date": "2027-02-27",
+   "home": "LTFC ECNL RL STXCL G2013/14",
+   "away": "Lonestar ATX ECNL RL STXCL G2013/14 White",
+   "p": [
+    0.676,
+    0.179,
+    0.145
+   ],
+   "pick": "H",
+   "s": [
+    2,
+    1
+   ]
+  },
+  "1158073": {
+   "date": "2027-02-27",
+   "home": "Lonestar ATX ECNL RL STXCL G2013/14 Red",
+   "away": "FC Westlake Central ECNL RL STXCL G2013/14",
+   "p": [
+    0.389,
+    0.248,
+    0.363
+   ],
+   "pick": "D",
+   "s": [
+    2,
+    1
+   ]
+  },
+  "1158074": {
+   "date": "2027-02-27",
+   "home": "FC Westlake North ECNL RL STXCL G2013/14",
+   "away": "Lonestar SAT ECNL RL STXCL G2013/14 II",
+   "p": [
+    0.312,
+    0.29,
+    0.399
+   ],
+   "pick": "A",
+   "s": [
+    0,
+    1
+   ]
+  },
+  "1158069": {
+   "date": "2027-03-06",
+   "home": "Lions FC ECNL RL STXCL G2013/14 RED",
+   "away": "FC Westlake North ECNL RL STXCL G2013/14",
+   "p": [
+    0.186,
+    0.242,
+    0.572
+   ],
+   "pick": "A",
+   "s": [
+    0,
+    1
+   ]
+  },
+  "1158070": {
+   "date": "2027-03-06",
+   "home": "Lonestar SAT ECNL RL STXCL G2013/14 II",
+   "away": "Lonestar SAT ECNL RL STXCL G2013/14 I",
+   "p": [
+    0.942,
+    0.043,
+    0.015
+   ],
+   "pick": "H",
+   "s": [
+    4,
+    0
+   ]
+  },
+  "1158072": {
+   "date": "2027-03-06",
+   "home": "FC Westlake Central ECNL RL STXCL G2013/14",
+   "away": "LTFC ECNL RL STXCL G2013/14",
+   "p": [
+    0.141,
+    0.165,
+    0.694
+   ],
+   "pick": "A",
+   "s": [
+    1,
+    2
+   ]
+  },
+  "1158083": {
+   "date": "2027-03-06",
+   "home": "Lonestar ATX ECNL RL STXCL G2013/14 Red",
+   "away": "Lonestar ATX ECNL RL STXCL G2013/14 White",
+   "p": [
+    0.317,
+    0.26,
+    0.423
+   ],
+   "pick": "A",
+   "s": [
+    0,
+    1
+   ]
+  },
+  "1158071": {
+   "date": "2027-04-03",
+   "home": "Lions FC ECNL RL STXCL G2013/14 RED",
+   "away": "LTFC ECNL RL STXCL G2013/14",
+   "p": [
+    0.188,
+    0.21,
+    0.601
+   ],
+   "pick": "A",
+   "s": [
+    1,
+    2
+   ]
+  },
+  "1158075": {
+   "date": "2027-04-03",
+   "home": "FC Westlake North ECNL RL STXCL G2013/14",
+   "away": "Lonestar ATX ECNL RL STXCL G2013/14 White",
+   "p": [
+    0.643,
+    0.21,
+    0.147
+   ],
+   "pick": "H",
+   "s": [
+    1,
+    0
+   ]
+  },
+  "1158079": {
+   "date": "2027-04-03",
+   "home": "Lonestar SAT ECNL RL STXCL G2013/14 II",
+   "away": "Lonestar ATX ECNL RL STXCL G2013/14 Red",
+   "p": [
+    0.775,
+    0.154,
+    0.071
+   ],
+   "pick": "H",
+   "s": [
+    2,
+    0
+   ]
+  },
+  "1158081": {
+   "date": "2027-04-03",
+   "home": "FC Westlake Central ECNL RL STXCL G2013/14",
+   "away": "Lonestar SAT ECNL RL STXCL G2013/14 I",
+   "p": [
+    0.705,
+    0.156,
+    0.14
+   ],
+   "pick": "H",
+   "s": [
+    2,
+    1
+   ]
+  },
+  "1158076": {
+   "date": "2027-04-10",
+   "home": "LTFC ECNL RL STXCL G2013/14",
+   "away": "Lonestar SAT ECNL RL STXCL G2013/14 II",
+   "p": [
+    0.314,
+    0.255,
+    0.431
+   ],
+   "pick": "A",
+   "s": [
+    0,
+    1
+   ]
+  },
+  "1158082": {
+   "date": "2027-04-10",
+   "home": "FC Westlake Central ECNL RL STXCL G2013/14",
+   "away": "FC Westlake North ECNL RL STXCL G2013/14",
+   "p": [
+    0.144,
+    0.193,
+    0.662
+   ],
+   "pick": "A",
+   "s": [
+    0,
+    2
+   ]
+  },
+  "1158087": {
+   "date": "2027-04-10",
+   "home": "Lonestar SAT ECNL RL STXCL G2013/14 I",
+   "away": "Lonestar ATX ECNL RL STXCL G2013/14 White",
+   "p": [
+    0.146,
+    0.17,
+    0.683
+   ],
+   "pick": "A",
+   "s": [
+    1,
+    2
+   ]
+  },
+  "1158091": {
+   "date": "2027-04-10",
+   "home": "Lonestar ATX ECNL RL STXCL G2013/14 Red",
+   "away": "Lions FC ECNL RL STXCL G2013/14 RED",
+   "p": [
+    0.322,
+    0.271,
+    0.407
+   ],
+   "pick": "A",
+   "s": [
+    0,
+    1
+   ]
+  },
+  "1158077": {
+   "date": "2027-04-17",
+   "home": "Lonestar ATX ECNL RL STXCL G2013/14 White",
+   "away": "Lonestar SAT ECNL RL STXCL G2013/14 II",
+   "p": [
+    0.136,
+    0.193,
+    0.671
+   ],
+   "pick": "A",
+   "s": [
+    0,
+    2
+   ]
+  },
+  "1158078": {
+   "date": "2027-04-17",
+   "home": "FC Westlake North ECNL RL STXCL G2013/14",
+   "away": "LTFC ECNL RL STXCL G2013/14",
+   "p": [
+    0.409,
+    0.265,
+    0.325
+   ],
+   "pick": "H",
+   "s": [
+    1,
+    0
+   ]
+  },
+  "1158086": {
+   "date": "2027-04-17",
+   "home": "Lions FC ECNL RL STXCL G2013/14 RED",
+   "away": "FC Westlake Central ECNL RL STXCL G2013/14",
+   "p": [
+    0.485,
+    0.228,
+    0.287
+   ],
+   "pick": "H",
+   "s": [
+    2,
+    1
+   ]
+  },
+  "1158090": {
+   "date": "2027-04-17",
+   "home": "Lonestar SAT ECNL RL STXCL G2013/14 I",
+   "away": "Lonestar ATX ECNL RL STXCL G2013/14 Red",
+   "p": [
+    0.217,
+    0.223,
+    0.559
+   ],
+   "pick": "A",
+   "s": [
+    1,
+    2
+   ]
+  },
+  "1158084": {
+   "date": "2027-04-24",
+   "home": "Lonestar ATX ECNL RL STXCL G2013/14 White",
+   "away": "FC Westlake Central ECNL RL STXCL G2013/14",
+   "p": [
+    0.503,
+    0.218,
+    0.279
+   ],
+   "pick": "H",
+   "s": [
+    2,
+    1
+   ]
+  },
+  "1158085": {
+   "date": "2027-04-24",
+   "home": "LTFC ECNL RL STXCL G2013/14",
+   "away": "Lonestar ATX ECNL RL STXCL G2013/14 Red",
+   "p": [
+    0.73,
+    0.168,
+    0.102
+   ],
+   "pick": "H",
+   "s": [
+    2,
+    0
+   ]
+  },
+  "1158088": {
+   "date": "2027-04-24",
+   "home": "Lions FC ECNL RL STXCL G2013/14 RED",
+   "away": "Lonestar SAT ECNL RL STXCL G2013/14 II",
+   "p": [
+    0.133,
+    0.201,
+    0.666
+   ],
+   "pick": "A",
+   "s": [
+    0,
+    2
+   ]
+  },
+  "1158089": {
+   "date": "2027-04-24",
+   "home": "FC Westlake North ECNL RL STXCL G2013/14",
+   "away": "Lonestar SAT ECNL RL STXCL G2013/14 I",
+   "p": [
+    0.896,
+    0.075,
+    0.03
+   ],
+   "pick": "H",
+   "s": [
+    3,
+    0
+   ]
   }
  },
  "u13g-4260-41139": {
@@ -37272,6 +37692,426 @@
    "pick": "A",
    "result": "A",
    "score": "0-3"
+  },
+  "1158036": {
+   "date": "2027-02-20",
+   "home": "Challenge ECNL RL STXCL G2013/14 II",
+   "away": "AHFC ECNL RL STXCL G2013/14",
+   "p": [
+    0.258,
+    0.223,
+    0.519
+   ],
+   "pick": "A",
+   "s": [
+    1,
+    2
+   ]
+  },
+  "1158037": {
+   "date": "2027-02-20",
+   "home": "Challenge Aggieland ECNL RL STXCL G2013/14",
+   "away": "AHFC CENTRAL ECNL RL STXCL G2013/14 I",
+   "p": [
+    0.187,
+    0.232,
+    0.581
+   ],
+   "pick": "A",
+   "s": [
+    0,
+    1
+   ]
+  },
+  "1158038": {
+   "date": "2027-02-20",
+   "home": "AHFC EAST ECNL RL STXCL G2013/14",
+   "away": "Imperial SC ECNL RL STXCL G2013/14",
+   "p": [
+    0.655,
+    0.161,
+    0.183
+   ],
+   "pick": "H",
+   "s": [
+    2,
+    1
+   ]
+  },
+  "1158039": {
+   "date": "2027-02-20",
+   "home": "AHFC NW ECNL RL STXCL G2013/14",
+   "away": "Dynamos ECNL RL STXCL G2013/14",
+   "p": [
+    0.382,
+    0.217,
+    0.401
+   ],
+   "pick": "D",
+   "s": [
+    1,
+    2
+   ]
+  },
+  "1158040": {
+   "date": "2027-02-27",
+   "home": "AHFC NW ECNL RL STXCL G2013/14",
+   "away": "Challenge ECNL RL STXCL G2013/14 II",
+   "p": [
+    0.192,
+    0.221,
+    0.587
+   ],
+   "pick": "A",
+   "s": [
+    0,
+    1
+   ]
+  },
+  "1158041": {
+   "date": "2027-02-27",
+   "home": "AHFC EAST ECNL RL STXCL G2013/14",
+   "away": "AHFC ECNL RL STXCL G2013/14",
+   "p": [
+    0.068,
+    0.08,
+    0.851
+   ],
+   "pick": "A",
+   "s": [
+    1,
+    4
+   ]
+  },
+  "1158042": {
+   "date": "2027-02-27",
+   "home": "AHFC CENTRAL ECNL RL STXCL G2013/14 I",
+   "away": "Dynamos ECNL RL STXCL G2013/14",
+   "p": [
+    0.649,
+    0.184,
+    0.168
+   ],
+   "pick": "H",
+   "s": [
+    2,
+    1
+   ]
+  },
+  "1158043": {
+   "date": "2027-02-27",
+   "home": "Challenge Aggieland ECNL RL STXCL G2013/14",
+   "away": "Imperial SC ECNL RL STXCL G2013/14",
+   "p": [
+    0.537,
+    0.241,
+    0.222
+   ],
+   "pick": "H",
+   "s": [
+    1,
+    0
+   ]
+  },
+  "1158044": {
+   "date": "2027-03-06",
+   "home": "Imperial SC ECNL RL STXCL G2013/14",
+   "away": "Challenge ECNL RL STXCL G2013/14 II",
+   "p": [
+    0.108,
+    0.179,
+    0.713
+   ],
+   "pick": "A",
+   "s": [
+    0,
+    2
+   ]
+  },
+  "1158045": {
+   "date": "2027-03-06",
+   "home": "AHFC NW ECNL RL STXCL G2013/14",
+   "away": "Challenge Aggieland ECNL RL STXCL G2013/14",
+   "p": [
+    0.42,
+    0.252,
+    0.329
+   ],
+   "pick": "H",
+   "s": [
+    1,
+    0
+   ]
+  },
+  "1158046": {
+   "date": "2027-03-06",
+   "home": "Dynamos ECNL RL STXCL G2013/14",
+   "away": "AHFC EAST ECNL RL STXCL G2013/14",
+   "p": [
+    0.473,
+    0.198,
+    0.33
+   ],
+   "pick": "H",
+   "s": [
+    2,
+    1
+   ]
+  },
+  "1158047": {
+   "date": "2027-03-06",
+   "home": "AHFC CENTRAL ECNL RL STXCL G2013/14 I",
+   "away": "AHFC ECNL RL STXCL G2013/14",
+   "p": [
+    0.255,
+    0.188,
+    0.557
+   ],
+   "pick": "A",
+   "s": [
+    1,
+    2
+   ]
+  },
+  "1158048": {
+   "date": "2027-04-03",
+   "home": "AHFC ECNL RL STXCL G2013/14",
+   "away": "Challenge Aggieland ECNL RL STXCL G2013/14",
+   "p": [
+    0.84,
+    0.103,
+    0.057
+   ],
+   "pick": "H",
+   "s": [
+    3,
+    0
+   ]
+  },
+  "1158049": {
+   "date": "2027-04-03",
+   "home": "Dynamos ECNL RL STXCL G2013/14",
+   "away": "Challenge ECNL RL STXCL G2013/14 II",
+   "p": [
+    0.225,
+    0.247,
+    0.528
+   ],
+   "pick": "A",
+   "s": [
+    0,
+    1
+   ]
+  },
+  "1158050": {
+   "date": "2027-04-03",
+   "home": "AHFC NW ECNL RL STXCL G2013/14",
+   "away": "AHFC EAST ECNL RL STXCL G2013/14",
+   "p": [
+    0.423,
+    0.192,
+    0.385
+   ],
+   "pick": "H",
+   "s": [
+    2,
+    1
+   ]
+  },
+  "1158051": {
+   "date": "2027-04-03",
+   "home": "AHFC CENTRAL ECNL RL STXCL G2013/14 I",
+   "away": "Imperial SC ECNL RL STXCL G2013/14",
+   "p": [
+    0.829,
+    0.106,
+    0.064
+   ],
+   "pick": "H",
+   "s": [
+    3,
+    0
+   ]
+  },
+  "1158052": {
+   "date": "2027-04-10",
+   "home": "AHFC ECNL RL STXCL G2013/14",
+   "away": "AHFC NW ECNL RL STXCL G2013/14",
+   "p": [
+    0.896,
+    0.063,
+    0.041
+   ],
+   "pick": "H",
+   "s": [
+    4,
+    1
+   ]
+  },
+  "1158053": {
+   "date": "2027-04-10",
+   "home": "Challenge Aggieland ECNL RL STXCL G2013/14",
+   "away": "Challenge ECNL RL STXCL G2013/14 II",
+   "p": [
+    0.187,
+    0.283,
+    0.529
+   ],
+   "pick": "A",
+   "s": [
+    0,
+    1
+   ]
+  },
+  "1158054": {
+   "date": "2027-04-10",
+   "home": "AHFC EAST ECNL RL STXCL G2013/14",
+   "away": "AHFC CENTRAL ECNL RL STXCL G2013/14 I",
+   "p": [
+    0.195,
+    0.17,
+    0.635
+   ],
+   "pick": "A",
+   "s": [
+    1,
+    2
+   ]
+  },
+  "1158055": {
+   "date": "2027-04-10",
+   "home": "Imperial SC ECNL RL STXCL G2013/14",
+   "away": "Dynamos ECNL RL STXCL G2013/14",
+   "p": [
+    0.232,
+    0.204,
+    0.563
+   ],
+   "pick": "A",
+   "s": [
+    1,
+    2
+   ]
+  },
+  "1158056": {
+   "date": "2027-04-17",
+   "home": "Challenge Aggieland ECNL RL STXCL G2013/14",
+   "away": "AHFC EAST ECNL RL STXCL G2013/14",
+   "p": [
+    0.387,
+    0.234,
+    0.379
+   ],
+   "pick": "D",
+   "s": [
+    2,
+    1
+   ]
+  },
+  "1158057": {
+   "date": "2027-04-17",
+   "home": "Imperial SC ECNL RL STXCL G2013/14",
+   "away": "AHFC NW ECNL RL STXCL G2013/14",
+   "p": [
+    0.272,
+    0.203,
+    0.525
+   ],
+   "pick": "A",
+   "s": [
+    1,
+    2
+   ]
+  },
+  "1158058": {
+   "date": "2027-04-17",
+   "home": "Dynamos ECNL RL STXCL G2013/14",
+   "away": "AHFC ECNL RL STXCL G2013/14",
+   "p": [
+    0.095,
+    0.115,
+    0.79
+   ],
+   "pick": "A",
+   "s": [
+    1,
+    3
+   ]
+  },
+  "1158059": {
+   "date": "2027-04-17",
+   "home": "Challenge ECNL RL STXCL G2013/14 II",
+   "away": "AHFC CENTRAL ECNL RL STXCL G2013/14 I",
+   "p": [
+    0.397,
+    0.272,
+    0.331
+   ],
+   "pick": "H",
+   "s": [
+    1,
+    0
+   ]
+  },
+  "1158060": {
+   "date": "2027-04-24",
+   "home": "AHFC CENTRAL ECNL RL STXCL G2013/14 I",
+   "away": "AHFC NW ECNL RL STXCL G2013/14",
+   "p": [
+    0.711,
+    0.155,
+    0.134
+   ],
+   "pick": "H",
+   "s": [
+    2,
+    1
+   ]
+  },
+  "1158061": {
+   "date": "2027-04-24",
+   "home": "AHFC ECNL RL STXCL G2013/14",
+   "away": "Imperial SC ECNL RL STXCL G2013/14",
+   "p": [
+    0.956,
+    0.03,
+    0.014
+   ],
+   "pick": "H",
+   "s": [
+    5,
+    0
+   ]
+  },
+  "1158062": {
+   "date": "2027-04-24",
+   "home": "Dynamos ECNL RL STXCL G2013/14",
+   "away": "Challenge Aggieland ECNL RL STXCL G2013/14",
+   "p": [
+    0.454,
+    0.26,
+    0.286
+   ],
+   "pick": "H",
+   "s": [
+    1,
+    0
+   ]
+  },
+  "1158063": {
+   "date": "2027-04-24",
+   "home": "Challenge ECNL RL STXCL G2013/14 II",
+   "away": "AHFC EAST ECNL RL STXCL G2013/14",
+   "p": [
+    0.664,
+    0.182,
+    0.153
+   ],
+   "pick": "H",
+   "s": [
+    2,
+    1
+   ]
   }
  },
  "u13g-4263-40551": {
@@ -136944,6 +137784,426 @@
    "pick": "H",
    "result": "H",
    "score": "4-0"
+  },
+  "1157976": {
+   "date": "2027-02-20",
+   "home": "Houstonians FC ECNL RL STXCL B2013/14",
+   "away": "MAFC ECNL RL STXCL B2013/14 Red",
+   "p": [
+    0.022,
+    0.043,
+    0.935
+   ],
+   "pick": "A",
+   "s": [
+    0,
+    4
+   ]
+  },
+  "1157977": {
+   "date": "2027-02-20",
+   "home": "CHALLENGE UNITED EAST ECNL RL STXCL B2013/14",
+   "away": "Cavalry ECNL RL STXCL B2013/14",
+   "p": [
+    0.553,
+    0.166,
+    0.281
+   ],
+   "pick": "H",
+   "s": [
+    3,
+    2
+   ]
+  },
+  "1157978": {
+   "date": "2027-02-20",
+   "home": "Dynamos ECNL RL STXCL B2013/14",
+   "away": "HTX West ECNL RL STXCL B2013/14",
+   "p": [
+    0.254,
+    0.189,
+    0.557
+   ],
+   "pick": "A",
+   "s": [
+    1,
+    2
+   ]
+  },
+  "1157979": {
+   "date": "2027-02-20",
+   "home": "RISE SC ECNL RL STXCL B2013/14",
+   "away": "Imperial SC ECNL RL STXCL B2013/14",
+   "p": [
+    0.529,
+    0.148,
+    0.322
+   ],
+   "pick": "H",
+   "s": [
+    4,
+    3
+   ]
+  },
+  "1157980": {
+   "date": "2027-02-27",
+   "home": "MAFC ECNL RL STXCL B2013/14 Red",
+   "away": "HTX West ECNL RL STXCL B2013/14",
+   "p": [
+    0.92,
+    0.055,
+    0.024
+   ],
+   "pick": "H",
+   "s": [
+    4,
+    0
+   ]
+  },
+  "1157981": {
+   "date": "2027-02-27",
+   "home": "Houstonians FC ECNL RL STXCL B2013/14",
+   "away": "Dynamos ECNL RL STXCL B2013/14",
+   "p": [
+    0.634,
+    0.155,
+    0.211
+   ],
+   "pick": "H",
+   "s": [
+    3,
+    1
+   ]
+  },
+  "1157982": {
+   "date": "2027-02-27",
+   "home": "Imperial SC ECNL RL STXCL B2013/14",
+   "away": "CHALLENGE UNITED EAST ECNL RL STXCL B2013/14",
+   "p": [
+    0.407,
+    0.149,
+    0.445
+   ],
+   "pick": "A",
+   "s": [
+    3,
+    4
+   ]
+  },
+  "1157983": {
+   "date": "2027-02-27",
+   "home": "RISE SC ECNL RL STXCL B2013/14",
+   "away": "Cavalry ECNL RL STXCL B2013/14",
+   "p": [
+    0.483,
+    0.18,
+    0.337
+   ],
+   "pick": "H",
+   "s": [
+    3,
+    2
+   ]
+  },
+  "1157984": {
+   "date": "2027-03-06",
+   "home": "CHALLENGE UNITED EAST ECNL RL STXCL B2013/14",
+   "away": "MAFC ECNL RL STXCL B2013/14 Red",
+   "p": [
+    0.033,
+    0.058,
+    0.909
+   ],
+   "pick": "A",
+   "s": [
+    0,
+    4
+   ]
+  },
+  "1157985": {
+   "date": "2027-03-06",
+   "home": "RISE SC ECNL RL STXCL B2013/14",
+   "away": "Dynamos ECNL RL STXCL B2013/14",
+   "p": [
+    0.637,
+    0.159,
+    0.205
+   ],
+   "pick": "H",
+   "s": [
+    3,
+    1
+   ]
+  },
+  "1157986": {
+   "date": "2027-03-06",
+   "home": "HTX West ECNL RL STXCL B2013/14",
+   "away": "Houstonians FC ECNL RL STXCL B2013/14",
+   "p": [
+    0.556,
+    0.177,
+    0.267
+   ],
+   "pick": "H",
+   "s": [
+    2,
+    1
+   ]
+  },
+  "1157987": {
+   "date": "2027-03-06",
+   "home": "Cavalry ECNL RL STXCL B2013/14",
+   "away": "Imperial SC ECNL RL STXCL B2013/14",
+   "p": [
+    0.519,
+    0.151,
+    0.33
+   ],
+   "pick": "H",
+   "s": [
+    3,
+    2
+   ]
+  },
+  "1157988": {
+   "date": "2027-04-03",
+   "home": "Cavalry ECNL RL STXCL B2013/14",
+   "away": "MAFC ECNL RL STXCL B2013/14 Red",
+   "p": [
+    0.026,
+    0.053,
+    0.921
+   ],
+   "pick": "A",
+   "s": [
+    0,
+    4
+   ]
+  },
+  "1157989": {
+   "date": "2027-04-03",
+   "home": "Imperial SC ECNL RL STXCL B2013/14",
+   "away": "Dynamos ECNL RL STXCL B2013/14",
+   "p": [
+    0.662,
+    0.132,
+    0.206
+   ],
+   "pick": "H",
+   "s": [
+    4,
+    2
+   ]
+  },
+  "1157990": {
+   "date": "2027-04-03",
+   "home": "CHALLENGE UNITED EAST ECNL RL STXCL B2013/14",
+   "away": "Houstonians FC ECNL RL STXCL B2013/14",
+   "p": [
+    0.57,
+    0.156,
+    0.273
+   ],
+   "pick": "H",
+   "s": [
+    3,
+    2
+   ]
+  },
+  "1157991": {
+   "date": "2027-04-03",
+   "home": "RISE SC ECNL RL STXCL B2013/14",
+   "away": "HTX West ECNL RL STXCL B2013/14",
+   "p": [
+    0.395,
+    0.197,
+    0.408
+   ],
+   "pick": "D",
+   "s": [
+    1,
+    2
+   ]
+  },
+  "1157992": {
+   "date": "2027-04-10",
+   "home": "CHALLENGE UNITED EAST ECNL RL STXCL B2013/14",
+   "away": "RISE SC ECNL RL STXCL B2013/14",
+   "p": [
+    0.549,
+    0.165,
+    0.286
+   ],
+   "pick": "H",
+   "s": [
+    3,
+    2
+   ]
+  },
+  "1157993": {
+   "date": "2027-04-10",
+   "home": "HTX West ECNL RL STXCL B2013/14",
+   "away": "Imperial SC ECNL RL STXCL B2013/14",
+   "p": [
+    0.597,
+    0.151,
+    0.253
+   ],
+   "pick": "H",
+   "s": [
+    3,
+    2
+   ]
+  },
+  "1157994": {
+   "date": "2027-04-10",
+   "home": "Cavalry ECNL RL STXCL B2013/14",
+   "away": "Houstonians FC ECNL RL STXCL B2013/14",
+   "p": [
+    0.488,
+    0.174,
+    0.338
+   ],
+   "pick": "H",
+   "s": [
+    3,
+    2
+   ]
+  },
+  "1157995": {
+   "date": "2027-04-10",
+   "home": "MAFC ECNL RL STXCL B2013/14 Red",
+   "away": "Dynamos ECNL RL STXCL B2013/14",
+   "p": [
+    0.981,
+    0.014,
+    0.005
+   ],
+   "pick": "H",
+   "s": [
+    5,
+    0
+   ]
+  },
+  "1157996": {
+   "date": "2027-04-17",
+   "home": "Dynamos ECNL RL STXCL B2013/14",
+   "away": "Cavalry ECNL RL STXCL B2013/14",
+   "p": [
+    0.318,
+    0.186,
+    0.496
+   ],
+   "pick": "A",
+   "s": [
+    1,
+    2
+   ]
+  },
+  "1157997": {
+   "date": "2027-04-17",
+   "home": "MAFC ECNL RL STXCL B2013/14 Red",
+   "away": "RISE SC ECNL RL STXCL B2013/14",
+   "p": [
+    0.96,
+    0.028,
+    0.012
+   ],
+   "pick": "H",
+   "s": [
+    5,
+    0
+   ]
+  },
+  "1157998": {
+   "date": "2027-04-17",
+   "home": "Imperial SC ECNL RL STXCL B2013/14",
+   "away": "Houstonians FC ECNL RL STXCL B2013/14",
+   "p": [
+    0.497,
+    0.146,
+    0.356
+   ],
+   "pick": "H",
+   "s": [
+    4,
+    3
+   ]
+  },
+  "1157999": {
+   "date": "2027-04-17",
+   "home": "HTX West ECNL RL STXCL B2013/14",
+   "away": "CHALLENGE UNITED EAST ECNL RL STXCL B2013/14",
+   "p": [
+    0.483,
+    0.186,
+    0.331
+   ],
+   "pick": "H",
+   "s": [
+    2,
+    1
+   ]
+  },
+  "1158000": {
+   "date": "2027-04-24",
+   "home": "MAFC ECNL RL STXCL B2013/14 Red",
+   "away": "Imperial SC ECNL RL STXCL B2013/14",
+   "p": [
+    0.985,
+    0.011,
+    0.005
+   ],
+   "pick": "H",
+   "s": [
+    7,
+    0
+   ]
+  },
+  "1158001": {
+   "date": "2027-04-24",
+   "home": "Houstonians FC ECNL RL STXCL B2013/14",
+   "away": "RISE SC ECNL RL STXCL B2013/14",
+   "p": [
+    0.47,
+    0.173,
+    0.358
+   ],
+   "pick": "H",
+   "s": [
+    3,
+    2
+   ]
+  },
+  "1158002": {
+   "date": "2027-04-24",
+   "home": "Dynamos ECNL RL STXCL B2013/14",
+   "away": "CHALLENGE UNITED EAST ECNL RL STXCL B2013/14",
+   "p": [
+    0.259,
+    0.167,
+    0.574
+   ],
+   "pick": "A",
+   "s": [
+    2,
+    3
+   ]
+  },
+  "1158003": {
+   "date": "2027-04-24",
+   "home": "HTX West ECNL RL STXCL B2013/14",
+   "away": "Cavalry ECNL RL STXCL B2013/14",
+   "p": [
+    0.539,
+    0.188,
+    0.273
+   ],
+   "pick": "H",
+   "s": [
+    2,
+    1
+   ]
   }
  },
  "u13b-4261-41130": {
@@ -137219,6 +138479,426 @@
    "pick": "H",
    "result": "D",
    "score": "1-1"
+  },
+  "1158004": {
+   "date": "2027-02-20",
+   "home": "LTFC ECNL RL STXCL B2013/14",
+   "away": "BTX Soccer Club ECNL RL STXCL B2013/14",
+   "p": [
+    0.899,
+    0.07,
+    0.03
+   ],
+   "pick": "H",
+   "s": [
+    3,
+    0
+   ]
+  },
+  "1158005": {
+   "date": "2027-02-20",
+   "home": "Rayados Pflugerville ECNL RL STXCL B2013/14",
+   "away": "FC Westlake North ECNL RL STXCL B2013/14",
+   "p": [
+    0.767,
+    0.121,
+    0.113
+   ],
+   "pick": "H",
+   "s": [
+    3,
+    1
+   ]
+  },
+  "1158006": {
+   "date": "2027-02-20",
+   "home": "TC Premier SC ECNL RL STXCL B2013/14",
+   "away": "Lonestar ATX NTH ECNL RL STXCL B2013/14 Gold",
+   "p": [
+    0.747,
+    0.14,
+    0.113
+   ],
+   "pick": "H",
+   "s": [
+    2,
+    1
+   ]
+  },
+  "1158007": {
+   "date": "2027-02-20",
+   "home": "Pflugerville FC ECNL RL STXCL B2013/14 Green",
+   "away": "FC Westlake Central ECNL RL STXCL B2013/14",
+   "p": [
+    0.591,
+    0.266,
+    0.143
+   ],
+   "pick": "H",
+   "s": [
+    1,
+    0
+   ]
+  },
+  "1158008": {
+   "date": "2027-02-27",
+   "home": "Lonestar ATX NTH ECNL RL STXCL B2013/14 Gold",
+   "away": "BTX Soccer Club ECNL RL STXCL B2013/14",
+   "p": [
+    0.533,
+    0.222,
+    0.244
+   ],
+   "pick": "H",
+   "s": [
+    2,
+    1
+   ]
+  },
+  "1158009": {
+   "date": "2027-02-27",
+   "home": "Pflugerville FC ECNL RL STXCL B2013/14 Green",
+   "away": "Rayados Pflugerville ECNL RL STXCL B2013/14",
+   "p": [
+    0.538,
+    0.229,
+    0.233
+   ],
+   "pick": "H",
+   "s": [
+    2,
+    1
+   ]
+  },
+  "1158010": {
+   "date": "2027-02-27",
+   "home": "FC Westlake Central ECNL RL STXCL B2013/14",
+   "away": "LTFC ECNL RL STXCL B2013/14",
+   "p": [
+    0.117,
+    0.188,
+    0.695
+   ],
+   "pick": "A",
+   "s": [
+    0,
+    2
+   ]
+  },
+  "1158011": {
+   "date": "2027-02-27",
+   "home": "FC Westlake North ECNL RL STXCL B2013/14",
+   "away": "TC Premier SC ECNL RL STXCL B2013/14",
+   "p": [
+    0.135,
+    0.142,
+    0.723
+   ],
+   "pick": "A",
+   "s": [
+    1,
+    3
+   ]
+  },
+  "1158012": {
+   "date": "2027-03-06",
+   "home": "BTX Soccer Club ECNL RL STXCL B2013/14",
+   "away": "TC Premier SC ECNL RL STXCL B2013/14",
+   "p": [
+    0.127,
+    0.17,
+    0.703
+   ],
+   "pick": "A",
+   "s": [
+    0,
+    2
+   ]
+  },
+  "1158013": {
+   "date": "2027-03-06",
+   "home": "Lonestar ATX NTH ECNL RL STXCL B2013/14 Gold",
+   "away": "Pflugerville FC ECNL RL STXCL B2013/14 Green",
+   "p": [
+    0.171,
+    0.218,
+    0.611
+   ],
+   "pick": "A",
+   "s": [
+    0,
+    1
+   ]
+  },
+  "1158014": {
+   "date": "2027-03-06",
+   "home": "FC Westlake Central ECNL RL STXCL B2013/14",
+   "away": "FC Westlake North ECNL RL STXCL B2013/14",
+   "p": [
+    0.522,
+    0.232,
+    0.246
+   ],
+   "pick": "H",
+   "s": [
+    2,
+    1
+   ]
+  },
+  "1158015": {
+   "date": "2027-03-06",
+   "home": "Rayados Pflugerville ECNL RL STXCL B2013/14",
+   "away": "LTFC ECNL RL STXCL B2013/14",
+   "p": [
+    0.196,
+    0.174,
+    0.63
+   ],
+   "pick": "A",
+   "s": [
+    1,
+    2
+   ]
+  },
+  "1158016": {
+   "date": "2027-04-03",
+   "home": "LTFC ECNL RL STXCL B2013/14",
+   "away": "TC Premier SC ECNL RL STXCL B2013/14",
+   "p": [
+    0.639,
+    0.18,
+    0.181
+   ],
+   "pick": "H",
+   "s": [
+    2,
+    1
+   ]
+  },
+  "1158017": {
+   "date": "2027-04-03",
+   "home": "BTX Soccer Club ECNL RL STXCL B2013/14",
+   "away": "Pflugerville FC ECNL RL STXCL B2013/14 Green",
+   "p": [
+    0.125,
+    0.218,
+    0.657
+   ],
+   "pick": "A",
+   "s": [
+    0,
+    1
+   ]
+  },
+  "1158018": {
+   "date": "2027-04-03",
+   "home": "FC Westlake North ECNL RL STXCL B2013/14",
+   "away": "Lonestar ATX NTH ECNL RL STXCL B2013/14 Gold",
+   "p": [
+    0.392,
+    0.203,
+    0.406
+   ],
+   "pick": "D",
+   "s": [
+    1,
+    2
+   ]
+  },
+  "1158019": {
+   "date": "2027-04-03",
+   "home": "Rayados Pflugerville ECNL RL STXCL B2013/14",
+   "away": "FC Westlake Central ECNL RL STXCL B2013/14",
+   "p": [
+    0.581,
+    0.219,
+    0.2
+   ],
+   "pick": "H",
+   "s": [
+    2,
+    1
+   ]
+  },
+  "1158020": {
+   "date": "2027-04-10",
+   "home": "TC Premier SC ECNL RL STXCL B2013/14",
+   "away": "Rayados Pflugerville ECNL RL STXCL B2013/14",
+   "p": [
+    0.552,
+    0.191,
+    0.258
+   ],
+   "pick": "H",
+   "s": [
+    2,
+    1
+   ]
+  },
+  "1158021": {
+   "date": "2027-04-10",
+   "home": "FC Westlake North ECNL RL STXCL B2013/14",
+   "away": "BTX Soccer Club ECNL RL STXCL B2013/14",
+   "p": [
+    0.486,
+    0.218,
+    0.296
+   ],
+   "pick": "H",
+   "s": [
+    2,
+    1
+   ]
+  },
+  "1158022": {
+   "date": "2027-04-10",
+   "home": "FC Westlake Central ECNL RL STXCL B2013/14",
+   "away": "Lonestar ATX NTH ECNL RL STXCL B2013/14 Gold",
+   "p": [
+    0.45,
+    0.259,
+    0.291
+   ],
+   "pick": "H",
+   "s": [
+    1,
+    0
+   ]
+  },
+  "1158023": {
+   "date": "2027-04-10",
+   "home": "LTFC ECNL RL STXCL B2013/14",
+   "away": "Pflugerville FC ECNL RL STXCL B2013/14 Green",
+   "p": [
+    0.545,
+    0.242,
+    0.213
+   ],
+   "pick": "H",
+   "s": [
+    1,
+    0
+   ]
+  },
+  "1158024": {
+   "date": "2027-04-17",
+   "home": "Pflugerville FC ECNL RL STXCL B2013/14 Green",
+   "away": "FC Westlake North ECNL RL STXCL B2013/14",
+   "p": [
+    0.777,
+    0.14,
+    0.084
+   ],
+   "pick": "H",
+   "s": [
+    2,
+    0
+   ]
+  },
+  "1158025": {
+   "date": "2027-04-17",
+   "home": "Lonestar ATX NTH ECNL RL STXCL B2013/14 Gold",
+   "away": "LTFC ECNL RL STXCL B2013/14",
+   "p": [
+    0.08,
+    0.116,
+    0.804
+   ],
+   "pick": "A",
+   "s": [
+    1,
+    3
+   ]
+  },
+  "1158026": {
+   "date": "2027-04-17",
+   "home": "Rayados Pflugerville ECNL RL STXCL B2013/14",
+   "away": "BTX Soccer Club ECNL RL STXCL B2013/14",
+   "p": [
+    0.745,
+    0.146,
+    0.109
+   ],
+   "pick": "H",
+   "s": [
+    2,
+    1
+   ]
+  },
+  "1158027": {
+   "date": "2027-04-17",
+   "home": "TC Premier SC ECNL RL STXCL B2013/14",
+   "away": "FC Westlake Central ECNL RL STXCL B2013/14",
+   "p": [
+    0.638,
+    0.21,
+    0.152
+   ],
+   "pick": "H",
+   "s": [
+    1,
+    0
+   ]
+  },
+  "1158028": {
+   "date": "2027-04-24",
+   "home": "BTX Soccer Club ECNL RL STXCL B2013/14",
+   "away": "FC Westlake Central ECNL RL STXCL B2013/14",
+   "p": [
+    0.287,
+    0.292,
+    0.421
+   ],
+   "pick": "A",
+   "s": [
+    0,
+    1
+   ]
+  },
+  "1158029": {
+   "date": "2027-04-24",
+   "home": "Lonestar ATX NTH ECNL RL STXCL B2013/14 Gold",
+   "away": "Rayados Pflugerville ECNL RL STXCL B2013/14",
+   "p": [
+    0.246,
+    0.187,
+    0.568
+   ],
+   "pick": "A",
+   "s": [
+    1,
+    2
+   ]
+  },
+  "1158030": {
+   "date": "2027-04-24",
+   "home": "TC Premier SC ECNL RL STXCL B2013/14",
+   "away": "Pflugerville FC ECNL RL STXCL B2013/14 Green",
+   "p": [
+    0.385,
+    0.264,
+    0.351
+   ],
+   "pick": "H",
+   "s": [
+    1,
+    0
+   ]
+  },
+  "1158031": {
+   "date": "2027-04-24",
+   "home": "LTFC ECNL RL STXCL B2013/14",
+   "away": "FC Westlake North ECNL RL STXCL B2013/14",
+   "p": [
+    0.926,
+    0.049,
+    0.025
+   ],
+   "pick": "H",
+   "s": [
+    4,
+    0
+   ]
   }
  },
  "u13b-4273-40437": {
