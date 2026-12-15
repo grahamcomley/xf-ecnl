@@ -6316,6 +6316,44 @@
   ]
  },
  {
+  "conf": "u16b-4275-40458",
+  "name": "ECNL Boys Heartland",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 132391,
+    "team": "Sporting Iowa Central",
+    "ours": [
+     12,
+     18
+    ],
+    "ecnl": [
+     11,
+     15
+    ]
+   }
+  ]
+ },
+ {
+  "conf": "u16b-4275-40452",
+  "name": "ECNL Boys Heartland",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 81717,
+    "team": "Kansas City Athletics",
+    "ours": [
+     2,
+     0
+    ],
+    "ecnl": [
+     1,
+     0
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u16b-4276-40470",
   "name": "ECNL Boys Mid-America",
   "ours": [
@@ -18235,37 +18273,6 @@
    88764,
    44311,
    114297
-  ]
- },
- {
-  "conf": "u17g-4300-40777",
-  "name": "ECNL RL Girls Golden State",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 81074,
-    "team": "San Juan SC",
-    "ours": [
-     12,
-     26
-    ],
-    "ecnl": [
-     11,
-     23
-    ]
-   },
-   {
-    "id": 88764,
-    "team": "COSC",
-    "ours": [
-     11,
-     3
-    ],
-    "ecnl": [
-     10,
-     3
-    ]
-   }
   ]
  },
  {
