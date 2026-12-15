@@ -4384,37 +4384,6 @@
   ]
  },
  {
-  "conf": "u14b-4347-40630",
-  "name": "ECNL RL Boys Frontier",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 135557,
-    "team": "Arkansas Rising",
-    "ours": [
-     15,
-     37
-    ],
-    "ecnl": [
-     14,
-     34
-    ]
-   },
-   {
-    "id": 135727,
-    "team": "Broken Arrow Soccer Club",
-    "ours": [
-     13,
-     12
-    ],
-    "ecnl": [
-     12,
-     12
-    ]
-   }
-  ]
- },
- {
   "conf": "u14b-4348-41601",
   "name": "ECNL RL Boys Golden State",
   "ours": [
@@ -4780,37 +4749,6 @@
    133755,
    133572,
    113765
-  ]
- },
- {
-  "conf": "u14b-4358-40732",
-  "name": "ECNL RL Boys Southwest",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 133573,
-    "team": "CDA Slammers FC ECNL Rl B2012/13 White",
-    "ours": [
-     7,
-     19
-    ],
-    "ecnl": [
-     6,
-     16
-    ]
-   },
-   {
-    "id": 135604,
-    "team": "Sporting California USA NAVY",
-    "ours": [
-     9,
-     4
-    ],
-    "ecnl": [
-     8,
-     4
-    ]
-   }
   ]
  },
  {
@@ -5566,37 +5504,6 @@
   ]
  },
  {
-  "conf": "u15b-4340-41813",
-  "name": "ECNL RL Boys New England",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 68987,
-    "team": "FC Stars",
-    "ours": [
-     1,
-     1
-    ],
-    "ecnl": [
-     0,
-     0
-    ]
-   },
-   {
-    "id": 96820,
-    "team": "Connecticut FC United",
-    "ours": [
-     2,
-     1
-    ],
-    "ecnl": [
-     1,
-     0
-    ]
-   }
-  ]
- },
- {
   "conf": "u15b-4341-40709",
   "name": "ECNL RL Boys Northeast",
   "ours": [
@@ -5621,45 +5528,6 @@
   ]
  },
  {
-  "conf": "u15b-4341-40703",
-  "name": "ECNL RL Boys Northeast",
-  "ours": [
-   133944,
-   134074,
-   134446,
-   133733,
-   76297,
-   133335
-  ],
-  "ecnl": [
-   133944,
-   134446,
-   134074,
-   133733,
-   76297,
-   133335
-  ]
- },
- {
-  "conf": "u15b-4341-40703",
-  "name": "ECNL RL Boys Northeast",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 134074,
-    "team": "BWP Football Academy",
-    "ours": [
-     1,
-     3
-    ],
-    "ecnl": [
-     0,
-     0
-    ]
-   }
-  ]
- },
- {
   "conf": "u15b-4341-40697",
   "name": "ECNL RL Boys Northeast",
   "ours": [
@@ -5675,27 +5543,8 @@
    114953,
    136447,
    96585,
-   137890,
-   134218
-  ]
- },
- {
-  "conf": "u15b-4341-40697",
-  "name": "ECNL RL Boys Northeast",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 96585,
-    "team": "Eastern FC",
-    "ours": [
-     1,
-     0
-    ],
-    "ecnl": [
-     0,
-     0
-    ]
-   }
+   134218,
+   137890
   ]
  },
  {
@@ -6467,22 +6316,6 @@
   ]
  },
  {
-  "conf": "u16b-4275-40458",
-  "name": "ECNL Boys Heartland",
-  "kind": "adjusted",
-  "teams": {
-   "80773": 1
-  }
- },
- {
-  "conf": "u16b-4275-40452",
-  "name": "ECNL Boys Heartland",
-  "kind": "adjusted",
-  "teams": {
-   "116975": -2
-  }
- },
- {
   "conf": "u16b-4276-40470",
   "name": "ECNL Boys Mid-America",
   "ours": [
@@ -6598,50 +6431,12 @@
    84145
   ],
   "ecnl": [
-   117478,
    70075,
+   117478,
    134842,
    114493,
    84145,
    135303
-  ]
- },
- {
-  "conf": "u16b-4281-40500",
-  "name": "ECNL Boys New England",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 70075,
-    "team": "Manhattan SC",
-    "ours": [
-     2,
-     4
-    ],
-    "ecnl": [
-     1,
-     1
-    ]
-   }
-  ]
- },
- {
-  "conf": "u16b-4281-40494",
-  "name": "ECNL Boys New England",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 134880,
-    "team": "Select",
-    "ours": [
-     2,
-     0
-    ],
-    "ecnl": [
-     1,
-     0
-    ]
-   }
   ]
  },
  {
@@ -8443,43 +8238,12 @@
    133629
   ],
   "ecnl": [
+   96822,
+   57867,
    60788,
    133629,
    134887,
-   94756,
-   96822,
-   57867
-  ]
- },
- {
-  "conf": "u17b-4340-41814",
-  "name": "ECNL RL Boys New England",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 96822,
-    "team": "Connecticut FC United",
-    "ours": [
-     2,
-     2
-    ],
-    "ecnl": [
-     1,
-     1
-    ]
-   },
-   {
-    "id": 57867,
-    "team": "FC Stars",
-    "ours": [
-     1,
-     1
-    ],
-    "ecnl": [
-     0,
-     0
-    ]
-   }
+   94756
   ]
  },
  {
