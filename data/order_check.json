@@ -8265,11 +8265,30 @@
   ]
  },
  {
+  "conf": "u17b-4340-41818",
+  "name": "ECNL RL Boys New England",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 70074,
+    "team": "Manhattan SC",
+    "ours": [
+     2,
+     3
+    ],
+    "ecnl": [
+     1,
+     0
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u17b-4340-41814",
   "name": "ECNL RL Boys New England",
   "ours": [
-   134887,
    94756,
+   134887,
    96822,
    57867,
    60788,
@@ -8285,27 +8304,53 @@
   ]
  },
  {
+  "conf": "u17b-4340-41814",
+  "name": "ECNL RL Boys New England",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 134887,
+    "team": "Select",
+    "ours": [
+     2,
+     3
+    ],
+    "ecnl": [
+     1,
+     3
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u17b-4341-40711",
   "name": "ECNL RL Boys Northeast",
-  "ours": [
-   113945,
-   134287,
-   133157,
-   94906,
-   129981,
-   115511,
-   96963,
-   113710
-  ],
-  "ecnl": [
-   134287,
-   113945,
-   133157,
-   94906,
-   129981,
-   115511,
-   96963,
-   113710
+  "kind": "points",
+  "teams": [
+   {
+    "id": 134287,
+    "team": "FC Europa",
+    "ours": [
+     2,
+     6
+    ],
+    "ecnl": [
+     1,
+     3
+    ]
+   },
+   {
+    "id": 113710,
+    "team": "Eagle FC",
+    "ours": [
+     2,
+     0
+    ],
+    "ecnl": [
+     1,
+     0
+    ]
+   }
   ]
  },
  {
@@ -11107,9 +11152,9 @@
    136388,
    134716,
    135463,
-   135869,
-   97877,
    136398,
+   97877,
+   135869,
    114843,
    133071,
    135403,
@@ -11130,6 +11175,61 @@
    135989,
    135870,
    136398
+  ]
+ },
+ {
+  "conf": "u12g-4371-41754",
+  "name": "Pre-ECNL Girls Frontier",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 136388,
+    "team": "FC Wichita Red Pre-ECNL G2014/15",
+    "ours": [
+     11,
+     26
+    ],
+    "ecnl": [
+     10,
+     23
+    ]
+   },
+   {
+    "id": 135869,
+    "team": "Kansas City Surf Blue Pre-ECNL G2014/15",
+    "ours": [
+     10,
+     14
+    ],
+    "ecnl": [
+     9,
+     14
+    ]
+   },
+   {
+    "id": 136398,
+    "team": "FC Wichita Navy Pre-ECNL G2014/15",
+    "ours": [
+     10,
+     16
+    ],
+    "ecnl": [
+     9,
+     13
+    ]
+   },
+   {
+    "id": 135870,
+    "team": "Kansas City Surf Pre-ECNL G2014/15",
+    "ours": [
+     10,
+     0
+    ],
+    "ecnl": [
+     9,
+     0
+    ]
+   }
   ]
  },
  {
@@ -12127,15 +12227,6 @@
    136102,
    114517
   ]
- },
- {
-  "conf": "u13g-4304-40785",
-  "name": "ECNL RL Girls Heartland",
-  "kind": "adjusted",
-  "teams": {
-   "134830": -3,
-   "134828": 3
-  }
  },
  {
   "conf": "u13g-4307-41208",
@@ -15035,11 +15126,11 @@
    112166,
    132116,
    133369,
+   135589,
    131540,
    134913,
    97350,
    95049,
-   135589,
    132911,
    95109,
    133668,
@@ -15066,6 +15157,37 @@
    94494,
    94633,
    132116
+  ]
+ },
+ {
+  "conf": "u15g-4306-40805",
+  "name": "ECNL RL Girls Mountain",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 135589,
+    "team": "El Paso Locomotive FC",
+    "ours": [
+     3,
+     5
+    ],
+    "ecnl": [
+     2,
+     2
+    ]
+   },
+   {
+    "id": 94633,
+    "team": "Colorado Storm North",
+    "ours": [
+     18,
+     0
+    ],
+    "ecnl": [
+     17,
+     0
+    ]
+   }
   ]
  },
  {
@@ -17142,6 +17264,37 @@
    59603,
    69653,
    131846
+  ]
+ },
+ {
+  "conf": "u16g-4313-41480",
+  "name": "ECNL RL Girls Ohio Valley",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 112808,
+    "team": "Lexington Sporting Club Academy",
+    "ours": [
+     3,
+     6
+    ],
+    "ecnl": [
+     2,
+     3
+    ]
+   },
+   {
+    "id": 133003,
+    "team": "Racing Louisville Academy",
+    "ours": [
+     3,
+     1
+    ],
+    "ecnl": [
+     2,
+     1
+    ]
+   }
   ]
  },
  {
