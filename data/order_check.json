@@ -9682,15 +9682,52 @@
   ]
  },
  {
+  "conf": "u19b-4340-41819",
+  "name": "ECNL RL Boys New England",
+  "ours": [
+   82537,
+   57891,
+   116998,
+   135056,
+   57801
+  ],
+  "ecnl": [
+   82537,
+   116998,
+   135056,
+   57891,
+   57801
+  ]
+ },
+ {
+  "conf": "u19b-4340-41819",
+  "name": "ECNL RL Boys New England",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 57891,
+    "team": "Manhattan SC",
+    "ours": [
+     2,
+     4
+    ],
+    "ecnl": [
+     1,
+     1
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u19b-4340-41815",
   "name": "ECNL RL Boys New England",
   "ours": [
-   96823,
-   134888,
    57868,
+   96823,
    57881,
    94757,
-   133858
+   133858,
+   134888
   ],
   "ecnl": [
    94757,
@@ -9699,6 +9736,49 @@
    57868,
    57881,
    134888
+  ]
+ },
+ {
+  "conf": "u19b-4340-41815",
+  "name": "ECNL RL Boys New England",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 96823,
+    "team": "Connecticut FC United",
+    "ours": [
+     2,
+     3
+    ],
+    "ecnl": [
+     1,
+     3
+    ]
+   },
+   {
+    "id": 57868,
+    "team": "FC Stars",
+    "ours": [
+     1,
+     3
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   },
+   {
+    "id": 134888,
+    "team": "Select",
+    "ours": [
+     1,
+     0
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   }
   ]
  },
  {
