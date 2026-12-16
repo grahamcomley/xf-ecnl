@@ -9713,43 +9713,6 @@
   ]
  },
  {
-  "conf": "u19b-4340-41819",
-  "name": "ECNL RL Boys New England",
-  "ours": [
-   82537,
-   57891,
-   116998,
-   135056,
-   57801
-  ],
-  "ecnl": [
-   82537,
-   116998,
-   135056,
-   57891,
-   57801
-  ]
- },
- {
-  "conf": "u19b-4340-41819",
-  "name": "ECNL RL Boys New England",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 57891,
-    "team": "Manhattan SC",
-    "ours": [
-     2,
-     4
-    ],
-    "ecnl": [
-     1,
-     1
-    ]
-   }
-  ]
- },
- {
   "conf": "u19b-4340-41815",
   "name": "ECNL RL Boys New England",
   "ours": [
@@ -9763,53 +9726,10 @@
   "ecnl": [
    94757,
    133858,
-   96823,
+   134888,
    57868,
-   57881,
-   134888
-  ]
- },
- {
-  "conf": "u19b-4340-41815",
-  "name": "ECNL RL Boys New England",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 96823,
-    "team": "Connecticut FC United",
-    "ours": [
-     2,
-     3
-    ],
-    "ecnl": [
-     1,
-     3
-    ]
-   },
-   {
-    "id": 57868,
-    "team": "FC Stars",
-    "ours": [
-     1,
-     3
-    ],
-    "ecnl": [
-     0,
-     0
-    ]
-   },
-   {
-    "id": 134888,
-    "team": "Select",
-    "ours": [
-     1,
-     0
-    ],
-    "ecnl": [
-     0,
-     0
-    ]
-   }
+   96823,
+   57881
   ]
  },
  {
@@ -11278,69 +11198,14 @@
    136388,
    134716,
    135463,
-   135869,
    97877,
+   135869,
    114843,
    133071,
    135403,
    135989,
    135870,
    136398
-  ]
- },
- {
-  "conf": "u12g-4371-41754",
-  "name": "Pre-ECNL Girls Frontier",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 136388,
-    "team": "FC Wichita Red Pre-ECNL G2014/15",
-    "ours": [
-     11,
-     26
-    ],
-    "ecnl": [
-     10,
-     23
-    ]
-   },
-   {
-    "id": 135869,
-    "team": "Kansas City Surf Blue Pre-ECNL G2014/15",
-    "ours": [
-     10,
-     14
-    ],
-    "ecnl": [
-     9,
-     14
-    ]
-   },
-   {
-    "id": 136398,
-    "team": "FC Wichita Navy Pre-ECNL G2014/15",
-    "ours": [
-     10,
-     16
-    ],
-    "ecnl": [
-     9,
-     13
-    ]
-   },
-   {
-    "id": 135870,
-    "team": "Kansas City Surf Pre-ECNL G2014/15",
-    "ours": [
-     10,
-     0
-    ],
-    "ecnl": [
-     9,
-     0
-    ]
-   }
   ]
  },
  {
@@ -15260,57 +15125,14 @@
    134913,
    131540,
    97350,
-   95049,
    135589,
+   95049,
    132911,
    95109,
    133668,
    94494,
    94633,
    132116
-  ]
- },
- {
-  "conf": "u15g-4306-40805",
-  "name": "ECNL RL Girls Mountain",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 133041,
-    "team": "Colorado Storm Central",
-    "ours": [
-     17,
-     35
-    ],
-    "ecnl": [
-     16,
-     32
-    ]
-   },
-   {
-    "id": 135589,
-    "team": "El Paso Locomotive FC",
-    "ours": [
-     4,
-     5
-    ],
-    "ecnl": [
-     2,
-     2
-    ]
-   },
-   {
-    "id": 94633,
-    "team": "Colorado Storm North",
-    "ours": [
-     18,
-     0
-    ],
-    "ecnl": [
-     17,
-     0
-    ]
-   }
   ]
  },
  {
