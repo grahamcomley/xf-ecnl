@@ -20370,6 +20370,37 @@
   ]
  },
  {
+  "conf": "u19g-4304-40796",
+  "name": "ECNL RL Girls Heartland",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 101590,
+    "team": "Kansas Rush Gold",
+    "ours": [
+     16,
+     43
+    ],
+    "ecnl": [
+     15,
+     40
+    ]
+   },
+   {
+    "id": 132716,
+    "team": "Toca Fusion Elite",
+    "ours": [
+     15,
+     23
+    ],
+    "ecnl": [
+     14,
+     23
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u19g-4305-40802",
   "name": "ECNL RL Girls Mid-America",
   "ours": [
