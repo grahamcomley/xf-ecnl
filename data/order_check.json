@@ -7988,6 +7988,64 @@
   ]
  },
  {
+  "conf": "u17b-4281-40501",
+  "name": "ECNL Boys New England",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 134840,
+    "team": "East Meadow Soccer Club",
+    "ours": [
+     3,
+     1
+    ],
+    "ecnl": [
+     2,
+     1
+    ]
+   }
+  ]
+ },
+ {
+  "conf": "u17b-4281-40495",
+  "name": "ECNL Boys New England",
+  "ours": [
+   60787,
+   60702,
+   58274,
+   46889,
+   134881,
+   116952
+  ],
+  "ecnl": [
+   60787,
+   58274,
+   60702,
+   46889,
+   134881,
+   116952
+  ]
+ },
+ {
+  "conf": "u17b-4281-40495",
+  "name": "ECNL Boys New England",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 60702,
+    "team": "SUSA FC ACADEMY",
+    "ours": [
+     3,
+     6
+    ],
+    "ecnl": [
+     2,
+     3
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u17b-4282-40507",
   "name": "ECNL Boys North Atlantic",
   "ours": [
