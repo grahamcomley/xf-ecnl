@@ -5074,44 +5074,6 @@
   ]
  },
  {
-  "conf": "u15b-4281-40499",
-  "name": "ECNL Boys New England",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 134843,
-    "team": "East Meadow Soccer Club",
-    "ours": [
-     2,
-     3
-    ],
-    "ecnl": [
-     1,
-     3
-    ]
-   }
-  ]
- },
- {
-  "conf": "u15b-4281-40493",
-  "name": "ECNL Boys New England",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 95339,
-    "team": "SUSA FC ACADEMY",
-    "ours": [
-     3,
-     6
-    ],
-    "ecnl": [
-     2,
-     3
-    ]
-   }
-  ]
- },
- {
   "conf": "u15b-4282-40505",
   "name": "ECNL Boys North Atlantic",
   "ours": [
@@ -6458,64 +6420,6 @@
   ]
  },
  {
-  "conf": "u16b-4281-40500",
-  "name": "ECNL Boys New England",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 134842,
-    "team": "East Meadow Soccer Club",
-    "ours": [
-     3,
-     2
-    ],
-    "ecnl": [
-     2,
-     2
-    ]
-   }
-  ]
- },
- {
-  "conf": "u16b-4281-40494",
-  "name": "ECNL Boys New England",
-  "ours": [
-   82496,
-   69505,
-   68685,
-   116953,
-   69751,
-   134880
-  ],
-  "ecnl": [
-   69505,
-   82496,
-   68685,
-   116953,
-   69751,
-   134880
-  ]
- },
- {
-  "conf": "u16b-4281-40494",
-  "name": "ECNL Boys New England",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 82496,
-    "team": "SUSA FC ACADEMY",
-    "ours": [
-     3,
-     7
-    ],
-    "ecnl": [
-     2,
-     4
-    ]
-   }
-  ]
- },
- {
   "conf": "u16b-4282-40506",
   "name": "ECNL Boys North Atlantic",
   "ours": [
@@ -7488,9 +7392,9 @@
    82201
   ],
   "ecnl": [
+   131457,
    69008,
    134180,
-   131457,
    68840,
    131904,
    131808,
@@ -7500,15 +7404,6 @@
    129035,
    82201
   ]
- },
- {
-  "conf": "u16b-4355-40722",
-  "name": "ECNL RL Boys Southeast",
-  "kind": "adjusted",
-  "teams": {
-   "69008": 3,
-   "131457": -3
-  }
  },
  {
   "conf": "u16b-4356-40746",
@@ -7894,64 +7789,6 @@
   ]
  },
  {
-  "conf": "u17b-4281-40501",
-  "name": "ECNL Boys New England",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 134840,
-    "team": "East Meadow Soccer Club",
-    "ours": [
-     3,
-     1
-    ],
-    "ecnl": [
-     2,
-     1
-    ]
-   }
-  ]
- },
- {
-  "conf": "u17b-4281-40495",
-  "name": "ECNL Boys New England",
-  "ours": [
-   60787,
-   60702,
-   58274,
-   46889,
-   134881,
-   116952
-  ],
-  "ecnl": [
-   60787,
-   58274,
-   60702,
-   46889,
-   134881,
-   116952
-  ]
- },
- {
-  "conf": "u17b-4281-40495",
-  "name": "ECNL Boys New England",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 60702,
-    "team": "SUSA FC ACADEMY",
-    "ours": [
-     3,
-     6
-    ],
-    "ecnl": [
-     2,
-     3
-    ]
-   }
-  ]
- },
- {
   "conf": "u17b-4282-40507",
   "name": "ECNL Boys North Atlantic",
   "ours": [
@@ -8331,42 +8168,6 @@
    136506,
    134354,
    117284
-  ]
- },
- {
-  "conf": "u17b-4339-40741",
-  "name": "ECNL RL Boys Twin Cities",
-  "ours": [
-   120364,
-   119457,
-   119263,
-   112879,
-   136506,
-   137616,
-   137628,
-   138737,
-   119349,
-   119075,
-   119251,
-   137507,
-   137501,
-   119128
-  ],
-  "ecnl": [
-   120364,
-   119457,
-   119263,
-   112879,
-   136506,
-   137616,
-   119349,
-   119075,
-   119251,
-   137507,
-   137501,
-   119128,
-   137628,
-   138737
   ]
  },
  {
@@ -9819,12 +9620,12 @@
   "conf": "u19b-4342-40688",
   "name": "ECNL RL Boys North Atlantic",
   "ours": [
+   134979,
    131787,
    133149,
    134205,
    134284,
    134948,
-   134979,
    135496,
    55386,
    57855,
@@ -9849,6 +9650,37 @@
    82613,
    133149,
    57971
+  ]
+ },
+ {
+  "conf": "u19b-4342-40688",
+  "name": "ECNL RL Boys North Atlantic",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 134979,
+    "team": "Philadelphia Ukrainian Nationals",
+    "ours": [
+     1,
+     3
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   },
+   {
+    "id": 82613,
+    "team": "SJEBFC",
+    "ours": [
+     1,
+     0
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   }
   ]
  },
  {
@@ -12029,37 +11861,6 @@
    132024,
    132025,
    112977
-  ]
- },
- {
-  "conf": "u13g-4296-40749",
-  "name": "ECNL RL Girls Carolinas",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 132024,
-    "team": "NCFC Youth Elite",
-    "ours": [
-     12,
-     31
-    ],
-    "ecnl": [
-     11,
-     28
-    ]
-   },
-   {
-    "id": 132025,
-    "team": "NCFC Youth Premier",
-    "ours": [
-     11,
-     16
-    ],
-    "ecnl": [
-     10,
-     16
-    ]
-   }
   ]
  },
  {
@@ -17473,10 +17274,10 @@
   "name": "ECNL RL Girls North Atlantic League Cup",
   "ours": [
    131608,
-   135490,
    135186,
-   74777,
-   128284
+   135490,
+   128284,
+   74777
   ],
   "ecnl": [
    131608,
@@ -17484,6 +17285,37 @@
    128284,
    135186,
    74777
+  ]
+ },
+ {
+  "conf": "u16g-4405-41925",
+  "name": "ECNL RL Girls North Atlantic League Cup",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 128284,
+    "team": "PDA White",
+    "ours": [
+     2,
+     1
+    ],
+    "ecnl": [
+     1,
+     0
+    ]
+   },
+   {
+    "id": 135186,
+    "team": "Bethesda SC",
+    "ours": [
+     1,
+     1
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   }
   ]
  },
  {
@@ -18455,43 +18287,12 @@
    137133
   ],
   "ecnl": [
-   45365,
    101589,
+   45365,
    131849,
    130720,
    137133,
    132718
-  ]
- },
- {
-  "conf": "u17g-4304-40795",
-  "name": "ECNL RL Girls Heartland",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 101589,
-    "team": "Kansas Rush Gold",
-    "ours": [
-     16,
-     31
-    ],
-    "ecnl": [
-     15,
-     28
-    ]
-   },
-   {
-    "id": 132718,
-    "team": "Toca Fusion Elite",
-    "ours": [
-     16,
-     28
-    ],
-    "ecnl": [
-     15,
-     28
-    ]
-   }
   ]
  },
  {
