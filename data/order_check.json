@@ -12170,6 +12170,37 @@
   ]
  },
  {
+  "conf": "u13g-4296-40749",
+  "name": "ECNL RL Girls Carolinas",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 132024,
+    "team": "NCFC Youth Elite",
+    "ours": [
+     12,
+     31
+    ],
+    "ecnl": [
+     11,
+     28
+    ]
+   },
+   {
+    "id": 132025,
+    "team": "NCFC Youth Premier",
+    "ours": [
+     11,
+     16
+    ],
+    "ecnl": [
+     10,
+     16
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u13g-4297-40988",
   "name": "ECNL RL Girls Florida",
   "ours": [
