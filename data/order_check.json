@@ -8209,25 +8209,6 @@
   ]
  },
  {
-  "conf": "u17b-4340-41818",
-  "name": "ECNL RL Boys New England",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 135059,
-    "team": "East Meadow Soccer Club",
-    "ours": [
-     3,
-     3
-    ],
-    "ecnl": [
-     2,
-     0
-    ]
-   }
-  ]
- },
- {
   "conf": "u17b-4340-41814",
   "name": "ECNL RL Boys New England",
   "ours": [
@@ -8245,25 +8226,6 @@
    60788,
    133629,
    134887
-  ]
- },
- {
-  "conf": "u17b-4340-41814",
-  "name": "ECNL RL Boys New England",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 133629,
-    "team": "SUSA FC ACADEMY",
-    "ours": [
-     3,
-     0
-    ],
-    "ecnl": [
-     2,
-     0
-    ]
-   }
   ]
  },
  {
@@ -8773,46 +8735,15 @@
    133689,
    133562,
    132996,
+   133695,
    110507,
    134585,
    131964,
-   133695,
    113074,
    132519,
    135281,
    131517,
    91203
-  ]
- },
- {
-  "conf": "u17b-4354-41632",
-  "name": "ECNL RL Boys Southern Cal",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 110507,
-    "team": "Rebels SC ECNL RL SoCal B2009/10 Blue",
-    "ours": [
-     8,
-     6
-    ],
-    "ecnl": [
-     7,
-     6
-    ]
-   },
-   {
-    "id": 133695,
-    "team": "LAFC So Cal ECNL RL S.Cal B2009/10 WHITE",
-    "ours": [
-     10,
-     9
-    ],
-    "ecnl": [
-     9,
-     6
-    ]
-   }
   ]
  },
  {
@@ -19054,39 +18985,8 @@
    128285,
    131597,
    135493,
-   59671,
-   135176
-  ]
- },
- {
-  "conf": "u17g-4404-41519",
-  "name": "ECNL Girls North Atlantic League Cup",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 128285,
-    "team": "PDA White",
-    "ours": [
-     2,
-     1
-    ],
-    "ecnl": [
-     1,
-     1
-    ]
-   },
-   {
-    "id": 135176,
-    "team": "Bethesda SC",
-    "ours": [
-     2,
-     3
-    ],
-    "ecnl": [
-     1,
-     0
-    ]
-   }
+   135176,
+   59671
   ]
  },
  {
