@@ -8247,6 +8247,25 @@
   ]
  },
  {
+  "conf": "u17b-4340-41818",
+  "name": "ECNL RL Boys New England",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 135059,
+    "team": "East Meadow Soccer Club",
+    "ours": [
+     3,
+     3
+    ],
+    "ecnl": [
+     2,
+     0
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u17b-4340-41814",
   "name": "ECNL RL Boys New England",
   "ours": [
@@ -8264,6 +8283,25 @@
    60788,
    133629,
    134887
+  ]
+ },
+ {
+  "conf": "u17b-4340-41814",
+  "name": "ECNL RL Boys New England",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 133629,
+    "team": "SUSA FC ACADEMY",
+    "ours": [
+     3,
+     0
+    ],
+    "ecnl": [
+     2,
+     0
+    ]
+   }
   ]
  },
  {
@@ -9712,51 +9750,20 @@
    82613
   ],
   "ecnl": [
+   134979,
    80785,
    134205,
    57855,
    59789,
    134948,
    135496,
-   134979,
    55386,
    131787,
    134284,
    81408,
-   82613,
    133149,
-   57971
-  ]
- },
- {
-  "conf": "u19b-4342-40688",
-  "name": "ECNL RL Boys North Atlantic",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 134979,
-    "team": "Philadelphia Ukrainian Nationals",
-    "ours": [
-     1,
-     3
-    ],
-    "ecnl": [
-     0,
-     0
-    ]
-   },
-   {
-    "id": 82613,
-    "team": "SJEBFC",
-    "ours": [
-     1,
-     0
-    ],
-    "ecnl": [
-     0,
-     0
-    ]
-   }
+   57971,
+   82613
   ]
  },
  {
