@@ -478,8 +478,8 @@
    134260,
    136469,
    136543,
-   134457,
    136651,
+   134457,
    133341,
    136468
   ],
@@ -494,6 +494,37 @@
    136468,
    131008,
    134260
+  ]
+ },
+ {
+  "conf": "u11b-4365-41498",
+  "name": "Pre-ECNL Boys Northeast - North",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 134457,
+    "team": "Fox Soccer Academy Premier Pre-ECNL 2015/16",
+    "ours": [
+     10,
+     6
+    ],
+    "ecnl": [
+     9,
+     6
+    ]
+   },
+   {
+    "id": 136651,
+    "team": "Eastern FC Pre-ECNL RL B2015/16",
+    "ours": [
+     9,
+     7
+    ],
+    "ecnl": [
+     8,
+     4
+    ]
+   }
   ]
  },
  {
