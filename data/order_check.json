@@ -5484,44 +5484,6 @@
   ]
  },
  {
-  "conf": "u15b-4340-41816",
-  "name": "ECNL RL Boys New England",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 135063,
-    "team": "East Meadow Soccer Club",
-    "ours": [
-     2,
-     6
-    ],
-    "ecnl": [
-     1,
-     3
-    ]
-   }
-  ]
- },
- {
-  "conf": "u15b-4340-41813",
-  "name": "ECNL RL Boys New England",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 133860,
-    "team": "SUSA FC ACADEMY",
-    "ours": [
-     3,
-     0
-    ],
-    "ecnl": [
-     2,
-     0
-    ]
-   }
-  ]
- },
- {
   "conf": "u15b-4341-40709",
   "name": "ECNL RL Boys Northeast",
   "ours": [
