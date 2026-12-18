@@ -6854,25 +6854,6 @@
   ]
  },
  {
-  "conf": "u16b-4340-41817",
-  "name": "ECNL RL Boys New England",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 135061,
-    "team": "East Meadow Soccer Club",
-    "ours": [
-     3,
-     1
-    ],
-    "ecnl": [
-     2,
-     1
-    ]
-   }
-  ]
- },
- {
   "conf": "u16b-4340-41812",
   "name": "ECNL RL Boys New England",
   "ours": [
@@ -6890,25 +6871,6 @@
    133883,
    96821,
    134886
-  ]
- },
- {
-  "conf": "u16b-4340-41812",
-  "name": "ECNL RL Boys New England",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 133883,
-    "team": "SUSA FC ACADEMY",
-    "ours": [
-     3,
-     3
-    ],
-    "ecnl": [
-     2,
-     0
-    ]
-   }
   ]
  },
  {
@@ -19703,9 +19665,9 @@
    68973,
    59850,
    134483,
+   94982,
    39582,
    47082,
-   94982,
    132696,
    58634,
    110465
@@ -19727,6 +19689,37 @@
    134483,
    39582,
    132696
+  ]
+ },
+ {
+  "conf": "u19g-4272-40610",
+  "name": "ECNL Girls Texas",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 47082,
+    "team": "DKSC",
+    "ours": [
+     15,
+     14
+    ],
+    "ecnl": [
+     14,
+     14
+    ]
+   },
+   {
+    "id": 94982,
+    "team": "Colorado Rush",
+    "ours": [
+     12,
+     13
+    ],
+    "ecnl": [
+     11,
+     10
+    ]
+   }
   ]
  },
  {
