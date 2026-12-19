@@ -2878,6 +2878,37 @@
   ]
  },
  {
+  "conf": "u13b-4342-40683",
+  "name": "ECNL RL Boys North Atlantic",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 135334,
+    "team": "Maryland United FC",
+    "ours": [
+     13,
+     37
+    ],
+    "ecnl": [
+     12,
+     34
+    ]
+   },
+   {
+    "id": 134216,
+    "team": "Delaware FC",
+    "ours": [
+     13,
+     23
+    ],
+    "ecnl": [
+     12,
+     23
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u13b-4343-41489",
   "name": "ECNL RL Boys Mountain",
   "ours": [
@@ -14747,8 +14778,8 @@
    48903,
    134372,
    81552,
-   61270,
    69502,
+   61270,
    68848,
    82332,
    134811
@@ -14780,6 +14811,30 @@
     "ecnl": [
      1,
      3
+    ]
+   },
+   {
+    "id": 134372,
+    "team": "Select",
+    "ours": [
+     2,
+     6
+    ],
+    "ecnl": [
+     1,
+     3
+    ]
+   },
+   {
+    "id": 61270,
+    "team": "FC Stars White",
+    "ours": [
+     3,
+     1
+    ],
+    "ecnl": [
+     2,
+     1
     ]
    },
    {
