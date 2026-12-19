@@ -4137,37 +4137,6 @@
   ]
  },
  {
-  "conf": "u14b-4284-40522",
-  "name": "ECNL Boys Northwest",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 90869,
-    "team": "Eastside FC",
-    "ours": [
-     11,
-     29
-    ],
-    "ecnl": [
-     10,
-     26
-    ]
-   },
-   {
-    "id": 94525,
-    "team": "PacNW",
-    "ours": [
-     10,
-     16
-    ],
-    "ecnl": [
-     9,
-     16
-    ]
-   }
-  ]
- },
- {
   "conf": "u14b-4285-40528",
   "name": "ECNL Boys Ohio Valley",
   "ours": [
@@ -7507,6 +7476,18 @@
   "kind": "points",
   "teams": [
    {
+    "id": 131679,
+    "team": "Gretna Elite Academy",
+    "ours": [
+     13,
+     32
+    ],
+    "ecnl": [
+     12,
+     31
+    ]
+   },
+   {
     "id": 80773,
     "team": "OK Energy FC",
     "ours": [
@@ -7525,6 +7506,18 @@
   "name": "ECNL Boys Heartland",
   "kind": "points",
   "teams": [
+   {
+    "id": 136342,
+    "team": "Union KC Soccer Club",
+    "ours": [
+     3,
+     7
+    ],
+    "ecnl": [
+     2,
+     6
+    ]
+   },
    {
     "id": 82021,
     "team": "Kansas Rush",
@@ -12663,6 +12656,7 @@
   "conf": "u19b-4342-40688",
   "name": "ECNL RL Boys North Atlantic",
   "ours": [
+   57855,
    134979,
    131787,
    133149,
@@ -12671,12 +12665,11 @@
    134948,
    135496,
    55386,
-   57855,
-   57971,
    59789,
    80785,
    81408,
-   82613
+   82613,
+   57971
   ],
   "ecnl": [
    134979,
@@ -12693,6 +12686,37 @@
    133149,
    57971,
    82613
+  ]
+ },
+ {
+  "conf": "u19b-4342-40688",
+  "name": "ECNL RL Boys North Atlantic",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 57855,
+    "team": "FC DELCO",
+    "ours": [
+     1,
+     3
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   },
+   {
+    "id": 57971,
+    "team": "World Class FC",
+    "ours": [
+     1,
+     0
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   }
   ]
  },
  {
@@ -22653,6 +22677,37 @@
   ]
  },
  {
+  "conf": "u17g-4296-40753",
+  "name": "ECNL RL Girls Carolinas",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 134667,
+    "team": "Wilmington Hammerheads",
+    "ours": [
+     11,
+     6
+    ],
+    "ecnl": [
+     10,
+     6
+    ]
+   },
+   {
+    "id": 131908,
+    "team": "Catawba Valley YSA",
+    "ours": [
+     11,
+     6
+    ],
+    "ecnl": [
+     10,
+     3
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u17g-4297-40998",
   "name": "ECNL RL Girls Florida",
   "ours": [
@@ -23646,13 +23701,13 @@
   "name": "ECNL RL Girls Twin Cities",
   "ours": [
    113096,
+   137627,
    137544,
    116191,
    119080,
    119161,
    119419,
    119470,
-   137627,
    119255,
    119451,
    137506,
@@ -23688,6 +23743,30 @@
     "ecnl": [
      1,
      3
+    ]
+   },
+   {
+    "id": 116191,
+    "team": "St Croix",
+    "ours": [
+     2,
+     3
+    ],
+    "ecnl": [
+     1,
+     3
+    ]
+   },
+   {
+    "id": 137627,
+    "team": "DASC",
+    "ours": [
+     1,
+     3
+    ],
+    "ecnl": [
+     0,
+     0
     ]
    },
    {
@@ -25873,12 +25952,43 @@
   ]
  },
  {
+  "conf": "u19g-4404-41306",
+  "name": "ECNL Girls North Atlantic League Cup",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 128086,
+    "team": "PDA Blue",
+    "ours": [
+     3,
+     6
+    ],
+    "ecnl": [
+     2,
+     3
+    ]
+   },
+   {
+    "id": 45827,
+    "team": "Pipeline SC",
+    "ours": [
+     1,
+     0
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u19g-4405-41927",
   "name": "ECNL RL Girls North Atlantic League Cup",
   "ours": [
    135498,
-   128288,
    59672,
+   128288,
    131610,
    135188
   ],
@@ -25888,6 +25998,37 @@
    131610,
    135188,
    59672
+  ]
+ },
+ {
+  "conf": "u19g-4405-41927",
+  "name": "ECNL RL Girls North Atlantic League Cup",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 128288,
+    "team": "PDA White",
+    "ours": [
+     3,
+     6
+    ],
+    "ecnl": [
+     2,
+     6
+    ]
+   },
+   {
+    "id": 59672,
+    "team": "FC DELCO",
+    "ours": [
+     1,
+     3
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   }
   ]
  },
  {
