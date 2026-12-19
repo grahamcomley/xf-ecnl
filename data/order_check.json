@@ -5199,14 +5199,33 @@
   ]
  },
  {
+  "conf": "u15b-4281-40499",
+  "name": "ECNL Boys New England",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 114728,
+    "team": "SUSA FC",
+    "ours": [
+     3,
+     0
+    ],
+    "ecnl": [
+     2,
+     0
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u15b-4281-40493",
   "name": "ECNL Boys New England",
   "ours": [
+   134879,
    68989,
    82169,
    95339,
    116954,
-   134879,
    96816
   ],
   "ecnl": [
@@ -5250,6 +5269,18 @@
    {
     "id": 82169,
     "team": "FSA FC",
+    "ours": [
+     3,
+     6
+    ],
+    "ecnl": [
+     2,
+     3
+    ]
+   },
+   {
+    "id": 134879,
+    "team": "Select",
     "ours": [
      3,
      6
@@ -5379,11 +5410,11 @@
   "ours": [
    94413,
    71994,
+   69465,
    133353,
-   134496,
    59145,
    61876,
-   69465,
+   134496,
    69759,
    54743
   ],
@@ -5425,6 +5456,30 @@
     ],
     "ecnl": [
      0,
+     0
+    ]
+   },
+   {
+    "id": 134496,
+    "team": "RNY FC Youth",
+    "ours": [
+     1,
+     0
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   },
+   {
+    "id": 69465,
+    "team": "Ohio Elite SA",
+    "ours": [
+     2,
+     3
+    ],
+    "ecnl": [
+     1,
      0
     ]
    }
@@ -7055,9 +7110,9 @@
   "ours": [
    130709,
    94775,
+   81788,
    69119,
    81156,
-   81788,
    131150,
    84002,
    81158,
@@ -7075,6 +7130,37 @@
    69119,
    81156,
    81788
+  ]
+ },
+ {
+  "conf": "u16b-4324-41514",
+  "name": "ECNL RL Boys GLA",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 81788,
+    "team": "Columbus Force",
+    "ours": [
+     3,
+     6
+    ],
+    "ecnl": [
+     2,
+     3
+    ]
+   },
+   {
+    "id": 84002,
+    "team": "Cincinnati Elite FC",
+    "ours": [
+     5,
+     3
+    ],
+    "ecnl": [
+     4,
+     3
+    ]
+   }
   ]
  },
  {
@@ -8133,6 +8219,84 @@
   ]
  },
  {
+  "conf": "u17b-4281-40501",
+  "name": "ECNL Boys New England",
+  "ours": [
+   114492,
+   117477,
+   70073,
+   84148,
+   135302,
+   134840
+  ],
+  "ecnl": [
+   117477,
+   114492,
+   70073,
+   84148,
+   135302,
+   134840
+  ]
+ },
+ {
+  "conf": "u17b-4281-40501",
+  "name": "ECNL Boys New England",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 114492,
+    "team": "SUSA FC",
+    "ours": [
+     3,
+     9
+    ],
+    "ecnl": [
+     2,
+     6
+    ]
+   }
+  ]
+ },
+ {
+  "conf": "u17b-4281-40495",
+  "name": "ECNL Boys New England",
+  "ours": [
+   60787,
+   60702,
+   58274,
+   46889,
+   116952,
+   134881
+  ],
+  "ecnl": [
+   60787,
+   60702,
+   58274,
+   46889,
+   134881,
+   116952
+  ]
+ },
+ {
+  "conf": "u17b-4281-40495",
+  "name": "ECNL Boys New England",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 134881,
+    "team": "Select",
+    "ours": [
+     3,
+     0
+    ],
+    "ecnl": [
+     2,
+     0
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u17b-4282-40507",
   "name": "ECNL Boys North Atlantic",
   "ours": [
@@ -8449,6 +8613,37 @@
    130377,
    131148,
    59528
+  ]
+ },
+ {
+  "conf": "u17b-4324-41515",
+  "name": "ECNL RL Boys GLA",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 68980,
+    "team": "Ohio Premier",
+    "ours": [
+     3,
+     7
+    ],
+    "ecnl": [
+     2,
+     4
+    ]
+   },
+   {
+    "id": 69458,
+    "team": "Ohio Elite SA",
+    "ours": [
+     4,
+     4
+    ],
+    "ecnl": [
+     3,
+     4
+    ]
+   }
   ]
  },
  {
@@ -15281,8 +15476,8 @@
   "name": "ECNL RL Girls GLA",
   "ours": [
    114225,
-   113219,
    106544,
+   113219,
    130589,
    130624,
    112721
@@ -15294,6 +15489,44 @@
    130624,
    112721,
    113219
+  ]
+ },
+ {
+  "conf": "u15g-4301-41618",
+  "name": "ECNL RL Girls GLA",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 113219,
+    "team": "Northern Steel",
+    "ours": [
+     4,
+     6
+    ],
+    "ecnl": [
+     3,
+     6
+    ]
+   }
+  ]
+ },
+ {
+  "conf": "u15g-4301-41612",
+  "name": "ECNL RL Girls GLA",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 113787,
+    "team": "Columbus Force",
+    "ours": [
+     3,
+     5
+    ],
+    "ecnl": [
+     2,
+     2
+    ]
+   }
   ]
  },
  {
@@ -15785,6 +16018,37 @@
   ]
  },
  {
+  "conf": "u15g-4313-41479",
+  "name": "ECNL RL Girls Ohio Valley",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 79057,
+    "team": "Ohio Elite SA",
+    "ours": [
+     3,
+     7
+    ],
+    "ecnl": [
+     2,
+     4
+    ]
+   },
+   {
+    "id": 94557,
+    "team": "Ohio Galaxies FC",
+    "ours": [
+     2,
+     1
+    ],
+    "ecnl": [
+     1,
+     1
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u15g-4313-41473",
   "name": "ECNL RL Girls Ohio Valley",
   "ours": [
@@ -16177,8 +16441,8 @@
   "conf": "u15g-4405-41924",
   "name": "ECNL RL Girls North Atlantic League Cup",
   "ours": [
-   135185,
    88789,
+   135185,
    135486,
    131606,
    128282
@@ -16196,6 +16460,30 @@
   "name": "ECNL RL Girls North Atlantic League Cup",
   "kind": "points",
   "teams": [
+   {
+    "id": 135185,
+    "team": "Bethesda SC",
+    "ours": [
+     3,
+     7
+    ],
+    "ecnl": [
+     2,
+     6
+    ]
+   },
+   {
+    "id": 131606,
+    "team": "HEX FC Bucks",
+    "ours": [
+     3,
+     4
+    ],
+    "ecnl": [
+     2,
+     3
+    ]
+   },
    {
     "id": 128282,
     "team": "PDA White",
