@@ -3041,8 +3041,8 @@
    133914,
    131772,
    136475,
-   114161,
    132922,
+   114161,
    112569,
    114102,
    134359,
@@ -3060,6 +3060,37 @@
    113733,
    113235,
    131772
+  ]
+ },
+ {
+  "conf": "u13b-4346-41006",
+  "name": "ECNL RL Boys Florida",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 132922,
+    "team": "Strikers Miami FC",
+    "ours": [
+     6,
+     11
+    ],
+    "ecnl": [
+     5,
+     8
+    ]
+   },
+   {
+    "id": 113235,
+    "team": "Athletic Club Florida",
+    "ours": [
+     7,
+     3
+    ],
+    "ecnl": [
+     6,
+     3
+    ]
+   }
   ]
  },
  {
@@ -5794,6 +5825,25 @@
   ]
  },
  {
+  "conf": "u15b-4340-41816",
+  "name": "ECNL RL Boys New England",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 95341,
+    "team": "SUSA FC",
+    "ours": [
+     3,
+     3
+    ],
+    "ecnl": [
+     2,
+     3
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u15b-4340-41813",
   "name": "ECNL RL Boys New England",
   "ours": [
@@ -5818,6 +5868,18 @@
   "name": "ECNL RL Boys New England",
   "kind": "points",
   "teams": [
+   {
+    "id": 134885,
+    "team": "Select",
+    "ours": [
+     3,
+     9
+    ],
+    "ecnl": [
+     2,
+     6
+    ]
+   },
    {
     "id": 94753,
     "team": "Scorpions SC",
@@ -7383,6 +7445,37 @@
    133883,
    96821,
    134886
+  ]
+ },
+ {
+  "conf": "u16b-4340-41812",
+  "name": "ECNL RL Boys New England",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 69506,
+    "team": "FSA FC",
+    "ours": [
+     3,
+     9
+    ],
+    "ecnl": [
+     2,
+     6
+    ]
+   },
+   {
+    "id": 96821,
+    "team": "Connecticut FC United",
+    "ours": [
+     3,
+     0
+    ],
+    "ecnl": [
+     2,
+     0
+    ]
+   }
   ]
  },
  {
@@ -15975,8 +16068,8 @@
   "ours": [
    68048,
    64302,
-   95378,
    40112,
+   95378,
    134021,
    71229,
    117926,
@@ -15991,6 +16084,37 @@
    117926,
    40112,
    136455
+  ]
+ },
+ {
+  "conf": "u15g-4310-41920",
+  "name": "ECNL RL Girls Northeast",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 68048,
+    "team": "NJ Crush FC",
+    "ours": [
+     3,
+     9
+    ],
+    "ecnl": [
+     2,
+     6
+    ]
+   },
+   {
+    "id": 95378,
+    "team": "SUSA FC Northeast",
+    "ours": [
+     3,
+     4
+    ],
+    "ecnl": [
+     2,
+     4
+    ]
+   }
   ]
  },
  {
@@ -19568,6 +19692,37 @@
    135494,
    134973,
    55349
+  ]
+ },
+ {
+  "conf": "u17g-4310-41922",
+  "name": "ECNL RL Girls Northeast",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 66868,
+    "team": "Long Island Slammers",
+    "ours": [
+     3,
+     9
+    ],
+    "ecnl": [
+     2,
+     6
+    ]
+   },
+   {
+    "id": 40103,
+    "team": "Manhattan SC",
+    "ours": [
+     3,
+     1
+    ],
+    "ecnl": [
+     2,
+     1
+    ]
+   }
   ]
  },
  {
@@ -23604,8 +23759,8 @@
    11001,
    8242,
    8256,
-   8344,
    11013,
+   8344,
    10995,
    9630,
    9618,
@@ -23627,9 +23782,9 @@
    11001,
    8242,
    8256,
-   8344,
    11013,
    10995,
+   8344,
    9630,
    9618,
    9365,
