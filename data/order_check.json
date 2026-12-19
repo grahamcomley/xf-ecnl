@@ -5824,6 +5824,37 @@
   ]
  },
  {
+  "conf": "u15b-4284-40523",
+  "name": "ECNL Boys Northwest",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 81137,
+    "team": "PacNW",
+    "ours": [
+     10,
+     22
+    ],
+    "ecnl": [
+     9,
+     21
+    ]
+   },
+   {
+    "id": 79561,
+    "team": "Eastside FC",
+    "ours": [
+     11,
+     16
+    ],
+    "ecnl": [
+     10,
+     15
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u15b-4285-40529",
   "name": "ECNL Boys Ohio Valley",
   "ours": [
@@ -26144,6 +26175,37 @@
    131878,
    57570,
    57582
+  ]
+ },
+ {
+  "conf": "u19g-4314-41414",
+  "name": "ECNL RL Girls Southeast",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 57564,
+    "team": "Concorde Fire Platinum",
+    "ours": [
+     15,
+     22
+    ],
+    "ecnl": [
+     14,
+     19
+    ]
+   },
+   {
+    "id": 131878,
+    "team": "Charlotte SA Gold",
+    "ours": [
+     15,
+     2
+    ],
+    "ecnl": [
+     14,
+     2
+    ]
+   }
   ]
  },
  {
