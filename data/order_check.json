@@ -7820,8 +7820,8 @@
    62227,
    134995,
    71905,
-   68796,
    81102,
+   68796,
    69797,
    82135,
    131395
@@ -7882,6 +7882,18 @@
     ]
    },
    {
+    "id": 71993,
+    "team": "Ohio Premier",
+    "ours": [
+     2,
+     2
+    ],
+    "ecnl": [
+     1,
+     1
+    ]
+   },
+   {
     "id": 69464,
     "team": "Ohio Elite SA",
     "ours": [
@@ -7899,6 +7911,18 @@
     "ours": [
      1,
      3
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   },
+   {
+    "id": 36939,
+    "team": "WNY Flash",
+    "ours": [
+     1,
+     1
     ],
     "ecnl": [
      0,
@@ -9938,14 +9962,14 @@
   "conf": "u17b-4285-40531",
   "name": "ECNL Boys Ohio Valley",
   "ours": [
+   133355,
    69455,
    68979,
    70531,
    54745,
-   133355,
    59141,
-   60739,
    36928,
+   60739,
    134494
   ],
   "ecnl": [
@@ -10002,6 +10026,18 @@
     ]
    },
    {
+    "id": 133355,
+    "team": "Louisville City Academy",
+    "ours": [
+     1,
+     3
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   },
+   {
     "id": 36928,
     "team": "WNY Flash",
     "ours": [
@@ -10034,6 +10070,18 @@
     ],
     "ecnl": [
      0,
+     0
+    ]
+   },
+   {
+    "id": 60739,
+    "team": "Pittsburgh Riverhounds",
+    "ours": [
+     2,
+     0
+    ],
+    "ecnl": [
+     1,
      0
     ]
    }
@@ -11613,14 +11661,33 @@
   ]
  },
  {
+  "conf": "u19b-4275-40460",
+  "name": "ECNL Boys Heartland",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 57760,
+    "team": "OK Energy FC",
+    "ours": [
+     13,
+     18
+    ],
+    "ecnl": [
+     12,
+     18
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u19b-4275-40454",
   "name": "ECNL Boys Heartland",
   "ours": [
+   81346,
    116973,
    136348,
    114370,
    136400,
-   81346,
    67849
   ],
   "ecnl": [
@@ -11630,6 +11697,25 @@
    114370,
    136400,
    81346
+  ]
+ },
+ {
+  "conf": "u19b-4275-40454",
+  "name": "ECNL Boys Heartland",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 81346,
+    "team": "Kansas Rush",
+    "ours": [
+     1,
+     3
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   }
   ]
  },
  {
@@ -18266,8 +18352,8 @@
    40112,
    95378,
    134021,
-   71229,
    117926,
+   71229,
    136455
   ],
   "ecnl": [
@@ -18308,6 +18394,30 @@
     "ecnl": [
      2,
      4
+    ]
+   },
+   {
+    "id": 40112,
+    "team": "Manhattan SC",
+    "ours": [
+     3,
+     6
+    ],
+    "ecnl": [
+     2,
+     3
+    ]
+   },
+   {
+    "id": 71229,
+    "team": "Long Island Slammers",
+    "ours": [
+     3,
+     1
+    ],
+    "ecnl": [
+     2,
+     1
     ]
    }
   ]
@@ -21952,9 +22062,9 @@
    36635,
    134374,
    59799,
-   134805,
    59680,
    68939,
+   134805,
    60791
   ],
   "ecnl": [
@@ -21987,6 +22097,18 @@
     ]
    },
    {
+    "id": 14328,
+    "team": "World Class FC",
+    "ours": [
+     2,
+     6
+    ],
+    "ecnl": [
+     1,
+     3
+    ]
+   },
+   {
     "id": 36635,
     "team": "FC Stars White",
     "ours": [
@@ -21996,6 +22118,18 @@
     "ecnl": [
      2,
      3
+    ]
+   },
+   {
+    "id": 134805,
+    "team": "East Meadow Soccer Club",
+    "ours": [
+     1,
+     0
+    ],
+    "ecnl": [
+     0,
+     0
     ]
    }
   ]
@@ -22377,6 +22511,25 @@
   ]
  },
  {
+  "conf": "u17g-4301-41620",
+  "name": "ECNL RL Girls GLA",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 113217,
+    "team": "Northern Steel",
+    "ours": [
+     4,
+     12
+    ],
+    "ecnl": [
+     3,
+     9
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u17g-4301-41614",
   "name": "ECNL RL Girls GLA",
   "ours": [
@@ -22394,6 +22547,25 @@
    113793,
    133379,
    95222
+  ]
+ },
+ {
+  "conf": "u17g-4301-41614",
+  "name": "ECNL RL Girls GLA",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 113793,
+    "team": "Columbus Force",
+    "ours": [
+     3,
+     0
+    ],
+    "ecnl": [
+     2,
+     0
+    ]
+   }
   ]
  },
  {
@@ -24699,9 +24871,9 @@
   "ours": [
    35318,
    35312,
+   134821,
    9487,
    59800,
-   134821,
    46964,
    134397,
    68416,
@@ -24717,6 +24889,37 @@
    46954,
    134821,
    46964
+  ]
+ },
+ {
+  "conf": "u19g-4308-41403",
+  "name": "ECNL RL Girls New England",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 9487,
+    "team": "World Class FC",
+    "ours": [
+     2,
+     3
+    ],
+    "ecnl": [
+     1,
+     3
+    ]
+   },
+   {
+    "id": 134821,
+    "team": "East Meadow Soccer Club",
+    "ours": [
+     1,
+     3
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   }
   ]
  },
  {
@@ -24955,6 +25158,37 @@
    69584,
    134010,
    58585
+  ]
+ },
+ {
+  "conf": "u19g-4313-41482",
+  "name": "ECNL RL Girls Ohio Valley",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 133008,
+    "team": "Racing Louisville Academy",
+    "ours": [
+     3,
+     6
+    ],
+    "ecnl": [
+     2,
+     3
+    ]
+   },
+   {
+    "id": 133471,
+    "team": "Tennessee SC",
+    "ours": [
+     3,
+     3
+    ],
+    "ecnl": [
+     2,
+     3
+    ]
+   }
   ]
  },
  {
