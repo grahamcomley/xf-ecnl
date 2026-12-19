@@ -488,43 +488,12 @@
    133950,
    136469,
    136543,
-   134457,
    136651,
+   134457,
    133341,
    136468,
    131008,
    134260
-  ]
- },
- {
-  "conf": "u11b-4365-41498",
-  "name": "Pre-ECNL Boys Northeast - North",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 134457,
-    "team": "Fox Soccer Academy Premier Pre-ECNL 2015/16",
-    "ours": [
-     10,
-     6
-    ],
-    "ecnl": [
-     9,
-     6
-    ]
-   },
-   {
-    "id": 136651,
-    "team": "Eastern FC Pre-ECNL RL B2015/16",
-    "ours": [
-     9,
-     7
-    ],
-    "ecnl": [
-     8,
-     4
-    ]
-   }
   ]
  },
  {
@@ -17312,41 +17281,10 @@
   ],
   "ecnl": [
    131608,
-   135186,
    135490,
+   135186,
    128284,
    74777
-  ]
- },
- {
-  "conf": "u16g-4405-41925",
-  "name": "ECNL RL Girls North Atlantic League Cup",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 135186,
-    "team": "Bethesda SC",
-    "ours": [
-     2,
-     1
-    ],
-    "ecnl": [
-     1,
-     1
-    ]
-   },
-   {
-    "id": 135490,
-    "team": "Penn Fusion Soccer Academy",
-    "ours": [
-     2,
-     4
-    ],
-    "ecnl": [
-     1,
-     1
-    ]
-   }
   ]
  },
  {
@@ -19743,45 +19681,14 @@
    59553,
    59502,
    59850,
-   47082,
    94982,
+   47082,
    58634,
    110465,
    68973,
    134483,
    39582,
    132696
-  ]
- },
- {
-  "conf": "u19g-4272-40610",
-  "name": "ECNL Girls Texas",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 47082,
-    "team": "DKSC",
-    "ours": [
-     15,
-     14
-    ],
-    "ecnl": [
-     14,
-     14
-    ]
-   },
-   {
-    "id": 94982,
-    "team": "Colorado Rush",
-    "ours": [
-     12,
-     13
-    ],
-    "ecnl": [
-     11,
-     10
-    ]
-   }
   ]
  },
  {
@@ -20154,46 +20061,15 @@
    46954
   ],
   "ecnl": [
+   35318,
    35312,
    9487,
-   35318,
    59800,
    134397,
    68416,
    46954,
    134821,
    46964
-  ]
- },
- {
-  "conf": "u19g-4308-41403",
-  "name": "ECNL RL Girls New England",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 35318,
-    "team": "FC Stars White",
-    "ours": [
-     2,
-     6
-    ],
-    "ecnl": [
-     1,
-     3
-    ]
-   },
-   {
-    "id": 46954,
-    "team": "FSA FC",
-    "ours": [
-     2,
-     0
-    ],
-    "ecnl": [
-     1,
-     0
-    ]
-   }
   ]
  },
  {
