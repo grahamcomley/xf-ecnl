@@ -9742,15 +9742,15 @@
   "conf": "u17b-4285-40531",
   "name": "ECNL Boys Ohio Valley",
   "ours": [
+   69455,
    68979,
    70531,
    54745,
-   69455,
    133355,
-   134494,
    59141,
    60739,
-   36928
+   36928,
+   134494
   ],
   "ecnl": [
    68979,
@@ -9794,6 +9794,18 @@
     ]
    },
    {
+    "id": 69455,
+    "team": "Ohio Elite SA",
+    "ours": [
+     2,
+     4
+    ],
+    "ecnl": [
+     1,
+     1
+    ]
+   },
+   {
     "id": 36928,
     "team": "WNY Flash",
     "ours": [
@@ -9811,6 +9823,18 @@
     "ours": [
      1,
      1
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   },
+   {
+    "id": 134494,
+    "team": "RNY FC Youth",
+    "ours": [
+     1,
+     0
     ],
     "ecnl": [
      0,
@@ -20197,8 +20221,8 @@
   "conf": "u16g-4310-41921",
   "name": "ECNL RL Girls Northeast",
   "ours": [
-   82233,
    82384,
+   82233,
    40111,
    134023,
    68047,
@@ -20223,6 +20247,18 @@
   "kind": "points",
   "teams": [
    {
+    "id": 82384,
+    "team": "SUSA FC Northeast",
+    "ours": [
+     3,
+     9
+    ],
+    "ecnl": [
+     2,
+     6
+    ]
+   },
+   {
     "id": 82233,
     "team": "Long Island Slammers",
     "ours": [
@@ -20244,6 +20280,18 @@
     "ecnl": [
      2,
      6
+    ]
+   },
+   {
+    "id": 68047,
+    "team": "NJ Crush FC",
+    "ours": [
+     3,
+     2
+    ],
+    "ecnl": [
+     2,
+     2
     ]
    }
   ]
@@ -20523,6 +20571,18 @@
   "kind": "points",
   "teams": [
    {
+    "id": 131880,
+    "team": "Charlotte SA Gold",
+    "ours": [
+     15,
+     35
+    ],
+    "ecnl": [
+     14,
+     32
+    ]
+   },
+   {
     "id": 81901,
     "team": "United Futbol Academy",
     "ours": [
@@ -20532,6 +20592,18 @@
     "ecnl": [
      14,
      27
+    ]
+   },
+   {
+    "id": 81341,
+    "team": "Concorde Fire Platinum",
+    "ours": [
+     15,
+     22
+    ],
+    "ecnl": [
+     14,
+     22
     ]
    },
    {
@@ -22209,6 +22281,30 @@
  {
   "conf": "u17g-4310-41922",
   "name": "ECNL RL Girls Northeast",
+  "ours": [
+   66868,
+   68038,
+   136457,
+   134024,
+   82383,
+   76104,
+   40103,
+   99615
+  ],
+  "ecnl": [
+   66868,
+   68038,
+   136457,
+   82383,
+   134024,
+   76104,
+   40103,
+   99615
+  ]
+ },
+ {
+  "conf": "u17g-4310-41922",
+  "name": "ECNL RL Girls Northeast",
   "kind": "points",
   "teams": [
    {
@@ -22221,6 +22317,30 @@
     "ecnl": [
      2,
      6
+    ]
+   },
+   {
+    "id": 68038,
+    "team": "NJ Crush FC",
+    "ours": [
+     3,
+     9
+    ],
+    "ecnl": [
+     2,
+     6
+    ]
+   },
+   {
+    "id": 82383,
+    "team": "SUSA FC Northeast",
+    "ours": [
+     3,
+     3
+    ],
+    "ecnl": [
+     2,
+     3
     ]
    },
    {
@@ -22383,12 +22503,12 @@
   "conf": "u17g-4313-41481",
   "name": "ECNL RL Girls Ohio Valley",
   "ours": [
-   69456,
    68815,
    113295,
    134008,
-   133470,
+   69456,
    69583,
+   133470,
    70107,
    133006
   ],
@@ -22408,6 +22528,30 @@
   "name": "ECNL RL Girls Ohio Valley",
   "kind": "points",
   "teams": [
+   {
+    "id": 69456,
+    "team": "Ohio Elite SA",
+    "ours": [
+     3,
+     6
+    ],
+    "ecnl": [
+     2,
+     6
+    ]
+   },
+   {
+    "id": 69583,
+    "team": "Ohio Galaxies FC",
+    "ours": [
+     2,
+     3
+    ],
+    "ecnl": [
+     1,
+     0
+    ]
+   },
    {
     "id": 133470,
     "team": "Tennessee SC",
@@ -22482,6 +22626,37 @@
    67129,
    68838,
    68803
+  ]
+ },
+ {
+  "conf": "u17g-4314-41413",
+  "name": "ECNL RL Girls Southeast",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 68803,
+    "team": "Concorde Fire Platinum",
+    "ours": [
+     16,
+     27
+    ],
+    "ecnl": [
+     15,
+     24
+    ]
+   },
+   {
+    "id": 131879,
+    "team": "Charlotte SA Gold",
+    "ours": [
+     15,
+     18
+    ],
+    "ecnl": [
+     14,
+     18
+    ]
+   }
   ]
  },
  {
