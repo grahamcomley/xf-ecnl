@@ -1700,6 +1700,37 @@
   ]
  },
  {
+  "conf": "u12b-4366-41039",
+  "name": "Pre-ECNL Boys North Atlantic",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 136570,
+    "team": "Baltimore Celtic Pre-ECNL 2014/2015 Green",
+    "ours": [
+     10,
+     16
+    ],
+    "ecnl": [
+     9,
+     13
+    ]
+   },
+   {
+    "id": 126583,
+    "team": "PSA Monmouth Pre-ECNL B2014/15 ll",
+    "ours": [
+     10,
+     0
+    ],
+    "ecnl": [
+     9,
+     0
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u12b-4370-41048",
   "name": "Pre-ECNL Boys Southern Cal",
   "ours": [
@@ -6932,6 +6963,81 @@
   ]
  },
  {
+  "conf": "u16b-4281-40494",
+  "name": "ECNL Boys New England",
+  "ours": [
+   69505,
+   82496,
+   68685,
+   116953,
+   69751,
+   134880
+  ],
+  "ecnl": [
+   82496,
+   69505,
+   68685,
+   116953,
+   69751,
+   134880
+  ]
+ },
+ {
+  "conf": "u16b-4281-40494",
+  "name": "ECNL Boys New England",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 69505,
+    "team": "FSA FC",
+    "ours": [
+     3,
+     7
+    ],
+    "ecnl": [
+     2,
+     4
+    ]
+   },
+   {
+    "id": 68685,
+    "team": "FC Stars",
+    "ours": [
+     3,
+     6
+    ],
+    "ecnl": [
+     2,
+     3
+    ]
+   },
+   {
+    "id": 116953,
+    "team": "Scorpions SC",
+    "ours": [
+     3,
+     2
+    ],
+    "ecnl": [
+     2,
+     2
+    ]
+   },
+   {
+    "id": 69751,
+    "team": "Connecticut FC United",
+    "ours": [
+     3,
+     1
+    ],
+    "ecnl": [
+     2,
+     1
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u16b-4282-40506",
   "name": "ECNL Boys North Atlantic",
   "ours": [
@@ -7432,10 +7538,10 @@
   "name": "ECNL RL Boys New England",
   "ours": [
    69506,
-   134886,
    59798,
-   94755,
+   134886,
    133883,
+   94755,
    96821
   ],
   "ecnl": [
@@ -7462,6 +7568,30 @@
     "ecnl": [
      2,
      6
+    ]
+   },
+   {
+    "id": 59798,
+    "team": "FC Stars",
+    "ours": [
+     3,
+     6
+    ],
+    "ecnl": [
+     2,
+     3
+    ]
+   },
+   {
+    "id": 94755,
+    "team": "Scorpions SC",
+    "ours": [
+     3,
+     3
+    ],
+    "ecnl": [
+     2,
+     3
     ]
    },
    {
@@ -8947,6 +9077,45 @@
   ]
  },
  {
+  "conf": "u17b-4340-41818",
+  "name": "ECNL RL Boys New England",
+  "ours": [
+   49657,
+   59880,
+   116997,
+   135317,
+   70074,
+   135059
+  ],
+  "ecnl": [
+   49657,
+   116997,
+   135317,
+   59880,
+   70074,
+   135059
+  ]
+ },
+ {
+  "conf": "u17b-4340-41818",
+  "name": "ECNL RL Boys New England",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 59880,
+    "team": "SUSA FC",
+    "ours": [
+     3,
+     6
+    ],
+    "ecnl": [
+     2,
+     3
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u17b-4340-41814",
   "name": "ECNL RL Boys New England",
   "ours": [
@@ -8964,6 +9133,49 @@
    60788,
    133629,
    134887
+  ]
+ },
+ {
+  "conf": "u17b-4340-41814",
+  "name": "ECNL RL Boys New England",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 94756,
+    "team": "Scorpions SC",
+    "ours": [
+     3,
+     5
+    ],
+    "ecnl": [
+     2,
+     4
+    ]
+   },
+   {
+    "id": 57867,
+    "team": "FC Stars",
+    "ours": [
+     3,
+     5
+    ],
+    "ecnl": [
+     2,
+     4
+    ]
+   },
+   {
+    "id": 134887,
+    "team": "Select",
+    "ours": [
+     3,
+     3
+    ],
+    "ecnl": [
+     2,
+     3
+    ]
+   }
   ]
  },
  {
@@ -12623,8 +12835,8 @@
    132374,
    132025,
    112977,
-   129056,
    132334,
+   129056,
    134663
   ],
   "ecnl": [
@@ -12637,6 +12849,37 @@
    132024,
    132025,
    112977
+  ]
+ },
+ {
+  "conf": "u13g-4296-40749",
+  "name": "ECNL RL Girls Carolinas",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 132334,
+    "team": "Catawba Valley YSA",
+    "ours": [
+     11,
+     6
+    ],
+    "ecnl": [
+     10,
+     3
+    ]
+   },
+   {
+    "id": 134663,
+    "team": "Wilmington Hammerheads",
+    "ours": [
+     10,
+     0
+    ],
+    "ecnl": [
+     9,
+     0
+    ]
+   }
   ]
  },
  {
@@ -17367,8 +17610,8 @@
    46951,
    69533,
    40890,
-   82324,
    134807,
+   82324,
    59943,
    60789
   ],
@@ -17382,6 +17625,37 @@
    69533,
    134807,
    59943
+  ]
+ },
+ {
+  "conf": "u16g-4265-40566",
+  "name": "ECNL Girls New England",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 40890,
+    "team": "World Class FC",
+    "ours": [
+     2,
+     2
+    ],
+    "ecnl": [
+     1,
+     1
+    ]
+   },
+   {
+    "id": 134807,
+    "team": "East Meadow Soccer Club",
+    "ours": [
+     1,
+     1
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   }
   ]
  },
  {
