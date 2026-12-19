@@ -8087,12 +8087,51 @@
   ]
  },
  {
+  "conf": "u16b-4340-41817",
+  "name": "ECNL RL Boys New England",
+  "ours": [
+   82517,
+   82497,
+   116996,
+   82071,
+   135318,
+   135061
+  ],
+  "ecnl": [
+   82497,
+   82517,
+   116996,
+   82071,
+   135318,
+   135061
+  ]
+ },
+ {
+  "conf": "u16b-4340-41817",
+  "name": "ECNL RL Boys New England",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 82497,
+    "team": "SUSA FC",
+    "ours": [
+     3,
+     6
+    ],
+    "ecnl": [
+     2,
+     6
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u16b-4340-41812",
   "name": "ECNL RL Boys New England",
   "ours": [
    69506,
-   59798,
    134886,
+   59798,
    133883,
    94755,
    96821
@@ -8121,6 +8160,18 @@
     "ecnl": [
      2,
      6
+    ]
+   },
+   {
+    "id": 134886,
+    "team": "Select",
+    "ours": [
+     3,
+     7
+    ],
+    "ecnl": [
+     2,
+     4
     ]
    },
    {
@@ -11592,6 +11643,25 @@
   ]
  },
  {
+  "conf": "u19b-4340-41819",
+  "name": "ECNL RL Boys New England",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 57801,
+    "team": "SUSA FC",
+    "ours": [
+     2,
+     6
+    ],
+    "ecnl": [
+     1,
+     3
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u19b-4340-41815",
   "name": "ECNL RL Boys New England",
   "ours": [
@@ -11609,6 +11679,25 @@
    96823,
    133858,
    57881
+  ]
+ },
+ {
+  "conf": "u19b-4340-41815",
+  "name": "ECNL RL Boys New England",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 134888,
+    "team": "Select",
+    "ours": [
+     3,
+     0
+    ],
+    "ecnl": [
+     2,
+     0
+    ]
+   }
   ]
  },
  {
@@ -20265,8 +20354,8 @@
   "name": "ECNL RL Girls North Atlantic League Cup",
   "ours": [
    74777,
-   131608,
    135490,
+   131608,
    135186,
    128284
   ],
@@ -20283,6 +20372,30 @@
   "name": "ECNL RL Girls North Atlantic League Cup",
   "kind": "points",
   "teams": [
+   {
+    "id": 131608,
+    "team": "HEX FC Bucks",
+    "ours": [
+     3,
+     5
+    ],
+    "ecnl": [
+     2,
+     4
+    ]
+   },
+   {
+    "id": 135186,
+    "team": "Bethesda SC",
+    "ours": [
+     3,
+     2
+    ],
+    "ecnl": [
+     2,
+     1
+    ]
+   },
    {
     "id": 128284,
     "team": "PDA White",
