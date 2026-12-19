@@ -686,6 +686,37 @@
   ]
  },
  {
+  "conf": "u11b-4380-41015",
+  "name": "Pre-ECNL Boys Florida",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 135946,
+    "team": "Mako Soccer Club PRE-ECNL B2015/2016 GREEN",
+    "ours": [
+     7,
+     13
+    ],
+    "ecnl": [
+     6,
+     12
+    ]
+   },
+   {
+    "id": 136473,
+    "team": "Doral Soccer Club Pre-ECNL B2015/16",
+    "ours": [
+     9,
+     11
+    ],
+    "ecnl": [
+     8,
+     10
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u11b-4380-41013",
   "name": "Pre-ECNL Boys Florida",
   "ours": [
@@ -4433,6 +4464,61 @@
   ]
  },
  {
+  "conf": "u14b-4342-40684",
+  "name": "ECNL RL Boys North Atlantic",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 134214,
+    "team": "Delaware FC",
+    "ours": [
+     13,
+     26
+    ],
+    "ecnl": [
+     12,
+     25
+    ]
+   },
+   {
+    "id": 95154,
+    "team": "Maryland United FC",
+    "ours": [
+     13,
+     25
+    ],
+    "ecnl": [
+     12,
+     24
+    ]
+   },
+   {
+    "id": 94096,
+    "team": "Baltimore Celtic",
+    "ours": [
+     14,
+     10
+    ],
+    "ecnl": [
+     13,
+     7
+    ]
+   },
+   {
+    "id": 112982,
+    "team": "PSA Monmouth",
+    "ours": [
+     13,
+     5
+    ],
+    "ecnl": [
+     12,
+     5
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u14b-4343-41490",
   "name": "ECNL RL Boys Mountain",
   "ours": [
@@ -7738,6 +7824,61 @@
     "ecnl": [
      2,
      0
+    ]
+   }
+  ]
+ },
+ {
+  "conf": "u16b-4341-40710",
+  "name": "ECNL RL Boys Northeast",
+  "ours": [
+   133156,
+   96965,
+   113947,
+   115514,
+   134286,
+   94907,
+   113708,
+   129982
+  ],
+  "ecnl": [
+   115514,
+   96965,
+   113947,
+   133156,
+   134286,
+   94907,
+   113708,
+   129982
+  ]
+ },
+ {
+  "conf": "u16b-4341-40710",
+  "name": "ECNL RL Boys Northeast",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 115514,
+    "team": "Lancaster FC",
+    "ours": [
+     2,
+     3
+    ],
+    "ecnl": [
+     1,
+     3
+    ]
+   },
+   {
+    "id": 133156,
+    "team": "Keystone Athletic",
+    "ours": [
+     2,
+     6
+    ],
+    "ecnl": [
+     1,
+     3
     ]
    }
   ]
@@ -18057,6 +18198,30 @@
   "name": "ECNL Girls New England",
   "kind": "points",
   "teams": [
+   {
+    "id": 134373,
+    "team": "Select",
+    "ours": [
+     2,
+     6
+    ],
+    "ecnl": [
+     1,
+     3
+    ]
+   },
+   {
+    "id": 46951,
+    "team": "FC Stars White",
+    "ours": [
+     3,
+     3
+    ],
+    "ecnl": [
+     2,
+     3
+    ]
+   },
    {
     "id": 40890,
     "team": "World Class FC",
