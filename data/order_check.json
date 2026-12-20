@@ -6746,6 +6746,30 @@
      13,
      17
     ]
+   },
+   {
+    "id": 80773,
+    "team": "OK Energy FC",
+    "ours": [
+     14,
+     15
+    ],
+    "ecnl": [
+     13,
+     14
+    ]
+   },
+   {
+    "id": 134706,
+    "team": "Arkansas Comets FC",
+    "ours": [
+     13,
+     6
+    ],
+    "ecnl": [
+     12,
+     3
+    ]
    }
   ]
  },
@@ -6784,6 +6808,30 @@
     "ecnl": [
      3,
      7
+    ]
+   },
+   {
+    "id": 136405,
+    "team": "FC Wichita",
+    "ours": [
+     1,
+     1
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   },
+   {
+    "id": 82021,
+    "team": "Kansas Rush",
+    "ours": [
+     2,
+     0
+    ],
+    "ecnl": [
+     1,
+     0
     ]
    },
    {
@@ -6922,6 +6970,37 @@
    84145,
    114493,
    135303
+  ]
+ },
+ {
+  "conf": "u16b-4281-40500",
+  "name": "ECNL Boys New England",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 135303,
+    "team": "Oakwood Soccer Club",
+    "ours": [
+     3,
+     6
+    ],
+    "ecnl": [
+     2,
+     6
+    ]
+   },
+   {
+    "id": 117478,
+    "team": "East Coast Surf SC",
+    "ours": [
+     3,
+     5
+    ],
+    "ecnl": [
+     2,
+     2
+    ]
+   }
   ]
  },
  {
@@ -7685,8 +7764,8 @@
    135555,
    130562,
    55422,
-   134712,
    114847,
+   134712,
    135757,
    78319,
    135725,
@@ -7703,6 +7782,37 @@
    135725,
    62776,
    55422
+  ]
+ },
+ {
+  "conf": "u16b-4347-40632",
+  "name": "ECNL RL Boys Frontier",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 131363,
+    "team": "FC Tulsa Academy",
+    "ours": [
+     16,
+     48
+    ],
+    "ecnl": [
+     15,
+     45
+    ]
+   },
+   {
+    "id": 134712,
+    "team": "Arkansas Comets FC",
+    "ours": [
+     18,
+     26
+    ],
+    "ecnl": [
+     17,
+     26
+    ]
+   }
   ]
  },
  {
@@ -8861,8 +8971,8 @@
   "ours": [
    59528,
    68980,
-   130710,
    70141,
+   130710,
    94774,
    69458,
    81035,
@@ -8898,6 +9008,30 @@
     "ecnl": [
      3,
      7
+    ]
+   },
+   {
+    "id": 70141,
+    "team": "Columbus Force",
+    "ours": [
+     4,
+     10
+    ],
+    "ecnl": [
+     3,
+     7
+    ]
+   },
+   {
+    "id": 69458,
+    "team": "Ohio Elite SA",
+    "ours": [
+     5,
+     4
+    ],
+    "ecnl": [
+     4,
+     4
     ]
    },
    {
@@ -9984,6 +10118,18 @@
      13,
      21
     ]
+   },
+   {
+    "id": 134708,
+    "team": "Arkansas Comets FC",
+    "ours": [
+     14,
+     2
+    ],
+    "ecnl": [
+     13,
+     2
+    ]
    }
   ]
  },
@@ -10012,6 +10158,18 @@
   "name": "ECNL Boys Heartland",
   "kind": "points",
   "teams": [
+   {
+    "id": 81346,
+    "team": "Kansas Rush",
+    "ours": [
+     2,
+     6
+    ],
+    "ecnl": [
+     1,
+     3
+    ]
+   },
    {
     "id": 67849,
     "team": "Kansas City Athletics",
@@ -16525,6 +16683,18 @@
   "kind": "points",
   "teams": [
    {
+    "id": 68048,
+    "team": "NJ Crush FC",
+    "ours": [
+     4,
+     12
+    ],
+    "ecnl": [
+     3,
+     9
+    ]
+   },
+   {
     "id": 40112,
     "team": "Manhattan SC",
     "ours": [
@@ -16546,6 +16716,18 @@
     "ecnl": [
      3,
      4
+    ]
+   },
+   {
+    "id": 71229,
+    "team": "Long Island Slammers",
+    "ours": [
+     4,
+     1
+    ],
+    "ecnl": [
+     3,
+     1
     ]
    }
   ]
@@ -17916,6 +18098,37 @@
    130035,
    82108,
    81140
+  ]
+ },
+ {
+  "conf": "u16g-4269-41860",
+  "name": "ECNL Girls Ohio Valley",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 54724,
+    "team": "Internationals SC",
+    "ours": [
+     2,
+     1
+    ],
+    "ecnl": [
+     1,
+     0
+    ]
+   },
+   {
+    "id": 108210,
+    "team": "GTFC Impact",
+    "ours": [
+     3,
+     1
+    ],
+    "ecnl": [
+     2,
+     0
+    ]
+   }
   ]
  },
  {
