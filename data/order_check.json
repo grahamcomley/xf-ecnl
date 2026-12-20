@@ -7541,6 +7541,57 @@
   ]
  },
  {
+  "conf": "u16b-4340-41817",
+  "name": "ECNL RL Boys New England",
+  "ours": [
+   82517,
+   82497,
+   116996,
+   82071,
+   135061,
+   135318
+  ],
+  "ecnl": [
+   82517,
+   82497,
+   116996,
+   82071,
+   135318,
+   135061
+  ]
+ },
+ {
+  "conf": "u16b-4340-41817",
+  "name": "ECNL RL Boys New England",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 82517,
+    "team": "East Coast Surf SC",
+    "ours": [
+     3,
+     9
+    ],
+    "ecnl": [
+     2,
+     6
+    ]
+   },
+   {
+    "id": 135318,
+    "team": "Oakwood Soccer Club",
+    "ours": [
+     3,
+     1
+    ],
+    "ecnl": [
+     2,
+     1
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u16b-4341-40710",
   "name": "ECNL RL Boys Northeast",
   "ours": [
@@ -8780,13 +8831,13 @@
   "ours": [
    70531,
    69455,
+   54745,
    68979,
    133355,
-   54745,
    59141,
    36928,
-   60739,
-   134494
+   134494,
+   60739
   ],
   "ecnl": [
    69455,
@@ -8827,6 +8878,30 @@
     "ecnl": [
      2,
      4
+    ]
+   },
+   {
+    "id": 54745,
+    "team": "FC Pride Elite",
+    "ours": [
+     2,
+     4
+    ],
+    "ecnl": [
+     1,
+     1
+    ]
+   },
+   {
+    "id": 60739,
+    "team": "Pittsburgh Riverhounds",
+    "ours": [
+     3,
+     0
+    ],
+    "ecnl": [
+     2,
+     0
     ]
    }
   ]
