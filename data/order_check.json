@@ -4457,6 +4457,37 @@
   ]
  },
  {
+  "conf": "u14b-4339-40738",
+  "name": "ECNL RL Boys Twin Cities",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 119073,
+    "team": "Fusion Soccer Club",
+    "ours": [
+     9,
+     15
+    ],
+    "ecnl": [
+     8,
+     12
+    ]
+   },
+   {
+    "id": 119446,
+    "team": "Shakopee Soccer Association",
+    "ours": [
+     9,
+     5
+    ],
+    "ecnl": [
+     8,
+     5
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u14b-4340-41828",
   "name": "ECNL RL Boys New England",
   "ours": [
@@ -22832,14 +22863,14 @@
    113096,
    137627,
    137544,
+   119419,
    116191,
    119080,
-   119161,
-   119419,
    119470,
    119255,
    119451,
    137506,
+   119161,
    137553
   ],
   "ecnl": [
@@ -22862,6 +22893,18 @@
   "name": "ECNL RL Girls Twin Cities",
   "kind": "points",
   "teams": [
+   {
+    "id": 119419,
+    "team": "BOREAL FC",
+    "ours": [
+     1,
+     3
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   },
    {
     "id": 113096,
     "team": "Prior Lake SC",
@@ -22892,6 +22935,18 @@
     "ours": [
      1,
      3
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   },
+   {
+    "id": 119161,
+    "team": "Lakeville Soccer Club",
+    "ours": [
+     1,
+     0
     ],
     "ecnl": [
      0,
