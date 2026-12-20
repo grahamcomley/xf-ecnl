@@ -2526,37 +2526,6 @@
   ]
  },
  {
-  "conf": "u13b-4282-40503",
-  "name": "ECNL Boys North Atlantic",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 112981,
-    "team": "PSA Monmouth",
-    "ours": [
-     10,
-     13
-    ],
-    "ecnl": [
-     9,
-     10
-    ]
-   },
-   {
-    "id": 131025,
-    "team": "Baltimore Celtic",
-    "ours": [
-     10,
-     4
-    ],
-    "ecnl": [
-     9,
-     4
-    ]
-   }
-  ]
- },
- {
   "conf": "u13b-4283-40509",
   "name": "ECNL Boys Northern Cal",
   "ours": [
@@ -2832,10 +2801,10 @@
   "ecnl": [
    137523,
    137470,
-   137512,
    137474,
-   137566,
+   137512,
    137629,
+   137566,
    137592,
    137781,
    119435,
@@ -2846,61 +2815,6 @@
    137614,
    137620,
    137548
-  ]
- },
- {
-  "conf": "u13b-4339-40737",
-  "name": "ECNL RL Boys Twin Cities",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 137512,
-    "team": "Salvo SC",
-    "ours": [
-     8,
-     11
-    ],
-    "ecnl": [
-     7,
-     11
-    ]
-   },
-   {
-    "id": 137566,
-    "team": "Wave SC",
-    "ours": [
-     9,
-     5
-    ],
-    "ecnl": [
-     8,
-     5
-    ]
-   },
-   {
-    "id": 137781,
-    "team": "Centennial SC",
-    "ours": [
-     8,
-     20
-    ],
-    "ecnl": [
-     7,
-     17
-    ]
-   },
-   {
-    "id": 137121,
-    "team": "Park Valley United FC",
-    "ours": [
-     8,
-     15
-    ],
-    "ecnl": [
-     7,
-     12
-    ]
-   }
   ]
  },
  {
@@ -3026,61 +2940,6 @@
   ]
  },
  {
-  "conf": "u13b-4342-40683",
-  "name": "ECNL RL Boys North Atlantic",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 135334,
-    "team": "Maryland United FC",
-    "ours": [
-     13,
-     37
-    ],
-    "ecnl": [
-     12,
-     34
-    ]
-   },
-   {
-    "id": 113142,
-    "team": "World Class FC",
-    "ours": [
-     10,
-     22
-    ],
-    "ecnl": [
-     9,
-     19
-    ]
-   },
-   {
-    "id": 134216,
-    "team": "Delaware FC",
-    "ours": [
-     13,
-     23
-    ],
-    "ecnl": [
-     12,
-     23
-    ]
-   },
-   {
-    "id": 133261,
-    "team": "FC DELCO",
-    "ours": [
-     13,
-     20
-    ],
-    "ecnl": [
-     12,
-     20
-    ]
-   }
-  ]
- },
- {
   "conf": "u13b-4343-41489",
   "name": "ECNL RL Boys Mountain",
   "ours": [
@@ -3200,45 +3059,14 @@
   "ecnl": [
    133914,
    136475,
-   114161,
    132922,
+   114161,
    112569,
    114102,
    134359,
    113733,
    113235,
    131772
-  ]
- },
- {
-  "conf": "u13b-4346-41006",
-  "name": "ECNL RL Boys Florida",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 132922,
-    "team": "Strikers Miami FC",
-    "ours": [
-     6,
-     11
-    ],
-    "ecnl": [
-     5,
-     8
-    ]
-   },
-   {
-    "id": 113235,
-    "team": "Athletic Club Florida",
-    "ours": [
-     7,
-     3
-    ],
-    "ecnl": [
-     6,
-     3
-    ]
-   }
   ]
  },
  {
