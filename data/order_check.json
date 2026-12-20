@@ -5178,6 +5178,88 @@
   ]
  },
  {
+  "conf": "u15b-4275-40457",
+  "name": "ECNL Boys Heartland",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 94442,
+    "team": "OK Energy FC",
+    "ours": [
+     14,
+     29
+    ],
+    "ecnl": [
+     13,
+     26
+    ]
+   },
+   {
+    "id": 134705,
+    "team": "Arkansas Comets FC",
+    "ours": [
+     14,
+     10
+    ],
+    "ecnl": [
+     13,
+     9
+    ]
+   }
+  ]
+ },
+ {
+  "conf": "u15b-4275-40451",
+  "name": "ECNL Boys Heartland",
+  "ours": [
+   112787,
+   95651,
+   136409,
+   136339,
+   114373,
+   82020
+  ],
+  "ecnl": [
+   136409,
+   112787,
+   95651,
+   136339,
+   114373,
+   82020
+  ]
+ },
+ {
+  "conf": "u15b-4275-40451",
+  "name": "ECNL Boys Heartland",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 136409,
+    "team": "FC Wichita",
+    "ours": [
+     2,
+     3
+    ],
+    "ecnl": [
+     1,
+     3
+    ]
+   },
+   {
+    "id": 82020,
+    "team": "Kansas Rush",
+    "ours": [
+     2,
+     1
+    ],
+    "ecnl": [
+     1,
+     0
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u15b-4276-40469",
   "name": "ECNL Boys Mid-America",
   "ours": [
@@ -5379,8 +5461,8 @@
    69465,
    54743,
    71994,
-   59145,
    134496,
+   59145,
    69759
   ],
   "ecnl": [
@@ -5422,6 +5504,30 @@
     "ecnl": [
      2,
      6
+    ]
+   },
+   {
+    "id": 71994,
+    "team": "Ohio Premier",
+    "ours": [
+     3,
+     4
+    ],
+    "ecnl": [
+     2,
+     3
+    ]
+   },
+   {
+    "id": 134496,
+    "team": "RNY FC Youth",
+    "ours": [
+     2,
+     1
+    ],
+    "ecnl": [
+     1,
+     0
     ]
    },
    {
@@ -8024,11 +8130,30 @@
   ]
  },
  {
+  "conf": "u17b-4275-40459",
+  "name": "ECNL Boys Heartland",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 134707,
+    "team": "Arkansas Comets FC",
+    "ours": [
+     14,
+     7
+    ],
+    "ecnl": [
+     13,
+     7
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u17b-4275-40453",
   "name": "ECNL Boys Heartland",
   "ours": [
-   136402,
    82022,
+   136402,
    67848,
    112783,
    114371,
@@ -8041,6 +8166,25 @@
    112783,
    114371,
    67848
+  ]
+ },
+ {
+  "conf": "u17b-4275-40453",
+  "name": "ECNL Boys Heartland",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 82022,
+    "team": "Kansas Rush",
+    "ours": [
+     2,
+     6
+    ],
+    "ecnl": [
+     1,
+     3
+    ]
+   }
   ]
  },
  {
@@ -9770,8 +9914,8 @@
   "ours": [
    94773,
    130711,
-   70140,
    61244,
+   70140,
    59530,
    130376,
    69459,
@@ -9790,6 +9934,37 @@
    71184,
    131146,
    59530
+  ]
+ },
+ {
+  "conf": "u19b-4324-41516",
+  "name": "ECNL RL Boys GLA",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 61244,
+    "team": "Ohio Premier",
+    "ours": [
+     4,
+     9
+    ],
+    "ecnl": [
+     3,
+     6
+    ]
+   },
+   {
+    "id": 71184,
+    "team": "Cincinnati Elite FC",
+    "ours": [
+     6,
+     1
+    ],
+    "ecnl": [
+     5,
+     1
+    ]
+   }
   ]
  },
  {
