@@ -4043,6 +4043,18 @@
   "kind": "points",
   "teams": [
    {
+    "id": 91715,
+    "team": "Pipeline SC",
+    "ours": [
+     11,
+     25
+    ],
+    "ecnl": [
+     10,
+     22
+    ]
+   },
+   {
     "id": 112320,
     "team": "Baltimore Celtic",
     "ours": [
@@ -4064,6 +4076,18 @@
     "ecnl": [
      9,
      6
+    ]
+   },
+   {
+    "id": 134990,
+    "team": "Philadelphia Ukrainian Nationals",
+    "ours": [
+     12,
+     7
+    ],
+    "ecnl": [
+     11,
+     7
     ]
    }
   ]
