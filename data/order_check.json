@@ -1605,6 +1605,37 @@
   ]
  },
  {
+  "conf": "u12b-4366-40821",
+  "name": "Pre-ECNL Boys North Atlantic",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 135335,
+    "team": "Maryland United FC Pre-ECNL B2014/15",
+    "ours": [
+     12,
+     22
+    ],
+    "ecnl": [
+     11,
+     22
+    ]
+   },
+   {
+    "id": 112980,
+    "team": "PSA Monmouth - Pre-ECNL B2014/15 I",
+    "ours": [
+     11,
+     12
+    ],
+    "ecnl": [
+     10,
+     9
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u12b-4366-41039",
   "name": "Pre-ECNL Boys North Atlantic",
   "ours": [
@@ -15615,8 +15646,8 @@
   "ours": [
    68048,
    64302,
-   40112,
    95378,
+   40112,
    134021,
    117926,
    71229,
@@ -15631,6 +15662,37 @@
    71229,
    40112,
    136455
+  ]
+ },
+ {
+  "conf": "u15g-4310-41920",
+  "name": "ECNL RL Girls Northeast",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 40112,
+    "team": "Manhattan SC",
+    "ours": [
+     4,
+     6
+    ],
+    "ecnl": [
+     3,
+     6
+    ]
+   },
+   {
+    "id": 95378,
+    "team": "SUSA FC Northeast",
+    "ours": [
+     4,
+     7
+    ],
+    "ecnl": [
+     3,
+     4
+    ]
+   }
   ]
  },
  {
