@@ -1668,6 +1668,37 @@
   ]
  },
  {
+  "conf": "u12b-4366-41039",
+  "name": "Pre-ECNL Boys North Atlantic",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 135666,
+    "team": "Maryland United FC Pre-ECNL B2014/15 II",
+    "ours": [
+     12,
+     28
+    ],
+    "ecnl": [
+     11,
+     25
+    ]
+   },
+   {
+    "id": 126583,
+    "team": "PSA Monmouth Pre-ECNL B2014/15 ll",
+    "ours": [
+     11,
+     0
+    ],
+    "ecnl": [
+     10,
+     0
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u12b-4370-41048",
   "name": "Pre-ECNL Boys Southern Cal",
   "ours": [
@@ -6688,6 +6719,37 @@
   ]
  },
  {
+  "conf": "u16b-4275-40458",
+  "name": "ECNL Boys Heartland",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 131679,
+    "team": "Gretna Elite Academy",
+    "ours": [
+     14,
+     35
+    ],
+    "ecnl": [
+     13,
+     32
+    ]
+   },
+   {
+    "id": 136137,
+    "team": "Sporting Nebraska FC",
+    "ours": [
+     14,
+     17
+    ],
+    "ecnl": [
+     13,
+     17
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u16b-4275-40452",
   "name": "ECNL Boys Heartland",
   "ours": [
@@ -6705,6 +6767,37 @@
    116975,
    114372,
    136405
+  ]
+ },
+ {
+  "conf": "u16b-4275-40452",
+  "name": "ECNL Boys Heartland",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 136342,
+    "team": "Union KC Soccer Club",
+    "ours": [
+     4,
+     10
+    ],
+    "ecnl": [
+     3,
+     7
+    ]
+   },
+   {
+    "id": 81717,
+    "team": "Kansas City Athletics",
+    "ours": [
+     4,
+     0
+    ],
+    "ecnl": [
+     3,
+     0
+    ]
+   }
   ]
  },
  {
@@ -15341,9 +15434,9 @@
   "name": "ECNL Girls New England",
   "ours": [
    61500,
-   48903,
-   134372,
    68848,
+   134372,
+   48903,
    134811,
    81552,
    61270,
@@ -15367,6 +15460,30 @@
   "name": "ECNL Girls New England",
   "kind": "points",
   "teams": [
+   {
+    "id": 48903,
+    "team": "World Class FC",
+    "ours": [
+     3,
+     6
+    ],
+    "ecnl": [
+     2,
+     6
+    ]
+   },
+   {
+    "id": 68848,
+    "team": "SUSA FC",
+    "ours": [
+     2,
+     6
+    ],
+    "ecnl": [
+     1,
+     3
+    ]
+   },
    {
     "id": 69502,
     "team": "FSA FC",
@@ -15487,9 +15604,9 @@
   "ours": [
    134640,
    59470,
+   95897,
    59612,
    133464,
-   95897,
    133000
   ],
   "ecnl": [
@@ -15499,6 +15616,37 @@
    133464,
    95897,
    133000
+  ]
+ },
+ {
+  "conf": "u15g-4269-41862",
+  "name": "ECNL Girls Ohio Valley",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 95897,
+    "team": "Indy Eleven",
+    "ours": [
+     2,
+     4
+    ],
+    "ecnl": [
+     1,
+     1
+    ]
+   },
+   {
+    "id": 133000,
+    "team": "Racing Louisville Academy",
+    "ours": [
+     5,
+     0
+    ],
+    "ecnl": [
+     4,
+     0
+    ]
+   }
   ]
  },
  {
@@ -15867,6 +16015,44 @@
    130624,
    112721,
    113219
+  ]
+ },
+ {
+  "conf": "u15g-4301-41618",
+  "name": "ECNL RL Girls GLA",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 112721,
+    "team": "Manta",
+    "ours": [
+     3,
+     0
+    ],
+    "ecnl": [
+     2,
+     0
+    ]
+   }
+  ]
+ },
+ {
+  "conf": "u15g-4301-41612",
+  "name": "ECNL RL Girls GLA",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 82283,
+    "team": "FC Dayton",
+    "ours": [
+     3,
+     7
+    ],
+    "ecnl": [
+     2,
+     4
+    ]
+   }
   ]
  },
  {
@@ -16436,6 +16622,37 @@
    95087,
    95348,
    87501
+  ]
+ },
+ {
+  "conf": "u15g-4314-41411",
+  "name": "ECNL RL Girls Southeast",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 131882,
+    "team": "Charlotte SA Gold",
+    "ours": [
+     16,
+     38
+    ],
+    "ecnl": [
+     15,
+     35
+    ]
+   },
+   {
+    "id": 131505,
+    "team": "GSA",
+    "ours": [
+     16,
+     6
+    ],
+    "ecnl": [
+     15,
+     6
+    ]
+   }
   ]
  },
  {
@@ -17371,10 +17588,10 @@
    46955,
    134373,
    59943,
+   40890,
    46951,
    69533,
    134807,
-   40890,
    82324,
    60789
   ],
@@ -17395,6 +17612,30 @@
   "name": "ECNL Girls New England",
   "kind": "points",
   "teams": [
+   {
+    "id": 59943,
+    "team": "SUSA FC",
+    "ours": [
+     2,
+     4
+    ],
+    "ecnl": [
+     1,
+     3
+    ]
+   },
+   {
+    "id": 40890,
+    "team": "World Class FC",
+    "ours": [
+     3,
+     3
+    ],
+    "ecnl": [
+     2,
+     2
+    ]
+   },
    {
     "id": 134807,
     "team": "East Meadow Soccer Club",
@@ -18577,8 +18818,8 @@
    128082,
    69710,
    34875,
-   53320,
-   134965
+   134965,
+   53320
   ],
   "ecnl": [
    128082,
@@ -18586,6 +18827,37 @@
    53320,
    134965,
    34875
+  ]
+ },
+ {
+  "conf": "u16g-4404-41304",
+  "name": "ECNL Girls North Atlantic League Cup",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 69710,
+    "team": "Maryland United FC",
+    "ours": [
+     4,
+     9
+    ],
+    "ecnl": [
+     3,
+     6
+    ]
+   },
+   {
+    "id": 53320,
+    "team": "Pipeline SC",
+    "ours": [
+     2,
+     0
+    ],
+    "ecnl": [
+     1,
+     0
+    ]
+   }
   ]
  },
  {
@@ -18604,6 +18876,37 @@
    74777,
    135186,
    128284
+  ]
+ },
+ {
+  "conf": "u16g-4405-41308",
+  "name": "ECNL RL Girls North Atlantic League Cup",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 81397,
+    "team": "Maryland United FC",
+    "ours": [
+     4,
+     2
+    ],
+    "ecnl": [
+     3,
+     1
+    ]
+   },
+   {
+    "id": 55345,
+    "team": "Pipeline SC",
+    "ours": [
+     2,
+     1
+    ],
+    "ecnl": [
+     1,
+     0
+    ]
+   }
   ]
  },
  {
@@ -19512,6 +19815,25 @@
   ]
  },
  {
+  "conf": "u17g-4301-41620",
+  "name": "ECNL RL Girls GLA",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 113118,
+    "team": "Manta",
+    "ours": [
+     3,
+     0
+    ],
+    "ecnl": [
+     2,
+     0
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u17g-4301-41614",
   "name": "ECNL RL Girls GLA",
   "ours": [
@@ -19529,6 +19851,25 @@
    113793,
    133379,
    95222
+  ]
+ },
+ {
+  "conf": "u17g-4301-41614",
+  "name": "ECNL RL Girls GLA",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 69911,
+    "team": "FC Dayton",
+    "ours": [
+     3,
+     6
+    ],
+    "ecnl": [
+     2,
+     3
+    ]
+   }
   ]
  },
  {
@@ -21255,6 +21596,45 @@
   ]
  },
  {
+  "conf": "u19g-4301-41621",
+  "name": "ECNL RL Girls GLA",
+  "ours": [
+   113216,
+   106541,
+   130585,
+   114226,
+   130629,
+   113119
+  ],
+  "ecnl": [
+   113216,
+   106541,
+   130585,
+   114226,
+   113119,
+   130629
+  ]
+ },
+ {
+  "conf": "u19g-4301-41621",
+  "name": "ECNL RL Girls GLA",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 113119,
+    "team": "Manta",
+    "ours": [
+     1,
+     0
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u19g-4301-41615",
   "name": "ECNL RL Girls GLA",
   "ours": [
@@ -21272,6 +21652,25 @@
    94726,
    133380,
    95221
+  ]
+ },
+ {
+  "conf": "u19g-4301-41615",
+  "name": "ECNL RL Girls GLA",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 69913,
+    "team": "FC Dayton",
+    "ours": [
+     3,
+     9
+    ],
+    "ecnl": [
+     2,
+     6
+    ]
+   }
   ]
  },
  {
