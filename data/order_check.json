@@ -2463,6 +2463,37 @@
   ]
  },
  {
+  "conf": "u13b-4282-40503",
+  "name": "ECNL Boys North Atlantic",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 115685,
+    "team": "Maryland United FC",
+    "ours": [
+     12,
+     30
+    ],
+    "ecnl": [
+     11,
+     27
+    ]
+   },
+   {
+    "id": 112981,
+    "team": "PSA Monmouth",
+    "ours": [
+     11,
+     13
+    ],
+    "ecnl": [
+     10,
+     13
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u13b-4283-40509",
   "name": "ECNL Boys Northern Cal",
   "ours": [
@@ -10681,8 +10712,8 @@
   "conf": "u19b-4285-40532",
   "name": "ECNL Boys Ohio Valley",
   "ours": [
-   59991,
    12949,
+   59991,
    134493,
    133356,
    60138,
@@ -10709,6 +10740,18 @@
   "kind": "points",
   "teams": [
    {
+    "id": 12949,
+    "team": "WNY Flash",
+    "ours": [
+     2,
+     6
+    ],
+    "ecnl": [
+     1,
+     3
+    ]
+   },
+   {
     "id": 59991,
     "team": "FC Pride Elite",
     "ours": [
@@ -10730,6 +10773,18 @@
     "ecnl": [
      2,
      1
+    ]
+   },
+   {
+    "id": 60424,
+    "team": "Ohio Elite SA",
+    "ours": [
+     3,
+     0
+    ],
+    "ecnl": [
+     2,
+     0
     ]
    }
   ]
