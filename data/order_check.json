@@ -21953,8 +21953,8 @@
   "conf": "u19g-4310-41923",
   "name": "ECNL RL Girls Northeast",
   "ours": [
-   62014,
    68037,
+   62014,
    82382,
    134026,
    136458,
@@ -21969,6 +21969,37 @@
    99616,
    76105,
    134026
+  ]
+ },
+ {
+  "conf": "u19g-4310-41923",
+  "name": "ECNL RL Girls Northeast",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 68037,
+    "team": "NJ Crush FC",
+    "ours": [
+     3,
+     9
+    ],
+    "ecnl": [
+     2,
+     6
+    ]
+   },
+   {
+    "id": 82382,
+    "team": "SUSA FC Northeast",
+    "ours": [
+     3,
+     6
+    ],
+    "ecnl": [
+     2,
+     6
+    ]
+   }
   ]
  },
  {
