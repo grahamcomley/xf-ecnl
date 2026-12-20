@@ -6174,8 +6174,8 @@
    134184,
    81900,
    129036,
-   79917,
    131456,
+   79917,
    95359,
    95349,
    94989,
@@ -6222,6 +6222,30 @@
     "ecnl": [
      17,
      21
+    ]
+   },
+   {
+    "id": 131456,
+    "team": "CESA Triumph Surge",
+    "ours": [
+     18,
+     23
+    ],
+    "ecnl": [
+     17,
+     20
+    ]
+   },
+   {
+    "id": 95349,
+    "team": "Concorde Fire Premier",
+    "ours": [
+     18,
+     18
+    ],
+    "ecnl": [
+     17,
+     18
     ]
    }
   ]
@@ -8474,6 +8498,57 @@
    136506,
    134354,
    117284
+  ]
+ },
+ {
+  "conf": "u17b-4340-41818",
+  "name": "ECNL RL Boys New England",
+  "ours": [
+   49657,
+   59880,
+   70074,
+   135317,
+   116997,
+   135059
+  ],
+  "ecnl": [
+   49657,
+   59880,
+   116997,
+   135317,
+   70074,
+   135059
+  ]
+ },
+ {
+  "conf": "u17b-4340-41818",
+  "name": "ECNL RL Boys New England",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 116997,
+    "team": "AC Connecticut",
+    "ours": [
+     3,
+     4
+    ],
+    "ecnl": [
+     2,
+     4
+    ]
+   },
+   {
+    "id": 70074,
+    "team": "Manhattan SC",
+    "ours": [
+     3,
+     6
+    ],
+    "ecnl": [
+     2,
+     3
+    ]
+   }
   ]
  },
  {
@@ -18225,8 +18300,8 @@
    134136,
    134858,
    94342,
-   134142,
    134414,
+   134142,
    134305,
    59750,
    127910,
@@ -18238,37 +18313,6 @@
    131833,
    68013,
    114378
-  ]
- },
- {
-  "conf": "u17g-4264-40561",
-  "name": "ECNL Girls Midwest",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 131833,
-    "team": "Gretna Elite Academy",
-    "ours": [
-     15,
-     30
-    ],
-    "ecnl": [
-     14,
-     30
-    ]
-   },
-   {
-    "id": 134414,
-    "team": "MN Thunder Academy",
-    "ours": [
-     9,
-     16
-    ],
-    "ecnl": [
-     8,
-     13
-    ]
-   }
   ]
  },
  {
@@ -18287,93 +18331,14 @@
   ],
   "ecnl": [
    36636,
-   134374,
+   59680,
    14328,
+   134374,
    59799,
    68939,
-   60791,
-   36635,
    134805,
-   59680
-  ]
- },
- {
-  "conf": "u17g-4265-40567",
-  "name": "ECNL Girls New England",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 134374,
-    "team": "Select",
-    "ours": [
-     2,
-     3
-    ],
-    "ecnl": [
-     1,
-     3
-    ]
-   },
-   {
-    "id": 14328,
-    "team": "World Class FC",
-    "ours": [
-     2,
-     6
-    ],
-    "ecnl": [
-     1,
-     3
-    ]
-   },
-   {
-    "id": 36635,
-    "team": "FC Stars White",
-    "ours": [
-     3,
-     6
-    ],
-    "ecnl": [
-     2,
-     3
-    ]
-   },
-   {
-    "id": 134805,
-    "team": "East Meadow Soccer Club",
-    "ours": [
-     1,
-     0
-    ],
-    "ecnl": [
-     0,
-     0
-    ]
-   },
-   {
-    "id": 59680,
-    "team": "SUSA FC",
-    "ours": [
-     1,
-     3
-    ],
-    "ecnl": [
-     0,
-     0
-    ]
-   },
-   {
-    "id": 60791,
-    "team": "FSA FC",
-    "ours": [
-     3,
-     0
-    ],
-    "ecnl": [
-     2,
-     0
-    ]
-   }
+   60791,
+   36635
   ]
  },
  {
@@ -18629,32 +18594,27 @@
  {
   "conf": "u17g-4296-40753",
   "name": "ECNL RL Girls Carolinas",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 134667,
-    "team": "Wilmington Hammerheads",
-    "ours": [
-     11,
-     6
-    ],
-    "ecnl": [
-     10,
-     6
-    ]
-   },
-   {
-    "id": 131908,
-    "team": "Catawba Valley YSA",
-    "ours": [
-     11,
-     6
-    ],
-    "ecnl": [
-     10,
-     3
-    ]
-   }
+  "ours": [
+   131170,
+   131307,
+   69195,
+   132379,
+   59926,
+   69282,
+   134667,
+   131908,
+   129052
+  ],
+  "ecnl": [
+   131170,
+   131307,
+   69195,
+   132379,
+   59926,
+   69282,
+   131908,
+   129052,
+   134667
   ]
  },
  {
@@ -18784,25 +18744,6 @@
   ]
  },
  {
-  "conf": "u17g-4301-41620",
-  "name": "ECNL RL Girls GLA",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 113217,
-    "team": "Northern Steel",
-    "ours": [
-     4,
-     12
-    ],
-    "ecnl": [
-     3,
-     9
-    ]
-   }
-  ]
- },
- {
   "conf": "u17g-4301-41614",
   "name": "ECNL RL Girls GLA",
   "ours": [
@@ -18820,25 +18761,6 @@
    113793,
    133379,
    95222
-  ]
- },
- {
-  "conf": "u17g-4301-41614",
-  "name": "ECNL RL Girls GLA",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 113793,
-    "team": "Columbus Force",
-    "ours": [
-     3,
-     0
-    ],
-    "ecnl": [
-     2,
-     0
-    ]
-   }
   ]
  },
  {
@@ -19084,45 +19006,14 @@
   ],
   "ecnl": [
    69532,
+   59681,
    69996,
    47763,
    40679,
    134396,
    47762,
    60792,
-   134822,
-   59681
-  ]
- },
- {
-  "conf": "u17g-4308-41402",
-  "name": "ECNL RL Girls New England",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 60792,
-    "team": "FSA FC",
-    "ours": [
-     3,
-     3
-    ],
-    "ecnl": [
-     2,
-     3
-    ]
-   },
-   {
-    "id": 59681,
-    "team": "SUSA FC",
-    "ours": [
-     1,
-     3
-    ],
-    "ecnl": [
-     0,
-     0
-    ]
-   }
+   134822
   ]
  },
  {
@@ -19170,66 +19061,11 @@
    66868,
    68038,
    136457,
-   82383,
    134024,
    76104,
    40103,
-   99615
-  ]
- },
- {
-  "conf": "u17g-4310-41922",
-  "name": "ECNL RL Girls Northeast",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 66868,
-    "team": "Long Island Slammers",
-    "ours": [
-     3,
-     9
-    ],
-    "ecnl": [
-     2,
-     6
-    ]
-   },
-   {
-    "id": 68038,
-    "team": "NJ Crush FC",
-    "ours": [
-     3,
-     9
-    ],
-    "ecnl": [
-     2,
-     6
-    ]
-   },
-   {
-    "id": 82383,
-    "team": "SUSA FC Northeast",
-    "ours": [
-     3,
-     3
-    ],
-    "ecnl": [
-     2,
-     3
-    ]
-   },
-   {
-    "id": 40103,
-    "team": "Manhattan SC",
-    "ours": [
-     3,
-     1
-    ],
-    "ecnl": [
-     2,
-     1
-    ]
-   }
+   99615,
+   82383
   ]
  },
  {
@@ -19375,85 +19211,6 @@
   ]
  },
  {
-  "conf": "u17g-4313-41481",
-  "name": "ECNL RL Girls Ohio Valley",
-  "ours": [
-   68815,
-   113295,
-   134008,
-   69456,
-   69583,
-   133470,
-   70107,
-   133006
-  ],
-  "ecnl": [
-   69456,
-   68815,
-   113295,
-   134008,
-   69583,
-   70107,
-   133470,
-   133006
-  ]
- },
- {
-  "conf": "u17g-4313-41481",
-  "name": "ECNL RL Girls Ohio Valley",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 69456,
-    "team": "Ohio Elite SA",
-    "ours": [
-     3,
-     6
-    ],
-    "ecnl": [
-     2,
-     6
-    ]
-   },
-   {
-    "id": 69583,
-    "team": "Ohio Galaxies FC",
-    "ours": [
-     2,
-     3
-    ],
-    "ecnl": [
-     1,
-     0
-    ]
-   },
-   {
-    "id": 133470,
-    "team": "Tennessee SC",
-    "ours": [
-     3,
-     3
-    ],
-    "ecnl": [
-     2,
-     0
-    ]
-   },
-   {
-    "id": 133006,
-    "team": "Racing Louisville Academy",
-    "ours": [
-     4,
-     0
-    ],
-    "ecnl": [
-     3,
-     0
-    ]
-   }
-  ]
- },
- {
   "conf": "u17g-4313-41475",
   "name": "ECNL RL Girls Ohio Valley",
   "ours": [
@@ -19501,37 +19258,6 @@
    67129,
    68838,
    68803
-  ]
- },
- {
-  "conf": "u17g-4314-41413",
-  "name": "ECNL RL Girls Southeast",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 68803,
-    "team": "Concorde Fire Platinum",
-    "ours": [
-     16,
-     27
-    ],
-    "ecnl": [
-     15,
-     24
-    ]
-   },
-   {
-    "id": 131879,
-    "team": "Charlotte SA Gold",
-    "ours": [
-     15,
-     18
-    ],
-    "ecnl": [
-     14,
-     18
-    ]
-   }
   ]
  },
  {
@@ -19664,97 +19390,18 @@
    137553
   ],
   "ecnl": [
+   137544,
+   119419,
    119451,
    119255,
    137553,
+   137627,
    113096,
    116191,
-   137544,
-   119419,
-   119470,
-   137627,
-   119080,
+   137506,
    119161,
-   137506
-  ]
- },
- {
-  "conf": "u17g-4318-42311",
-  "name": "ECNL RL Girls Twin Cities",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 119419,
-    "team": "BOREAL FC",
-    "ours": [
-     1,
-     3
-    ],
-    "ecnl": [
-     0,
-     0
-    ]
-   },
-   {
-    "id": 113096,
-    "team": "Prior Lake SC",
-    "ours": [
-     2,
-     6
-    ],
-    "ecnl": [
-     1,
-     3
-    ]
-   },
-   {
-    "id": 116191,
-    "team": "St Croix",
-    "ours": [
-     2,
-     3
-    ],
-    "ecnl": [
-     1,
-     3
-    ]
-   },
-   {
-    "id": 137627,
-    "team": "DASC",
-    "ours": [
-     1,
-     3
-    ],
-    "ecnl": [
-     0,
-     0
-    ]
-   },
-   {
-    "id": 119161,
-    "team": "Lakeville Soccer Club",
-    "ours": [
-     1,
-     0
-    ],
-    "ecnl": [
-     0,
-     0
-    ]
-   },
-   {
-    "id": 137506,
-    "team": "Park Valley United FC",
-    "ours": [
-     1,
-     0
-    ],
-    "ecnl": [
-     0,
-     0
-    ]
-   }
+   119470,
+   119080
   ]
  },
  {
@@ -19874,66 +19521,11 @@
    131597
   ],
   "ecnl": [
+   135493,
+   59671,
    128285,
    131597,
-   135493,
-   135176,
-   59671
-  ]
- },
- {
-  "conf": "u17g-4404-41519",
-  "name": "ECNL Girls North Atlantic League Cup",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 135176,
-    "team": "Bethesda SC",
-    "ours": [
-     3,
-     6
-    ],
-    "ecnl": [
-     2,
-     3
-    ]
-   },
-   {
-    "id": 128285,
-    "team": "PDA White",
-    "ours": [
-     3,
-     1
-    ],
-    "ecnl": [
-     2,
-     1
-    ]
-   },
-   {
-    "id": 131597,
-    "team": "HEX FC Bucks",
-    "ours": [
-     3,
-     1
-    ],
-    "ecnl": [
-     2,
-     1
-    ]
-   },
-   {
-    "id": 59671,
-    "team": "FC DELCO",
-    "ours": [
-     1,
-     3
-    ],
-    "ecnl": [
-     0,
-     0
-    ]
-   }
+   135176
   ]
  },
  {
@@ -19949,64 +19541,9 @@
   "ecnl": [
    128084,
    134964,
-   21396,
    46948,
-   62050
-  ]
- },
- {
-  "conf": "u17g-4404-41305",
-  "name": "ECNL Girls North Atlantic League Cup",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 128084,
-    "team": "PDA Blue",
-    "ours": [
-     3,
-     7
-    ],
-    "ecnl": [
-     2,
-     4
-    ]
-   },
-   {
-    "id": 134964,
-    "team": "Philadelphia Ukrainian Nationals",
-    "ours": [
-     3,
-     4
-    ],
-    "ecnl": [
-     2,
-     1
-    ]
-   },
-   {
-    "id": 46948,
-    "team": "Pipeline SC",
-    "ours": [
-     1,
-     0
-    ],
-    "ecnl": [
-     0,
-     0
-    ]
-   },
-   {
-    "id": 62050,
-    "team": "Maryland United FC",
-    "ours": [
-     3,
-     0
-    ],
-    "ecnl": [
-     2,
-     0
-    ]
-   }
+   62050,
+   21396
   ]
  },
  {
@@ -20020,115 +19557,11 @@
    131609
   ],
   "ecnl": [
-   135494,
    128286,
+   135494,
    135187,
-   131609,
-   68933
-  ]
- },
- {
-  "conf": "u17g-4405-41926",
-  "name": "ECNL RL Girls North Atlantic League Cup",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 128286,
-    "team": "PDA White",
-    "ours": [
-     3,
-     7
-    ],
-    "ecnl": [
-     2,
-     6
-    ]
-   },
-   {
-    "id": 135187,
-    "team": "Bethesda SC",
-    "ours": [
-     3,
-     3
-    ],
-    "ecnl": [
-     2,
-     0
-    ]
-   },
-   {
-    "id": 131609,
-    "team": "HEX FC Bucks",
-    "ours": [
-     3,
-     0
-    ],
-    "ecnl": [
-     2,
-     0
-    ]
-   },
-   {
-    "id": 68933,
-    "team": "FC DELCO",
-    "ours": [
-     1,
-     1
-    ],
-    "ecnl": [
-     0,
-     0
-    ]
-   }
-  ]
- },
- {
-  "conf": "u17g-4405-41309",
-  "name": "ECNL RL Girls North Atlantic League Cup",
-  "ours": [
-   128085,
-   134973,
-   69500,
-   55349,
-   81693
-  ],
-  "ecnl": [
-   128085,
-   134973,
-   69500,
-   81693,
-   55349
-  ]
- },
- {
-  "conf": "u17g-4405-41309",
-  "name": "ECNL RL Girls North Atlantic League Cup",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 128085,
-    "team": "PDA Blue",
-    "ours": [
-     3,
-     9
-    ],
-    "ecnl": [
-     2,
-     6
-    ]
-   },
-   {
-    "id": 55349,
-    "team": "Pipeline SC",
-    "ours": [
-     1,
-     0
-    ],
-    "ecnl": [
-     0,
-     0
-    ]
-   }
+   68933,
+   131609
   ]
  },
  {
