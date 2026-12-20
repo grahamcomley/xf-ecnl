@@ -6940,10 +6940,10 @@
    69464,
    71993,
    36939,
-   59143,
-   134495,
    54744,
-   60738
+   60738,
+   59143,
+   134495
   ],
   "ecnl": [
    82740,
@@ -6984,6 +6984,30 @@
     "ecnl": [
      1,
      3
+    ]
+   },
+   {
+    "id": 54744,
+    "team": "FC Pride Elite",
+    "ours": [
+     2,
+     1
+    ],
+    "ecnl": [
+     1,
+     0
+    ]
+   },
+   {
+    "id": 60738,
+    "team": "Pittsburgh Riverhounds",
+    "ours": [
+     3,
+     1
+    ],
+    "ecnl": [
+     2,
+     0
     ]
    }
   ]
@@ -8135,6 +8159,18 @@
   "kind": "points",
   "teams": [
    {
+    "id": 69198,
+    "team": "OK Energy FC",
+    "ours": [
+     14,
+     9
+    ],
+    "ecnl": [
+     13,
+     8
+    ]
+   },
+   {
     "id": 134707,
     "team": "Arkansas Comets FC",
     "ours": [
@@ -8153,8 +8189,8 @@
   "name": "ECNL Boys Heartland",
   "ours": [
    82022,
-   136402,
    67848,
+   136402,
    112783,
    114371,
    136345
@@ -8173,6 +8209,18 @@
   "name": "ECNL Boys Heartland",
   "kind": "points",
   "teams": [
+   {
+    "id": 136402,
+    "team": "FC Wichita",
+    "ours": [
+     2,
+     4
+    ],
+    "ecnl": [
+     1,
+     3
+    ]
+   },
    {
     "id": 82022,
     "team": "Kansas Rush",
@@ -8271,6 +8319,57 @@
    134424,
    134345,
    69124
+  ]
+ },
+ {
+  "conf": "u17b-4281-40501",
+  "name": "ECNL Boys New England",
+  "ours": [
+   117477,
+   114492,
+   70073,
+   84148,
+   135302,
+   134840
+  ],
+  "ecnl": [
+   114492,
+   117477,
+   70073,
+   84148,
+   135302,
+   134840
+  ]
+ },
+ {
+  "conf": "u17b-4281-40501",
+  "name": "ECNL Boys New England",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 117477,
+    "team": "East Coast Surf SC",
+    "ours": [
+     3,
+     9
+    ],
+    "ecnl": [
+     2,
+     6
+    ]
+   },
+   {
+    "id": 135302,
+    "team": "Oakwood Soccer Club",
+    "ours": [
+     3,
+     1
+    ],
+    "ecnl": [
+     2,
+     1
+    ]
+   }
   ]
  },
  {
@@ -8558,8 +8657,8 @@
   "name": "ECNL RL Boys GLA",
   "ours": [
    59528,
-   130710,
    68980,
+   130710,
    70141,
    94774,
    69458,
@@ -8579,6 +8678,37 @@
    130377,
    131148,
    59528
+  ]
+ },
+ {
+  "conf": "u17b-4324-41515",
+  "name": "ECNL RL Boys GLA",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 68980,
+    "team": "Ohio Premier",
+    "ours": [
+     4,
+     10
+    ],
+    "ecnl": [
+     3,
+     7
+    ]
+   },
+   {
+    "id": 71185,
+    "team": "Cincinnati Elite FC",
+    "ours": [
+     6,
+     2
+    ],
+    "ecnl": [
+     5,
+     2
+    ]
+   }
   ]
  },
  {
@@ -8682,8 +8812,8 @@
    49657,
    59880,
    70074,
-   135317,
    116997,
+   135317,
    135059
   ],
   "ecnl": [
@@ -8701,8 +8831,32 @@
   "kind": "points",
   "teams": [
    {
+    "id": 49657,
+    "team": "East Coast Surf SC",
+    "ours": [
+     3,
+     9
+    ],
+    "ecnl": [
+     2,
+     6
+    ]
+   },
+   {
     "id": 116997,
     "team": "AC Connecticut",
+    "ours": [
+     3,
+     4
+    ],
+    "ecnl": [
+     2,
+     4
+    ]
+   },
+   {
+    "id": 135317,
+    "team": "Oakwood Soccer Club",
     "ours": [
      3,
      4
@@ -9678,18 +9832,18 @@
   "conf": "u19b-4282-40508",
   "name": "ECNL Boys North Atlantic",
   "ours": [
+   46873,
    133141,
    134181,
-   112986,
    134267,
    134938,
    134978,
    135495,
    40389,
    46026,
-   46873,
    59254,
-   82612
+   82612,
+   112986
   ],
   "ecnl": [
    134181,
@@ -9704,6 +9858,37 @@
    112986,
    82612,
    40389
+  ]
+ },
+ {
+  "conf": "u19b-4282-40508",
+  "name": "ECNL Boys North Atlantic",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 46873,
+    "team": "Maryland United FC",
+    "ours": [
+     1,
+     3
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   },
+   {
+    "id": 112986,
+    "team": "PSA Monmouth",
+    "ours": [
+     1,
+     0
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   }
   ]
  },
  {
@@ -9914,8 +10099,8 @@
   "ours": [
    94773,
    130711,
-   61244,
    70140,
+   61244,
    59530,
    130376,
    69459,
@@ -9942,6 +10127,18 @@
   "kind": "points",
   "teams": [
    {
+    "id": 70140,
+    "team": "Columbus Force",
+    "ours": [
+     4,
+     9
+    ],
+    "ecnl": [
+     3,
+     6
+    ]
+   },
+   {
     "id": 61244,
     "team": "Ohio Premier",
     "ours": [
@@ -9951,6 +10148,18 @@
     "ecnl": [
      3,
      6
+    ]
+   },
+   {
+    "id": 69459,
+    "team": "Ohio Elite SA",
+    "ours": [
+     4,
+     3
+    ],
+    "ecnl": [
+     3,
+     3
     ]
    },
    {
@@ -17078,8 +17287,8 @@
    59943,
    46951,
    69533,
-   40890,
    134807,
+   40890,
    82324,
    60789
   ],
@@ -17093,6 +17302,37 @@
    46951,
    69533,
    60789
+  ]
+ },
+ {
+  "conf": "u16g-4265-40566",
+  "name": "ECNL Girls New England",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 134807,
+    "team": "East Meadow Soccer Club",
+    "ours": [
+     2,
+     2
+    ],
+    "ecnl": [
+     1,
+     1
+    ]
+   },
+   {
+    "id": 60789,
+    "team": "FSA FC",
+    "ours": [
+     4,
+     1
+    ],
+    "ecnl": [
+     3,
+     0
+    ]
+   }
   ]
  },
  {
@@ -19399,6 +19639,37 @@
   ]
  },
  {
+  "conf": "u17g-4310-41922",
+  "name": "ECNL RL Girls Northeast",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 66868,
+    "team": "Long Island Slammers",
+    "ours": [
+     4,
+     12
+    ],
+    "ecnl": [
+     3,
+     9
+    ]
+   },
+   {
+    "id": 68038,
+    "team": "NJ Crush FC",
+    "ours": [
+     4,
+     9
+    ],
+    "ecnl": [
+     3,
+     9
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u17g-4310-41914",
   "name": "ECNL RL Girls Northeast",
   "ours": [
@@ -20338,6 +20609,37 @@
    136040,
    33175,
    134120
+  ]
+ },
+ {
+  "conf": "u19g-4264-40562",
+  "name": "ECNL Girls Midwest",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 134415,
+    "team": "MN Thunder Academy",
+    "ours": [
+     10,
+     21
+    ],
+    "ecnl": [
+     9,
+     18
+    ]
+   },
+   {
+    "id": 53835,
+    "team": "FC Wisconsin",
+    "ours": [
+     15,
+     0
+    ],
+    "ecnl": [
+     14,
+     0
+    ]
+   }
   ]
  },
  {
