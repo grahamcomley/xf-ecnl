@@ -7030,8 +7030,8 @@
   "ours": [
    82740,
    133354,
-   69464,
    71993,
+   69464,
    36939,
    54744,
    60738,
@@ -7092,6 +7092,18 @@
     ]
    },
    {
+    "id": 71993,
+    "team": "Ohio Premier",
+    "ours": [
+     3,
+     5
+    ],
+    "ecnl": [
+     2,
+     2
+    ]
+   },
+   {
     "id": 36939,
     "team": "WNY Flash",
     "ours": [
@@ -7101,6 +7113,18 @@
     "ecnl": [
      1,
      1
+    ]
+   },
+   {
+    "id": 134495,
+    "team": "RNY FC Youth",
+    "ours": [
+     2,
+     0
+    ],
+    "ecnl": [
+     1,
+     0
     ]
    },
    {
@@ -18759,6 +18783,37 @@
   ]
  },
  {
+  "conf": "u16g-4314-41412",
+  "name": "ECNL RL Girls Southeast",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 131880,
+    "team": "Charlotte SA Gold",
+    "ours": [
+     16,
+     36
+    ],
+    "ecnl": [
+     15,
+     35
+    ]
+   },
+   {
+    "id": 131504,
+    "team": "GSA",
+    "ours": [
+     16,
+     23
+    ],
+    "ecnl": [
+     15,
+     22
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u16g-4317-41391",
   "name": "ECNL RL Girls Texas",
   "ours": [
@@ -19590,6 +19645,37 @@
    131833,
    68013,
    114378
+  ]
+ },
+ {
+  "conf": "u17g-4264-40561",
+  "name": "ECNL Girls Midwest",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 134414,
+    "team": "MN Thunder Academy",
+    "ours": [
+     10,
+     19
+    ],
+    "ecnl": [
+     9,
+     16
+    ]
+   },
+   {
+    "id": 68013,
+    "team": "FC Wisconsin",
+    "ours": [
+     15,
+     16
+    ],
+    "ecnl": [
+     14,
+     16
+    ]
+   }
   ]
  },
  {
