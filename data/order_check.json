@@ -10250,6 +10250,18 @@
     ]
    },
    {
+    "id": 57760,
+    "team": "OK Energy FC",
+    "ours": [
+     14,
+     21
+    ],
+    "ecnl": [
+     13,
+     18
+    ]
+   },
+   {
     "id": 134708,
     "team": "Arkansas Comets FC",
     "ours": [
@@ -10268,8 +10280,8 @@
   "name": "ECNL Boys Heartland",
   "ours": [
    81346,
-   136400,
    67849,
+   136400,
    116973,
    114370,
    136348
@@ -10294,6 +10306,18 @@
     "ours": [
      2,
      6
+    ],
+    "ecnl": [
+     1,
+     3
+    ]
+   },
+   {
+    "id": 136400,
+    "team": "FC Wichita",
+    "ours": [
+     2,
+     3
     ],
     "ecnl": [
      1,
@@ -20025,10 +20049,10 @@
   "conf": "u17g-4265-40567",
   "name": "ECNL Girls New England",
   "ours": [
-   36636,
    14328,
-   59680,
+   36636,
    36635,
+   59680,
    134374,
    59799,
    68939,
@@ -20045,6 +20069,37 @@
    134805,
    60791,
    36635
+  ]
+ },
+ {
+  "conf": "u17g-4265-40567",
+  "name": "ECNL Girls New England",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 59680,
+    "team": "SUSA FC",
+    "ours": [
+     2,
+     3
+    ],
+    "ecnl": [
+     1,
+     3
+    ]
+   },
+   {
+    "id": 14328,
+    "team": "World Class FC",
+    "ours": [
+     3,
+     9
+    ],
+    "ecnl": [
+     2,
+     6
+    ]
+   }
   ]
  },
  {
@@ -23059,8 +23114,8 @@
   "name": "ECNL RL Girls Twin Cities",
   "ours": [
    137554,
-   119460,
    119344,
+   119460,
    137545,
    119162,
    119420,
@@ -23085,6 +23140,30 @@
   "name": "ECNL RL Girls Twin Cities",
   "kind": "points",
   "teams": [
+   {
+    "id": 119344,
+    "team": "St Croix",
+    "ours": [
+     2,
+     6
+    ],
+    "ecnl": [
+     1,
+     3
+    ]
+   },
+   {
+    "id": 119420,
+    "team": "BOREAL FC",
+    "ours": [
+     1,
+     0
+    ],
+    "ecnl": [
+     0,
+     0
+    ]
+   },
    {
     "id": 137556,
     "team": "MN Thunder Academy Swoosh",
