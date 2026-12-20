@@ -16167,6 +16167,37 @@
   ]
  },
  {
+  "conf": "u15g-4264-40559",
+  "name": "ECNL Girls Midwest",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 134412,
+    "team": "MN Thunder Academy",
+    "ours": [
+     10,
+     13
+    ],
+    "ecnl": [
+     9,
+     12
+    ]
+   },
+   {
+    "id": 79684,
+    "team": "FC Wisconsin",
+    "ours": [
+     15,
+     3
+    ],
+    "ecnl": [
+     14,
+     2
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u15g-4265-40565",
   "name": "ECNL Girls New England",
   "ours": [
@@ -19247,8 +19278,8 @@
   "conf": "u16g-4310-41921",
   "name": "ECNL RL Girls Northeast",
   "ours": [
-   82233,
    82384,
+   82233,
    40111,
    134023,
    68047,
@@ -19285,6 +19316,18 @@
     ]
    },
    {
+    "id": 82233,
+    "team": "Long Island Slammers",
+    "ours": [
+     4,
+     10
+    ],
+    "ecnl": [
+     3,
+     9
+    ]
+   },
+   {
     "id": 40111,
     "team": "Manhattan SC",
     "ours": [
@@ -19294,6 +19337,18 @@
     "ecnl": [
      3,
      6
+    ]
+   },
+   {
+    "id": 68047,
+    "team": "NJ Crush FC",
+    "ours": [
+     4,
+     3
+    ],
+    "ecnl": [
+     3,
+     2
     ]
    }
   ]
@@ -19530,6 +19585,18 @@
     ]
    },
    {
+    "id": 81901,
+    "team": "United Futbol Academy",
+    "ours": [
+     16,
+     30
+    ],
+    "ecnl": [
+     15,
+     27
+    ]
+   },
+   {
     "id": 131504,
     "team": "GSA",
     "ours": [
@@ -19539,6 +19606,18 @@
     "ecnl": [
      15,
      22
+    ]
+   },
+   {
+    "id": 69010,
+    "team": "CESA Liberty",
+    "ours": [
+     16,
+     13
+    ],
+    "ecnl": [
+     15,
+     13
     ]
    }
   ]
@@ -20465,9 +20544,9 @@
    36635,
    59680,
    134374,
+   134805,
    59799,
    68939,
-   134805,
    60791
   ],
   "ecnl": [
@@ -20509,6 +20588,30 @@
     "ecnl": [
      2,
      6
+    ]
+   },
+   {
+    "id": 134805,
+    "team": "East Meadow Soccer Club",
+    "ours": [
+     2,
+     3
+    ],
+    "ecnl": [
+     1,
+     0
+    ]
+   },
+   {
+    "id": 60791,
+    "team": "FSA FC",
+    "ours": [
+     4,
+     0
+    ],
+    "ecnl": [
+     3,
+     0
     ]
    }
   ]
@@ -23386,8 +23489,8 @@
   "conf": "u19g-4310-41923",
   "name": "ECNL RL Girls Northeast",
   "ours": [
-   68037,
    62014,
+   68037,
    82382,
    134026,
    136458,
@@ -23410,10 +23513,22 @@
   "kind": "points",
   "teams": [
    {
+    "id": 62014,
+    "team": "Long Island Slammers",
+    "ours": [
+     3,
+     9
+    ],
+    "ecnl": [
+     2,
+     6
+    ]
+   },
+   {
     "id": 68037,
     "team": "NJ Crush FC",
     "ours": [
-     3,
+     4,
      9
     ],
     "ecnl": [
