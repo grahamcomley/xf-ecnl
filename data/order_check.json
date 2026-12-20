@@ -17146,6 +17146,30 @@
     ]
    },
    {
+    "id": 95190,
+    "team": "United Futbol Academy",
+    "ours": [
+     16,
+     24
+    ],
+    "ecnl": [
+     15,
+     23
+    ]
+   },
+   {
+    "id": 79226,
+    "team": "CESA Liberty",
+    "ours": [
+     16,
+     21
+    ],
+    "ecnl": [
+     15,
+     20
+    ]
+   },
+   {
     "id": 131505,
     "team": "GSA",
     "ours": [
