@@ -8644,10 +8644,10 @@
   "conf": "u17b-4285-40531",
   "name": "ECNL Boys Ohio Valley",
   "ours": [
-   133355,
+   70531,
    69455,
    68979,
-   70531,
+   133355,
    54745,
    59141,
    36928,
@@ -8664,6 +8664,37 @@
    134494,
    133355,
    59141
+  ]
+ },
+ {
+  "conf": "u17b-4285-40531",
+  "name": "ECNL Boys Ohio Valley",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 133355,
+    "team": "Louisville City Academy",
+    "ours": [
+     2,
+     3
+    ],
+    "ecnl": [
+     1,
+     3
+    ]
+   },
+   {
+    "id": 70531,
+    "team": "Nationals SC",
+    "ours": [
+     3,
+     7
+    ],
+    "ecnl": [
+     2,
+     4
+    ]
+   }
   ]
  },
  {
@@ -20861,8 +20892,8 @@
   "name": "ECNL Girls North Atlantic League Cup",
   "ours": [
    135493,
-   59671,
    135176,
+   59671,
    128285,
    131597
   ],
@@ -20872,6 +20903,37 @@
    128285,
    131597,
    135176
+  ]
+ },
+ {
+  "conf": "u17g-4404-41519",
+  "name": "ECNL Girls North Atlantic League Cup",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 59671,
+    "team": "FC DELCO",
+    "ours": [
+     2,
+     3
+    ],
+    "ecnl": [
+     1,
+     3
+    ]
+   },
+   {
+    "id": 135176,
+    "team": "Bethesda SC",
+    "ours": [
+     4,
+     9
+    ],
+    "ecnl": [
+     3,
+     6
+    ]
+   }
   ]
  },
  {
