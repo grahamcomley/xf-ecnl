@@ -22119,6 +22119,37 @@
   ]
  },
  {
+  "conf": "u19g-4405-41310",
+  "name": "ECNL RL Girls North Atlantic League Cup",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 59790,
+    "team": "Maryland United FC",
+    "ours": [
+     4,
+     2
+    ],
+    "ecnl": [
+     3,
+     1
+    ]
+   },
+   {
+    "id": 134972,
+    "team": "Philadelphia Ukrainian Nationals",
+    "ours": [
+     3,
+     1
+    ],
+    "ecnl": [
+     2,
+     0
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u19g-4406-41827",
   "name": "ECNL Girls Mid-Atlantic League Cup",
   "ours": [
