@@ -15646,6 +15646,37 @@
   ]
  },
  {
+  "conf": "u14g-4318-42308",
+  "name": "ECNL RL Girls Twin Cities",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 137543,
+    "team": "Manitou FC",
+    "ours": [
+     8,
+     20
+    ],
+    "ecnl": [
+     7,
+     19
+    ]
+   },
+   {
+    "id": 137519,
+    "team": "Tonka United SA",
+    "ours": [
+     8,
+     10
+    ],
+    "ecnl": [
+     7,
+     9
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u14g-4319-41703",
   "name": "ECNL RL Girls Virginia",
   "ours": [
