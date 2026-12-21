@@ -11537,8 +11537,8 @@
   "name": "Pre-ECNL Girls Utah",
   "ours": [
    133803,
-   126735,
    133769,
+   126735,
    133771,
    136010,
    126071,
@@ -11554,6 +11554,37 @@
    132933,
    126735,
    133769
+  ]
+ },
+ {
+  "conf": "u12g-4388-41066",
+  "name": "Pre-ECNL Girls Utah",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 133769,
+    "team": "La Roca FC Pre ECNL North G2014/15 T1",
+    "ours": [
+     9,
+     19
+    ],
+    "ecnl": [
+     8,
+     16
+    ]
+   },
+   {
+    "id": 133771,
+    "team": "La Roca FC Pre ECNL South G2014/15",
+    "ours": [
+     13,
+     21
+    ],
+    "ecnl": [
+     12,
+     21
+    ]
+   }
   ]
  },
  {
