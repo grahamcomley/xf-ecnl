@@ -686,15 +686,6 @@
   ]
  },
  {
-  "conf": "u11b-4380-41015",
-  "name": "Pre-ECNL Boys Florida",
-  "kind": "adjusted",
-  "teams": {
-   "135946": 1,
-   "136473": -2
-  }
- },
- {
   "conf": "u11b-4380-41013",
   "name": "Pre-ECNL Boys Florida",
   "ours": [
@@ -10875,43 +10866,12 @@
   "ecnl": [
    133765,
    133808,
-   133768,
    132935,
+   133768,
    126070,
    136012,
    133807,
    126736
-  ]
- },
- {
-  "conf": "u11g-4388-41065",
-  "name": "Pre-ECNL Girls Utah",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 133765,
-    "team": "La Roca FC Pre ECNL North G2015/16 T1",
-    "ours": [
-     10,
-     30
-    ],
-    "ecnl": [
-     9,
-     27
-    ]
-   },
-   {
-    "id": 133768,
-    "team": "La Roca FC Pre ECNL South G2015/16",
-    "ours": [
-     14,
-     20
-    ],
-    "ecnl": [
-     13,
-     20
-    ]
-   }
   ]
  },
  {
@@ -11587,44 +11547,13 @@
   ],
   "ecnl": [
    133803,
+   126735,
    133771,
    136010,
    126071,
    133804,
    132933,
-   126735,
    133769
-  ]
- },
- {
-  "conf": "u12g-4388-41066",
-  "name": "Pre-ECNL Girls Utah",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 133769,
-    "team": "La Roca FC Pre ECNL North G2014/15 T1",
-    "ours": [
-     9,
-     19
-    ],
-    "ecnl": [
-     8,
-     16
-    ]
-   },
-   {
-    "id": 133771,
-    "team": "La Roca FC Pre ECNL South G2014/15",
-    "ours": [
-     13,
-     21
-    ],
-    "ecnl": [
-     12,
-     21
-    ]
-   }
   ]
  },
  {
@@ -14051,69 +13980,14 @@
    119253,
    137621,
    119336,
-   119436,
    113211,
+   119436,
    137519,
    119261,
    119157,
    119417,
    119124,
    137503
-  ]
- },
- {
-  "conf": "u14g-4318-42308",
-  "name": "ECNL RL Girls Twin Cities",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 137543,
-    "team": "Manitou FC",
-    "ours": [
-     8,
-     20
-    ],
-    "ecnl": [
-     7,
-     19
-    ]
-   },
-   {
-    "id": 113211,
-    "team": "St Croix",
-    "ours": [
-     8,
-     15
-    ],
-    "ecnl": [
-     7,
-     12
-    ]
-   },
-   {
-    "id": 137519,
-    "team": "Tonka United SA",
-    "ours": [
-     8,
-     10
-    ],
-    "ecnl": [
-     7,
-     9
-    ]
-   },
-   {
-    "id": 119417,
-    "team": "BOREAL FC",
-    "ours": [
-     8,
-     3
-    ],
-    "ecnl": [
-     7,
-     3
-    ]
-   }
   ]
  },
  {
@@ -16449,6 +16323,62 @@
    82108,
    81140
   ]
+ },
+ {
+  "conf": "u16g-4269-41863",
+  "name": "ECNL Girls Ohio Valley",
+  "ours": [
+   69945,
+   84176,
+   133465,
+   134641,
+   133002,
+   45765
+  ],
+  "ecnl": [
+   69945,
+   84176,
+   133465,
+   133002,
+   134641,
+   45765
+  ]
+ },
+ {
+  "conf": "u16g-4269-41863",
+  "name": "ECNL Girls Ohio Valley",
+  "kind": "adjusted",
+  "teams": {
+   "134641": -6
+  }
+ },
+ {
+  "conf": "u16g-4269-41860",
+  "name": "ECNL Girls Ohio Valley",
+  "ours": [
+   65017,
+   60170,
+   82213,
+   36933,
+   54724,
+   108210
+  ],
+  "ecnl": [
+   65017,
+   60170,
+   82213,
+   36933,
+   108210,
+   54724
+  ]
+ },
+ {
+  "conf": "u16g-4269-41860",
+  "name": "ECNL Girls Ohio Valley",
+  "kind": "adjusted",
+  "teams": {
+   "54724": -1
+  }
  },
  {
   "conf": "u16g-4270-40596",
@@ -20716,37 +20646,6 @@
    46485,
    59790,
    134972
-  ]
- },
- {
-  "conf": "u19g-4405-41310",
-  "name": "ECNL RL Girls North Atlantic League Cup",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 59790,
-    "team": "Maryland United FC",
-    "ours": [
-     4,
-     2
-    ],
-    "ecnl": [
-     3,
-     1
-    ]
-   },
-   {
-    "id": 134972,
-    "team": "Philadelphia Ukrainian Nationals",
-    "ours": [
-     3,
-     1
-    ],
-    "ecnl": [
-     2,
-     0
-    ]
-   }
   ]
  },
  {
