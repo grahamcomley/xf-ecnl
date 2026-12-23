@@ -16325,62 +16325,6 @@
   ]
  },
  {
-  "conf": "u16g-4269-41863",
-  "name": "ECNL Girls Ohio Valley",
-  "ours": [
-   69945,
-   84176,
-   133465,
-   134641,
-   133002,
-   45765
-  ],
-  "ecnl": [
-   69945,
-   84176,
-   133465,
-   133002,
-   134641,
-   45765
-  ]
- },
- {
-  "conf": "u16g-4269-41863",
-  "name": "ECNL Girls Ohio Valley",
-  "kind": "adjusted",
-  "teams": {
-   "134641": -6
-  }
- },
- {
-  "conf": "u16g-4269-41860",
-  "name": "ECNL Girls Ohio Valley",
-  "ours": [
-   65017,
-   60170,
-   82213,
-   36933,
-   54724,
-   108210
-  ],
-  "ecnl": [
-   65017,
-   60170,
-   82213,
-   36933,
-   108210,
-   54724
-  ]
- },
- {
-  "conf": "u16g-4269-41860",
-  "name": "ECNL Girls Ohio Valley",
-  "kind": "adjusted",
-  "teams": {
-   "54724": -1
-  }
- },
- {
   "conf": "u16g-4270-40596",
   "name": "ECNL Girls Southeast",
   "ours": [
