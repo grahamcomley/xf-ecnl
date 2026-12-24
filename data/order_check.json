@@ -6420,37 +6420,6 @@
   ]
  },
  {
-  "conf": "u16b-4281-40500",
-  "name": "ECNL Boys New England",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 70075,
-    "team": "Manhattan SC",
-    "ours": [
-     3,
-     7
-    ],
-    "ecnl": [
-     2,
-     4
-    ]
-   },
-   {
-    "id": 84145,
-    "team": "AC Connecticut",
-    "ours": [
-     3,
-     1
-    ],
-    "ecnl": [
-     2,
-     1
-    ]
-   }
-  ]
- },
- {
   "conf": "u16b-4282-40506",
   "name": "ECNL Boys North Atlantic",
   "ours": [
