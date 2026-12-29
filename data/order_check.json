@@ -513,48 +513,17 @@
    129553
   ],
   "ecnl": [
+   133134,
    135703,
+   126582,
+   129553,
    135003,
    118459,
    136462,
-   129553,
    134946,
    135471,
    66678,
-   134099,
-   133134,
-   126582
-  ]
- },
- {
-  "conf": "u11b-4366-41040",
-  "name": "Pre-ECNL Boys North Atlantic",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 129553,
-    "team": "Delaware FC New Castle Pre-ECNL B2015/2016",
-    "ours": [
-     1,
-     0
-    ],
-    "ecnl": [
-     0,
-     0
-    ]
-   },
-   {
-    "id": 133134,
-    "team": "STA Pre-ECNL B2015/16",
-    "ours": [
-     1,
-     3
-    ],
-    "ecnl": [
-     0,
-     0
-    ]
-   }
+   134099
   ]
  },
  {
@@ -1636,69 +1605,6 @@
   ]
  },
  {
-  "conf": "u12b-4366-40821",
-  "name": "Pre-ECNL Boys North Atlantic",
-  "ours": [
-   55365,
-   134249,
-   133135,
-   135004,
-   135335,
-   129554,
-   133364,
-   112980,
-   132135,
-   131026,
-   126351,
-   134944
-  ],
-  "ecnl": [
-   55365,
-   134249,
-   135004,
-   133135,
-   135335,
-   129554,
-   133364,
-   112980,
-   132135,
-   131026,
-   126351,
-   134944
-  ]
- },
- {
-  "conf": "u12b-4366-40821",
-  "name": "Pre-ECNL Boys North Atlantic",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 133135,
-    "team": "STA Pre-ECNL B2014/15",
-    "ours": [
-     12,
-     26
-    ],
-    "ecnl": [
-     11,
-     23
-    ]
-   },
-   {
-    "id": 129554,
-    "team": "Delaware FC New Castle Pre-ECNL B2014/2015",
-    "ours": [
-     12,
-     20
-    ],
-    "ecnl": [
-     11,
-     20
-    ]
-   }
-  ]
- },
- {
   "conf": "u12b-4366-41039",
   "name": "Pre-ECNL Boys North Atlantic",
   "ours": [
@@ -1728,37 +1634,6 @@
    135473,
    133143,
    134132
-  ]
- },
- {
-  "conf": "u12b-4366-41039",
-  "name": "Pre-ECNL Boys North Atlantic",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 133143,
-    "team": "STA Pre-ECNL B2014/15 ll",
-    "ours": [
-     12,
-     25
-    ],
-    "ecnl": [
-     11,
-     22
-    ]
-   },
-   {
-    "id": 134132,
-    "team": "Delaware Football Club Sussex Pre-ECNL B2014/2015",
-    "ours": [
-     11,
-     10
-    ],
-    "ecnl": [
-     10,
-     10
-    ]
-   }
   ]
  },
  {
