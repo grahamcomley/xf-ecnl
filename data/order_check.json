@@ -9192,48 +9192,10 @@
   "ecnl": [
    59748,
    117476,
-   134839,
    114724,
+   134839,
    84149,
    135301
-  ]
- },
- {
-  "conf": "u19b-4281-40502",
-  "name": "ECNL Boys New England",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 134839,
-    "team": "East Meadow Soccer Club",
-    "ours": [
-     3,
-     1
-    ],
-    "ecnl": [
-     2,
-     1
-    ]
-   }
-  ]
- },
- {
-  "conf": "u19b-4281-40496",
-  "name": "ECNL Boys New England",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 71673,
-    "team": "SUSA FC ACADEMY",
-    "ours": [
-     3,
-     7
-    ],
-    "ecnl": [
-     2,
-     4
-    ]
-   }
   ]
  },
  {
@@ -9660,37 +9622,6 @@
    133858,
    96823,
    57881
-  ]
- },
- {
-  "conf": "u19b-4340-41815",
-  "name": "ECNL RL Boys New England",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 57881,
-    "team": "FSA FC",
-    "ours": [
-     3,
-     9
-    ],
-    "ecnl": [
-     2,
-     6
-    ]
-   },
-   {
-    "id": 94757,
-    "team": "Scorpions SC",
-    "ours": [
-     3,
-     0
-    ],
-    "ecnl": [
-     2,
-     0
-    ]
-   }
   ]
  },
  {
@@ -18506,66 +18437,11 @@
    69532,
    69996,
    47763,
-   134822,
-   134396,
    40679,
    47762,
+   134822,
+   134396,
    60792
-  ]
- },
- {
-  "conf": "u17g-4308-41402",
-  "name": "ECNL RL Girls New England",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 134822,
-    "team": "East Meadow Soccer Club",
-    "ours": [
-     2,
-     0
-    ],
-    "ecnl": [
-     1,
-     0
-    ]
-   },
-   {
-    "id": 134396,
-    "team": "Select South",
-    "ours": [
-     2,
-     0
-    ],
-    "ecnl": [
-     1,
-     0
-    ]
-   },
-   {
-    "id": 40679,
-    "team": "World Class FC",
-    "ours": [
-     3,
-     3
-    ],
-    "ecnl": [
-     2,
-     0
-    ]
-   },
-   {
-    "id": 47762,
-    "team": "FC Stars White",
-    "ours": [
-     3,
-     3
-    ],
-    "ecnl": [
-     2,
-     0
-    ]
-   }
   ]
  },
  {
@@ -20156,41 +20032,6 @@
    93276,
    88038
   ]
- },
- {
-  "conf": "u19g-4308-41403",
-  "name": "ECNL RL Girls New England",
-  "ours": [
-   35312,
-   9487,
-   35318,
-   46964,
-   59800,
-   134397,
-   68416,
-   46954,
-   134821
-  ],
-  "ecnl": [
-   35312,
-   134821,
-   35318,
-   46964,
-   9487,
-   59800,
-   134397,
-   68416,
-   46954
-  ]
- },
- {
-  "conf": "u19g-4308-41403",
-  "name": "ECNL RL Girls New England",
-  "kind": "adjusted",
-  "teams": {
-   "134821": 3,
-   "9487": -3
-  }
  },
  {
   "conf": "u19g-4309-41466",
