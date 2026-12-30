@@ -824,37 +824,6 @@
   ]
  },
  {
-  "conf": "u11b-4387-41037",
-  "name": "Pre-ECNL Boys Colorado",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 137559,
-    "team": "Colorado Storm Pre-ECNL B2015/16",
-    "ours": [
-     5,
-     15
-    ],
-    "ecnl": [
-     4,
-     12
-    ]
-   },
-   {
-    "id": 137571,
-    "team": "Colorado Storm Central Pre-ECNL B2015/16",
-    "ours": [
-     4,
-     0
-    ],
-    "ecnl": [
-     3,
-     0
-    ]
-   }
-  ]
- },
- {
   "conf": "u11b-4389-41851",
   "name": "Pre-ECNL Boys Northeast - South",
   "ours": [
@@ -1938,37 +1907,6 @@
    133206,
    135930,
    132787
-  ]
- },
- {
-  "conf": "u12b-4387-41884",
-  "name": "Pre-ECNL Boys Colorado",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 131418,
-    "team": "Colorado Storm Pre-ECNL B2014/15 North",
-    "ours": [
-     5,
-     13
-    ],
-    "ecnl": [
-     4,
-     10
-    ]
-   },
-   {
-    "id": 135739,
-    "team": "Colorado Storm South Pre-ECNL B2014/15",
-    "ours": [
-     5,
-     5
-    ],
-    "ecnl": [
-     4,
-     5
-    ]
-   }
   ]
  },
  {
@@ -5037,19 +4975,11 @@
   "ecnl": [
    131678,
    94442,
-   132389,
    134705,
+   132389,
    136138,
    131215
   ]
- },
- {
-  "conf": "u15b-4275-40457",
-  "name": "ECNL Boys Heartland",
-  "kind": "adjusted",
-  "teams": {
-   "134705": -2
-  }
  },
  {
   "conf": "u15b-4275-40451",
@@ -5070,14 +5000,6 @@
    112787,
    82020
   ]
- },
- {
-  "conf": "u15b-4275-40451",
-  "name": "ECNL Boys Heartland",
-  "kind": "adjusted",
-  "teams": {
-   "82020": 1
-  }
  },
  {
   "conf": "u15b-4276-40469",
@@ -6062,8 +5984,8 @@
   "ecnl": [
    82134,
    131809,
-   81900,
    134184,
+   81900,
    129036,
    131456,
    95359,
@@ -6071,37 +5993,6 @@
    94989,
    131905,
    79917
-  ]
- },
- {
-  "conf": "u15b-4355-40721",
-  "name": "ECNL RL Boys Southeast",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 134184,
-    "team": "NTH NASA ENCL RL B2011/12",
-    "ours": [
-     20,
-     41
-    ],
-    "ecnl": [
-     19,
-     38
-    ]
-   },
-   {
-    "id": 94989,
-    "team": "South Carolina United",
-    "ours": [
-     20,
-     12
-    ],
-    "ecnl": [
-     19,
-     12
-    ]
-   }
   ]
  },
  {
@@ -6960,57 +6851,6 @@
    119074,
    137626,
    119401
-  ]
- },
- {
-  "conf": "u16b-4340-41817",
-  "name": "ECNL RL Boys New England",
-  "ours": [
-   82517,
-   82497,
-   82071,
-   116996,
-   135061,
-   135318
-  ],
-  "ecnl": [
-   82517,
-   82497,
-   116996,
-   82071,
-   135061,
-   135318
-  ]
- },
- {
-  "conf": "u16b-4340-41817",
-  "name": "ECNL RL Boys New England",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 116996,
-    "team": "AC Connecticut",
-    "ours": [
-     3,
-     2
-    ],
-    "ecnl": [
-     2,
-     2
-    ]
-   },
-   {
-    "id": 82071,
-    "team": "Manhattan SC",
-    "ours": [
-     3,
-     4
-    ],
-    "ecnl": [
-     2,
-     1
-    ]
-   }
   ]
  },
  {
@@ -7967,40 +7807,9 @@
    60787,
    60702,
    46889,
-   116952,
    134881,
+   116952,
    58274
-  ]
- },
- {
-  "conf": "u17b-4281-40495",
-  "name": "ECNL Boys New England",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 46889,
-    "team": "FC Stars",
-    "ours": [
-     3,
-     6
-    ],
-    "ecnl": [
-     2,
-     3
-    ]
-   },
-   {
-    "id": 116952,
-    "team": "Scorpions SC",
-    "ours": [
-     3,
-     0
-    ],
-    "ecnl": [
-     2,
-     0
-    ]
-   }
   ]
  },
  {
@@ -8085,8 +7894,8 @@
    62278,
    46839,
    59999,
-   134994,
    69052,
+   134994,
    69452,
    60032,
    131393
@@ -8095,10 +7904,10 @@
    62277,
    62278,
    59999,
-   134994,
    69052,
    60032,
    46839,
+   134994,
    69452,
    131393
   ]
@@ -9069,47 +8878,16 @@
    135599,
    132189,
    133564,
+   132973,
    133563,
    130995,
    61047,
-   132973,
-   133623,
    64643,
    133751,
    134366,
    135598,
+   133623,
    131037
-  ]
- },
- {
-  "conf": "u17b-4358-40735",
-  "name": "ECNL RL Boys Southwest",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 132483,
-    "team": "San Diego Surf ECNL RL White B2009/10",
-    "ours": [
-     8,
-     16
-    ],
-    "ecnl": [
-     7,
-     16
-    ]
-   },
-   {
-    "id": 132973,
-    "team": "Legends FC (CA) Gold",
-    "ours": [
-     6,
-     8
-    ],
-    "ecnl": [
-     5,
-     5
-    ]
-   }
   ]
  },
  {
@@ -9819,42 +9597,11 @@
    116998
   ],
   "ecnl": [
-   82537,
    57891,
-   116998,
+   82537,
    135056,
+   116998,
    57801
-  ]
- },
- {
-  "conf": "u19b-4340-41819",
-  "name": "ECNL RL Boys New England",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 57891,
-    "team": "Manhattan SC",
-    "ours": [
-     3,
-     7
-    ],
-    "ecnl": [
-     2,
-     4
-    ]
-   },
-   {
-    "id": 116998,
-    "team": "AC Connecticut",
-    "ours": [
-     2,
-     1
-    ],
-    "ecnl": [
-     1,
-     1
-    ]
-   }
   ]
  },
  {
@@ -10340,67 +10087,12 @@
    57703,
    47518,
    131902,
-   131806,
    131459,
+   131806,
    57710,
    52300,
    57697,
    129033
-  ]
- },
- {
-  "conf": "u19b-4355-40724",
-  "name": "ECNL RL Boys Southeast",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 131902,
-    "team": "Charlotte SA Gold",
-    "ours": [
-     19,
-     26
-    ],
-    "ecnl": [
-     18,
-     23
-    ]
-   },
-   {
-    "id": 131459,
-    "team": "CESA Triumph Surge",
-    "ours": [
-     18,
-     20
-    ],
-    "ecnl": [
-     17,
-     17
-    ]
-   },
-   {
-    "id": 129033,
-    "team": "South Carolina Surf",
-    "ours": [
-     17,
-     12
-    ],
-    "ecnl": [
-     16,
-     12
-    ]
-   },
-   {
-    "id": 57710,
-    "team": "Concorde Fire Platinum",
-    "ours": [
-     16,
-     4
-    ],
-    "ecnl": [
-     15,
-     4
-    ]
-   }
   ]
  },
  {
@@ -11842,37 +11534,6 @@
    133804,
    132933,
    133769
-  ]
- },
- {
-  "conf": "u12g-4388-41066",
-  "name": "Pre-ECNL Girls Utah",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 126735,
-    "team": "Boise Thorns Pre-ECNL G2014/15 One",
-    "ours": [
-     10,
-     22
-    ],
-    "ecnl": [
-     9,
-     19
-    ]
-   },
-   {
-    "id": 133804,
-    "team": "Utah Avalanche Pre-ECNL G2014/15 South Tanner T1",
-    "ours": [
-     9,
-     2
-    ],
-    "ecnl": [
-     8,
-     2
-    ]
-   }
   ]
  },
  {
@@ -15422,46 +15083,15 @@
    69503
   ],
   "ecnl": [
-   69109,
-   75444,
    82385,
+   69109,
    134392,
    134826,
    81551,
    82368,
    69503,
+   75444,
    69757
-  ]
- },
- {
-  "conf": "u15g-4308-41400",
-  "name": "ECNL RL Girls New England",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 75444,
-    "team": "World Class FC",
-    "ours": [
-     3,
-     6
-    ],
-    "ecnl": [
-     2,
-     6
-    ]
-   },
-   {
-    "id": 82385,
-    "team": "SUSA FC",
-    "ours": [
-     2,
-     6
-    ],
-    "ecnl": [
-     1,
-     3
-    ]
-   }
   ]
  },
  {
@@ -18542,37 +18172,6 @@
   ]
  },
  {
-  "conf": "u17g-4300-40777",
-  "name": "ECNL RL Girls Golden State",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 94661,
-    "team": "Mustang SC",
-    "ours": [
-     13,
-     25
-    ],
-    "ecnl": [
-     12,
-     22
-    ]
-   },
-   {
-    "id": 88764,
-    "team": "COSC",
-    "ours": [
-     12,
-     3
-    ],
-    "ecnl": [
-     11,
-     3
-    ]
-   }
-  ]
- },
- {
   "conf": "u17g-4301-41614",
   "name": "ECNL RL Girls GLA",
   "ours": [
@@ -19391,55 +18990,6 @@
    68933,
    135187,
    131609
-  ]
- },
- {
-  "conf": "u17g-4405-41309",
-  "name": "ECNL RL Girls North Atlantic League Cup",
-  "ours": [
-   128085,
-   134973,
-   69500,
-   81693,
-   55349
-  ],
-  "ecnl": [
-   128085,
-   69500,
-   134973,
-   81693,
-   55349
-  ]
- },
- {
-  "conf": "u17g-4405-41309",
-  "name": "ECNL RL Girls North Atlantic League Cup",
-  "kind": "points",
-  "teams": [
-   {
-    "id": 69500,
-    "team": "Maryland United FC",
-    "ours": [
-     4,
-     6
-    ],
-    "ecnl": [
-     3,
-     6
-    ]
-   },
-   {
-    "id": 134973,
-    "team": "Philadelphia Ukrainian Nationals",
-    "ours": [
-     3,
-     6
-    ],
-    "ecnl": [
-     2,
-     3
-    ]
-   }
   ]
  },
  {
