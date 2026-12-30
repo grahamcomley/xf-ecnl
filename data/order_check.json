@@ -7545,6 +7545,37 @@
   ]
  },
  {
+  "conf": "u16b-4358-40734",
+  "name": "ECNL RL Boys Southwest",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 135600,
+    "team": "Sporting California USA NAVY",
+    "ours": [
+     9,
+     4
+    ],
+    "ecnl": [
+     8,
+     3
+    ]
+   },
+   {
+    "id": 133567,
+    "team": "CDA Slammers FC White",
+    "ours": [
+     6,
+     1
+    ],
+    "ecnl": [
+     5,
+     0
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u16b-4399-41119",
   "name": "The Open Cup",
   "ours": [
@@ -18197,8 +18228,8 @@
   "ours": [
    115354,
    135274,
-   131432,
    131642,
+   131432,
    133070,
    112158,
    112805,
@@ -18221,6 +18252,37 @@
    131432,
    131642,
    133070
+  ]
+ },
+ {
+  "conf": "u17g-4302-42351",
+  "name": "ECNL RL Girls GMA",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 131642,
+    "team": "Cap City Athletic 1847 ECNL RL G 2009/10",
+    "ours": [
+     10,
+     25
+    ],
+    "ecnl": [
+     9,
+     22
+    ]
+   },
+   {
+    "id": 131860,
+    "team": "Detroit City FC West",
+    "ours": [
+     11,
+     3
+    ],
+    "ecnl": [
+     10,
+     3
+    ]
+   }
   ]
  },
  {
