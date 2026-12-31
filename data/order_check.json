@@ -13934,6 +13934,37 @@
   ]
  },
  {
+  "conf": "u14g-4316-41742",
+  "name": "ECNL RL Girls Southwest",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 132171,
+    "team": "Beach Futbol Club (CA) Gold",
+    "ours": [
+     7,
+     12
+    ],
+    "ecnl": [
+     6,
+     11
+    ]
+   },
+   {
+    "id": 131710,
+    "team": "Legends FC - Del Mar",
+    "ours": [
+     8,
+     8
+    ],
+    "ecnl": [
+     7,
+     7
+    ]
+   }
+  ]
+ },
+ {
   "conf": "u14g-4317-41389",
   "name": "ECNL RL Girls Texas",
   "ours": [
@@ -15493,6 +15524,37 @@
    131713,
    64241,
    133719
+  ]
+ },
+ {
+  "conf": "u15g-4316-41743",
+  "name": "ECNL RL Girls Southwest",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 94382,
+    "team": "Phoenix Rising FC",
+    "ours": [
+     10,
+     14
+    ],
+    "ecnl": [
+     9,
+     13
+    ]
+   },
+   {
+    "id": 133580,
+    "team": "Slammers FC HB Koge",
+    "ours": [
+     10,
+     13
+    ],
+    "ecnl": [
+     9,
+     12
+    ]
+   }
   ]
  },
  {
@@ -20411,8 +20473,8 @@
    132219,
    133716,
    59773,
-   48251,
-   82189
+   82189,
+   48251
   ],
   "ecnl": [
    132165,
@@ -20432,6 +20494,37 @@
    132464,
    55824,
    132219
+  ]
+ },
+ {
+  "conf": "u19g-4316-41746",
+  "name": "ECNL RL Girls Southwest",
+  "kind": "points",
+  "teams": [
+   {
+    "id": 133716,
+    "team": "LAFC So Cal",
+    "ours": [
+     8,
+     5
+    ],
+    "ecnl": [
+     7,
+     4
+    ]
+   },
+   {
+    "id": 82189,
+    "team": "LA Breakers",
+    "ours": [
+     7,
+     1
+    ],
+    "ecnl": [
+     6,
+     0
+    ]
+   }
   ]
  },
  {
