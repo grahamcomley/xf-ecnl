@@ -20557,19 +20557,32 @@
  {
   "conf": "u19g-4405-41310",
   "name": "ECNL RL Girls North Atlantic League Cup",
-  "ours": [
-   128087,
-   46485,
-   34782,
-   59790,
-   134972
-  ],
-  "ecnl": [
-   128087,
-   34782,
-   46485,
-   59790,
-   134972
+  "kind": "points",
+  "teams": [
+   {
+    "id": 128087,
+    "team": "PDA Blue",
+    "ours": [
+     3,
+     9
+    ],
+    "ecnl": [
+     2,
+     6
+    ]
+   },
+   {
+    "id": 46485,
+    "team": "Pipeline SC",
+    "ours": [
+     2,
+     3
+    ],
+    "ecnl": [
+     1,
+     3
+    ]
+   }
   ]
  },
  {
